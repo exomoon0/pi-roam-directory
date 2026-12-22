@@ -2,9 +2,9 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-Last verified: **2026-12-22** (UTC).
+Last verified: **2026-12-23** (UTC).
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (128 community Pi Roam plugins across 85 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (129 community Pi Roam plugins across 86 public repositories and packages)
 
 ## Contents
 
@@ -205,10 +205,11 @@ _6 plugins_
 
 ### UI, Themes & Accessibility
 
-_15 plugins_
+_16 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
+| **[Afterlight](https://github.com/omarjmh/afterlight)** `afterlight.answers`<br>v0.3.0 | Turn a short JSON tool call into an interactive scene, live math graph, wildfire, or night sky inside a Pi Roam conversation with zero extra tokens when dragging controls. | [omarjmh](https://github.com/omarjmh) | `pi-roam plugin install https://github.com/omarjmh/afterlight` | [GitHub](https://github.com/omarjmh/afterlight) · [Demo](https://omarjmh.github.io/afterlight/) |
 | **[Aurora Glass](https://github.com/bestdonger/pi-roam-aurora-glass)** `bestdonger.aurora-glass`<br>v1.3.0 | Animated auroras and glass surfaces. Search for Aurora Glass to customize your theme. | [张伟东](https://github.com/bestdonger) | `pi-roam plugin install git:github.com/bestdonger/pi-roam-aurora-glass@v1.3.0` | [GitHub](https://github.com/bestdonger/pi-roam-aurora-glass) · [Demo](https://bestdonger.github.io/pi-roam-aurora-glass/) |
 | **[Copy block](https://github.com/scnewma/pi-roam-plugins/tree/main/copy-block)** `shaun.copy-block`<br>v0.1.0 | Right-click a table or block quote in a transcript to copy it as Markdown. | [Shaun Newman](https://github.com/scnewma) | `pi-roam plugin install <checkout>/copy-block` | [GitHub](https://github.com/scnewma/pi-roam-plugins/tree/main/copy-block) |
 | **[Elyx](https://www.npmjs.com/package/@elyx-design/pi-roam-plugin)** `elyx`<br>v0.1.0 | Elyx designs beside a session: a live canvas for its .elyx files, and tools for its agents to show and render them. | Emanuel Sá | `pi-roam plugin install npm:@elyx-design/pi-roam-plugin` | [npm](https://www.npmjs.com/package/@elyx-design/pi-roam-plugin) · [Demo](https://elyx.design) |

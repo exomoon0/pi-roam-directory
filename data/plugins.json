@@ -1106,6 +1106,20 @@
     "notes": "v0.1.0. Requires pi.harness and pi.sessions."
   },
   {
+    "id": "afterlight.answers",
+    "name": "Afterlight",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Turn a short JSON tool call into an interactive scene, live math graph, wildfire, or night sky inside a Pi Roam conversation with zero extra tokens when dragging controls.",
+    "repo_url": "https://github.com/omarjmh/afterlight",
+    "demo_url": "https://omarjmh.github.io/afterlight/",
+    "install_cmd": "pi-roam plugin install https://github.com/omarjmh/afterlight",
+    "author_name": "omarjmh",
+    "author_github": "https://github.com/omarjmh",
+    "verified_source": "GitHub plugin.json manifest omarjmh/afterlight/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.3.0. Local renderer handles dragging and slider controls with zero extra model calls/tokens; requires pi.harness, pi.transcript; also ships standalone Vercel TUI, Pi CLI extension, and MCP server."
+  },
+  {
     "id": "bestdonger.aurora-glass",
     "name": "Aurora Glass",
     "scope": "pi-roam",
