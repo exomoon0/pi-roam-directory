@@ -490,6 +490,20 @@
     "notes": "v0.1.0. Requires pi.harness."
   },
   {
+    "id": "posvdm.compaction-thresholds",
+    "name": "Compaction Thresholds",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Sets, per model, how many tokens of context start automatic compaction.",
+    "repo_url": "https://github.com/PosvdM/pi-roam-compaction-thresholds",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/PosvdM/pi-roam-compaction-thresholds",
+    "author_name": "PosvdM",
+    "author_github": "https://github.com/PosvdM",
+    "verified_source": "GitHub plugin.json manifest PosvdM/pi-roam-compaction-thresholds/plugin.json (branch main); checked 2026-12-22",
+    "notes": "v0.1.0. Requires pi.harness and pi.providers."
+  },
+  {
     "id": "local.computejobs",
     "name": "Compute Jobs",
     "scope": "pi-roam",
@@ -784,6 +798,20 @@
     "notes": "v0.1.0. Web search through the session owner's OpenAI Codex sign-in; from IliaFF personal plugin monorepo."
   },
   {
+    "id": "forge.exa",
+    "name": "Exa",
+    "scope": "pi-roam",
+    "category": "Search, Web & Browsing",
+    "description": "Web search, cited answers, research runs and Websets in a private workbench.",
+    "repo_url": "https://github.com/forge-z/pi-roam-apps/tree/main/plugins/exa",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/plugins/exa",
+    "author_name": "forge-z",
+    "author_github": "https://github.com/forge-z",
+    "verified_source": "GitHub plugin.json manifest forge-z/pi-roam-apps/plugins/exa/plugin.json (branch main); checked 2026-12-22",
+    "notes": "v0.1.0. Requires pi.secrets and an Exa API key."
+  },
+  {
     "id": "kagi",
     "name": "Kagi",
     "scope": "pi-roam",
@@ -796,6 +824,20 @@
     "author_github": "https://github.com/danieroux",
     "verified_source": "GitHub plugin.json manifest danieroux/pi-roam-kagi-search/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Requires pi.harness, pi.secrets, and a Kagi API key."
+  },
+  {
+    "id": "toure.on0ma",
+    "name": "On0ma",
+    "scope": "pi-roam",
+    "category": "Search, Web & Browsing",
+    "description": "Compare brand names across INPI France and EU trademarks, RNE companies and RDAP domains.",
+    "repo_url": "https://github.com/sinlalune/on0ma",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/sinlalune/on0ma",
+    "author_name": "sinlalune",
+    "author_github": "https://github.com/sinlalune",
+    "verified_source": "GitHub plugin.json manifest sinlalune/on0ma/plugin.json (branch main); checked 2026-12-22",
+    "notes": "v0.1.9. French/EU trademark, company registry and domain lookup."
   },
   {
     "id": "rolandkakonyi.browser",
@@ -910,6 +952,20 @@
     "notes": "v0.2.2. Requires T3 Code's speech runtime plus Qwen3 ASR 0.6B Q8_0 installed on the Pi server under the same OS account; tested with Pi Roam 1.10.0 on Linux; no speech API key required; browser needs microphone access over HTTPS or localhost."
   },
   {
+    "id": "jalco.spotify",
+    "name": "SpotiPi",
+    "scope": "pi-roam",
+    "category": "Voice, Dictation & Media",
+    "description": "Spotify in Pi Roam: what's playing, playback controls, search and queue, devices, playlists, liked songs, and agent tools.",
+    "repo_url": "https://github.com/jal-co/pi-roam-spotify",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/jal-co/pi-roam-spotify",
+    "author_name": "Justin Levine",
+    "author_github": "https://github.com/jal-co",
+    "verified_source": "GitHub plugin.json manifest jal-co/pi-roam-spotify/plugin.json (branch main); checked 2026-12-22",
+    "notes": "v0.1.0. Requires pi.things, pi.coding, pi.auth, pi.secrets, pi.harness and Spotify OAuth."
+  },
+  {
     "id": "atlas.voice",
     "name": "Voice",
     "scope": "pi-roam",
@@ -980,6 +1036,20 @@
     "notes": "v0.3.0. Gives GPT-6.3 Astra a per-turn deadline and local clock with Sign in with ChatGPT; off by default; install the persistent-reasoning folder individually."
   },
   {
+    "id": "forge.scheduler",
+    "name": "Pi Scheduler",
+    "scope": "pi-roam",
+    "category": "Automation & Scheduling",
+    "description": "Persistent one-time and recurring reminders for Pi Telegram.",
+    "repo_url": "https://github.com/forge-z/pi-roam-apps/tree/main/plugins/scheduler",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/plugins/scheduler",
+    "author_name": "forge-z",
+    "author_github": "https://github.com/forge-z",
+    "verified_source": "GitHub plugin.json manifest forge-z/pi-roam-apps/plugins/scheduler/plugin.json (branch main); checked 2026-12-22",
+    "notes": "v0.2.0. Pairs with forge.telegram for persistent scheduled reminders."
+  },
+  {
     "id": "atlas.schedule",
     "name": "Schedule",
     "scope": "pi-roam",
@@ -1048,6 +1118,20 @@
     "author_github": "https://github.com/bestdonger",
     "verified_source": "GitHub plugin.json manifest bestdonger/pi-roam-aurora-glass/plugin.json (branch main); checked 2026-12-22",
     "notes": "v1.3.0. Customizable animated aurora and liquid-glass theme; live preview on GitHub Pages; README in English and Chinese."
+  },
+  {
+    "id": "shaun.copy-block",
+    "name": "Copy block",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Right-click a table or block quote in a transcript to copy it as Markdown.",
+    "repo_url": "https://github.com/scnewma/pi-roam-plugins/tree/main/copy-block",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/copy-block",
+    "author_name": "Shaun Newman",
+    "author_github": "https://github.com/scnewma",
+    "verified_source": "GitHub plugin.json manifest scnewma/pi-roam-plugins/copy-block/plugin.json (branch main); checked 2026-12-22",
+    "notes": "v0.1.0."
   },
   {
     "id": "elyx",
@@ -1468,6 +1552,20 @@
     "author_github": "https://github.com/IliaFF",
     "verified_source": "GitHub plugin.json manifest IliaFF/my_pi_roam/plugins/token-speed/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Live generation speed and first-token latency in the composer; from IliaFF personal plugin monorepo."
+  },
+  {
+    "id": "tokenmeter.roam",
+    "name": "Token Speed for Pi Roam",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Shows the latest response speed and a weighted average in the Pi Roam composer footer.",
+    "repo_url": "https://github.com/cchriso/pi-roam-token-speed",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/cchriso/pi-roam-token-speed",
+    "author_name": "cchriso",
+    "author_github": "https://github.com/cchriso",
+    "verified_source": "GitHub plugin.json manifest cchriso/pi-roam-token-speed/plugin.json (branch main); checked 2026-12-22",
+    "notes": "v0.1.2. Requires pi.sessions and pi.transcript."
   },
   {
     "id": "nmilian.tps",
