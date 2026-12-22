@@ -153,6 +153,23 @@
     "notes": "v1.0.1. Linux sandbox machine for Pi Roam: edit files, run commands over SSH and preview the live app beside chat; Cubicle handles SSH keys. Author ship post by Dries (@Steen3S) https://x.com/Steen3S/status/2135277114387493269; also mentioned by @pidotdev https://x.com/pidotdev/status/2135086931742728508."
   },
   {
+    "id": "fly.sprites",
+    "name": "Fly Sprite for Pi Roam",
+    "scope": "pi-roam",
+    "category": "Sandboxes & Machines",
+    "description": "Run Pi Roam sessions on persistent Fly.io Sprites with checkpoint save, restore and fork from machine settings.",
+    "repo_url": "https://github.com/superfly/pi-roam-sprites",
+    "demo_url": "https://sprites.dev",
+    "install_cmd": "pi-roam plugin install git:github.com/superfly/pi-roam-sprites",
+    "author_name": "fly.io",
+    "author_x": null,
+    "author_github": "https://github.com/superfly",
+    "tweet_url": null,
+    "tweet_date": null,
+    "verified_source": "GitHub plugin.json manifest superfly/pi-roam-sprites/plugin.json (branch main); checked 2026-12-22",
+    "notes": "v0.6.0. Requires pi.secrets and Fly.io Sprites credentials."
+  },
+  {
     "id": "badlogic.gondolin",
     "name": "Gondolin sandboxes",
     "scope": "pi-roam",
@@ -202,6 +219,23 @@
     "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest tuist/tuist/pi-sandbox/roam/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/tuistdev)",
     "notes": "v0.0.0. Linux and macOS sandboxes from Tuist as machines; Macs include Xcode and iOS simulators. Ships in npm @tuist/pi-sandbox, needs Pi Roam 1.11+ and Tuist sign-in; Tuist bills while a sandbox runs."
+  },
+  {
+    "id": "ultimate.claude-code",
+    "name": "Claude Code",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "A model provider that sends requests through the claude command installed on the Pi's machine, with that command's own login.",
+    "repo_url": "https://github.com/HazAT/pi-roam-plugins/tree/main/plugins/claude-code",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/HazAT/pi-roam-plugins",
+    "author_name": "Daniel Griesser",
+    "author_x": "@DanielGri",
+    "author_github": "https://github.com/HazAT",
+    "tweet_url": null,
+    "tweet_date": null,
+    "verified_source": "GitHub plugin.json manifest HazAT/pi-roam-plugins/plugins/claude-code/plugin.json (branch main); checked 2026-12-22",
+    "notes": "v0.2.0. Requires pi.providers and pi.shell-env plus the claude CLI installed and signed in on the Pi machine."
   },
   {
     "id": "cliproxyapi",
@@ -304,6 +338,23 @@
     "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest Caismis/pi-roam-magpie/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.1. Magpie gateway model provider with dynamic catalog and vault-backed API-key sign-in; requires pi.providers, pi.auth, pi.secrets."
+  },
+  {
+    "id": "andornaut.model-filter",
+    "name": "Model filter for Pi Roam",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Provider-scoped latest, regex and best-effort recent-date filters for Pi Roam's model selection lists.",
+    "repo_url": "https://github.com/andornaut/pi-roam-model-filter",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/andornaut/pi-roam-model-filter",
+    "author_name": "Biniam Bekele",
+    "author_x": null,
+    "author_github": "https://github.com/andornaut",
+    "tweet_url": null,
+    "tweet_date": null,
+    "verified_source": "GitHub plugin.json manifest andornaut/pi-roam-model-filter/plugin.json (branch main); checked 2026-12-22",
+    "notes": "v0.1.0. Requires pi.preferences and pi.providers."
   },
   {
     "id": "local.openrouter-providers",
@@ -459,6 +510,23 @@
     "notes": "v0.1.0. Targets Pi Roam 1.10.0; requires a Pi owner account and a read-only Linear personal API key; keep the cloned folder in place; open via + > Linear or Cmd/Ctrl+Shift+L."
   },
   {
+    "id": "micromanager.studio",
+    "name": "Micromanager",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Review agent workflows, inspect QC results and manage local Git decisions as the Studio owner.",
+    "repo_url": "https://github.com/zkamiyama/pi-micromanager/tree/main/roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/roam",
+    "author_name": "zkamiyama",
+    "author_x": null,
+    "author_github": "https://github.com/zkamiyama",
+    "tweet_url": null,
+    "tweet_date": null,
+    "verified_source": "GitHub plugin.json manifest zkamiyama/pi-micromanager/roam/plugin.json (branch main); checked 2026-12-22",
+    "notes": "v1.2.1. Human-steerable control plane for Pi agent swarms."
+  },
+  {
     "id": "sawyer.nvimrpc",
     "name": "nvimrpc",
     "scope": "pi-roam",
@@ -508,6 +576,23 @@
     "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest narumiruna/pi-roam-plugins/packages/btw/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.0.0. Requires pi.harness, pi.sessions, pi.providers, pi.transcript and pi.commands; side pane is temporary and has no tools; sends up to 40,000 characters of recent user messages and replies to the current model provider with no tools. From an npm-workspace monorepo (Node.js 26.15.1+; run npm ci first and install each packages/ folder separately)."
+  },
+  {
+    "id": "umarahzamy.compaction",
+    "name": "Compaction policy",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Global auto-compaction policy: compact around 330k tokens for every offered model, start background compaction at 300k, and keep the newest 30k tokens verbatim.",
+    "repo_url": "https://github.com/umarahzamy/pi-roam-compaction",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/umarahzamy/pi-roam-compaction",
+    "author_name": "umarahzamy",
+    "author_x": null,
+    "author_github": "https://github.com/umarahzamy",
+    "tweet_url": null,
+    "tweet_date": null,
+    "verified_source": "GitHub plugin.json manifest umarahzamy/pi-roam-compaction/plugin.json (branch master); checked 2026-12-22",
+    "notes": "v0.1.0. Requires pi.harness."
   },
   {
     "id": "local.computejobs",
@@ -627,6 +712,23 @@
     "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest Sawyer-Powell/systems/pi-roam/plugins/session-names/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Names each new session once from its first message using a cheap no-thinking model call (DeepSeek over OpenRouter when available); from Sawyer-Powell systems repo."
+  },
+  {
+    "id": "umarahzamy.sessionnew",
+    "name": "New in session",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "A command that opens the session area's own New… add sheet (the one behind the tab bar's + menu), where a thing made opens as a view in the session.",
+    "repo_url": "https://github.com/umarahzamy/pi-roam-session-new",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/umarahzamy/pi-roam-session-new",
+    "author_name": "umarahzamy",
+    "author_x": null,
+    "author_github": "https://github.com/umarahzamy",
+    "tweet_url": null,
+    "tweet_date": null,
+    "verified_source": "GitHub plugin.json manifest umarahzamy/pi-roam-session-new/plugin.json (branch master); checked 2026-12-22",
+    "notes": "v0.1.0. Requires pi.coding and pi.transcript."
   },
   {
     "id": "henn1001.roam-control",
@@ -848,6 +950,23 @@
     "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest IliaFF/my_pi_roam/plugins/codex-search/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Web search through the session owner's OpenAI Codex sign-in; from IliaFF personal plugin monorepo."
+  },
+  {
+    "id": "kagi",
+    "name": "Kagi",
+    "scope": "pi-roam",
+    "category": "Search, Web & Browsing",
+    "description": "Kagi Search and Extract through the official Kagi APIs, with the API key kept in Pi's vault.",
+    "repo_url": "https://github.com/danieroux/pi-roam-kagi-search",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/danieroux/pi-roam-kagi-search",
+    "author_name": "Danie Roux",
+    "author_x": "@danieroux",
+    "author_github": "https://github.com/danieroux",
+    "tweet_url": null,
+    "tweet_date": null,
+    "verified_source": "GitHub plugin.json manifest danieroux/pi-roam-kagi-search/plugin.json (branch main); checked 2026-12-22",
+    "notes": "v0.1.0. Requires pi.harness, pi.secrets, and a Kagi API key."
   },
   {
     "id": "rolandkakonyi.browser",
@@ -1122,6 +1241,23 @@
     "notes": "v0.1.0. Starts agents at set times, repeatedly, or when a webhook arrives."
   },
   {
+    "id": "posvdm.wakeup",
+    "name": "Session Wakeup (会话唤醒)",
+    "scope": "pi-roam",
+    "category": "Automation & Scheduling",
+    "description": "Wakes the main session at a scheduled time or on autopilot quota warnings and watchdog alerts.",
+    "repo_url": "https://github.com/PosvdM/pi-roam-wakeup",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/PosvdM/pi-roam-wakeup",
+    "author_name": "PosvdM",
+    "author_x": null,
+    "author_github": "https://github.com/PosvdM",
+    "tweet_url": null,
+    "tweet_date": null,
+    "verified_source": "GitHub plugin.json manifest PosvdM/pi-roam-wakeup/plugin.json (branch main); checked 2026-12-22",
+    "notes": "v0.1.0. Requires pi.harness and pi.sessions."
+  },
+  {
     "id": "bestdonger.aurora-glass",
     "name": "Aurora Glass",
     "scope": "pi-roam",
@@ -1137,6 +1273,23 @@
     "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest bestdonger/pi-roam-aurora-glass/plugin.json (branch main); checked 2026-12-22",
     "notes": "v1.3.0. Customizable animated aurora and liquid-glass theme; live preview on GitHub Pages; README in English and Chinese."
+  },
+  {
+    "id": "elyx",
+    "name": "Elyx",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Elyx designs beside a session: a live canvas for its .elyx files, and tools for its agents to show and render them.",
+    "repo_url": "https://www.npmjs.com/package/@elyx-design/pi-roam-plugin",
+    "demo_url": "https://elyx.design",
+    "install_cmd": "pi-roam plugin install npm:@elyx-design/pi-roam-plugin",
+    "author_name": "Emanuel Sá",
+    "author_x": "@emanuelsa",
+    "author_github": null,
+    "tweet_url": null,
+    "tweet_date": null,
+    "verified_source": "npm package @elyx-design/pi-roam-plugin@0.1.0 plugin.json manifest; checked 2026-12-22",
+    "notes": "v0.1.0. Requires pi.environments, pi.files, pi.harness, and pi.sign-in."
   },
   {
     "id": "narumiruna.fonts",

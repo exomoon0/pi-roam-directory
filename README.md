@@ -4,7 +4,7 @@ A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Eare
 
 Last verified: **2026-12-22** (UTC).
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (112 community Pi Roam plugins across 72 public repositories)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (121 community Pi Roam plugins across 80 public repositories and packages)
 
 ## Contents
 
@@ -52,7 +52,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-112 verified community plugins across 72 repositories, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+121 verified community plugins across 80 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 ### Approvals, Secrets & Sign-in
 
@@ -69,36 +69,39 @@ _6 plugins_
 
 ### Sandboxes & Machines
 
-_6 plugins_
+_7 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
 | **[Bunker](https://github.com/thurstonsand/ansiblonomicon/tree/main/bootstrap/capabilities/roam/plugin)** `yorha.bunker`<br>v1.0.0 | The SSH machines this Pi's sessions work on. | [Thurston Sandberg](https://github.com/thurstonsand) | `pi-roam plugin install <checkout>/bootstrap/capabilities/roam/plugin` | [GitHub](https://github.com/thurstonsand/ansiblonomicon/tree/main/bootstrap/capabilities/roam/plugin) |
 | **[Codewire](https://github.com/codewiresh/pi-roam-codewire)** `codewire.environments`<br>v0.1.4 | Give your Pi Roam agent isolated Codewire Cloud Sandboxes and Local VMs with credential-proxy security, instant suspend/resume, snapshots, and live previews beside the chat. | [Codewire](https://github.com/codewiresh) | `pi-roam plugin install https://github.com/codewiresh/pi-roam-codewire` | [GitHub](https://github.com/codewiresh/pi-roam-codewire) · [Demo](https://codewire.sh) |
 | **[Cubicle](https://github.com/cubicle-hq/pi-roam-cubicle)** `cubicle.boxes`<br>v1.0.1 | Give your Pi Roam agent a Linux sandbox. Edit files, run commands over SSH, and try your live app beside the chat. Cubicle handles SSH key setup. | [Dries (cubicle-hq)](https://github.com/cubicle-hq) (@Steen3S) | `pi-roam plugin install https://github.com/cubicle-hq/pi-roam-cubicle` | [GitHub](https://github.com/cubicle-hq/pi-roam-cubicle) · [Demo](https://cubicle.sh) · [X post](https://x.com/Steen3S/status/2135277114387493269) |
+| **[Fly Sprite for Pi Roam](https://github.com/superfly/pi-roam-sprites)** `fly.sprites`<br>v0.6.0 | Run Pi Roam sessions on persistent Fly.io Sprites with checkpoint save, restore and fork from machine settings. | [fly.io](https://github.com/superfly) | `pi-roam plugin install git:github.com/superfly/pi-roam-sprites` | [GitHub](https://github.com/superfly/pi-roam-sprites) · [Demo](https://sprites.dev) |
 | **[Gondolin sandboxes](https://github.com/badlogic/pi-roam-gondolin)** `badlogic.gondolin`<br>v0.1.0 | Gondolin sandboxes as machines: sessions' agents work inside a local Linux micro-VM, with the folders and network hosts you allow. | [Mario Zechner](https://github.com/badlogic) (@badlogicgames) | `pi-roam plugin install https://github.com/badlogic/pi-roam-gondolin` | [GitHub](https://github.com/badlogic/pi-roam-gondolin) |
 | **[Sprites](https://github.com/superfly/sprites-pi-roam)** `flydotio.sprites`<br>v0.1.0 | Sprites as machines: sessions work in a Sprite, a persistent Linux VM on Fly.io. | [fly.io](https://github.com/superfly) | `pi-roam plugin install git:github.com/superfly/sprites-pi-roam` | [GitHub](https://github.com/superfly/sprites-pi-roam) · [Demo](https://sprites.dev) |
 | **[Tuist sandboxes](https://github.com/tuist/tuist/tree/main/pi-sandbox/roam)** `tuist.sandboxes`<br>v0.0.0 | Linux and macOS sandboxes from Tuist as machines. The Macs come with Xcode and iOS simulators. | [Tuist](https://github.com/tuist) (@tuistdev) | `pi-roam plugin install npm:@tuist/pi-sandbox` | [GitHub](https://github.com/tuist/tuist/tree/main/pi-sandbox/roam) · [Demo](https://tuist.dev) |
 
 ### Models & Providers
 
-_9 plugins_
+_11 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
+| **[Claude Code](https://github.com/HazAT/pi-roam-plugins/tree/main/plugins/claude-code)** `ultimate.claude-code`<br>v0.2.0 | A model provider that sends requests through the claude command installed on the Pi's machine, with that command's own login. | [Daniel Griesser](https://github.com/HazAT) (@DanielGri) | `pi-roam plugin install git:github.com/HazAT/pi-roam-plugins` | [GitHub](https://github.com/HazAT/pi-roam-plugins/tree/main/plugins/claude-code) |
 | **[CLIProxyAPI](https://github.com/jalaxy33/pi-roam-dotfiles/tree/main/server/default/plugins/cliproxyapi)** `cliproxyapi`<br>v0.1.0 | Model provider for CLIProxyAPI: enter a base URL and API key to fetch and refresh its model list. | [jalaxy33](https://github.com/jalaxy33) | `pi-roam plugin install <checkout>/server/default/plugins/cliproxyapi  # or clone whole repo to ~/.config/pi` | [GitHub](https://github.com/jalaxy33/pi-roam-dotfiles/tree/main/server/default/plugins/cliproxyapi) |
 | **[Fast](https://github.com/jbly-dev/pi-roam-plugins/tree/main/fast)** `roam.fast`<br>v0.1.0 | Choose Default, Fast or Ultra Fast OpenAI and Codex processing speed per place for agent requests in Pi Roam. | [jbly-dev](https://github.com/jbly-dev) | `pi-roam plugin install ./fast  # from repo clone; install only the fast/ folder` | [GitHub](https://github.com/jbly-dev/pi-roam-plugins/tree/main/fast) |
 | **[Google AI Subscription](https://github.com/vitillo/pi-google-subscription)** `roberto.google.subscription`<br>v0.1.0 | Use your Google AI subscription (via pi CLI login) as a model provider in Pi Roam. | [Roberto Vitillo](https://github.com/vitillo) | `pi-roam plugin install git:github.com/vitillo/pi-google-subscription` | [GitHub](https://github.com/vitillo/pi-google-subscription) |
 | **[llama.cpp for Pi Roam](https://github.com/andornaut/pi-roam-llama-cpp)** `andornaut.llama-cpp`<br>v0.1.0 | Live llama.cpp router models for Pi Roam, with OpenAI-compatible chat and automatic catalog refresh. | [Biniam Bekele](https://github.com/andornaut) | `pi-roam plugin install git:github.com/andornaut/pi-roam-llama-cpp` | [GitHub](https://github.com/andornaut/pi-roam-llama-cpp) |
 | **[Mac Studio](https://github.com/jan-bures/pi-roam-plugins/tree/main/mac-studio/plugin)** `local.macstudio`<br>v0.1.0 | Auto-discovers and refreshes models from the local Mac Studio gateway. | [Jan Bureš](https://github.com/jan-bures) (@janbures12) | `pi-roam plugin install "$PWD/mac-studio/plugin" --yes  # run from repo root` | [GitHub](https://github.com/jan-bures/pi-roam-plugins/tree/main/mac-studio/plugin) |
 | **[Magpie](https://github.com/Caismis/pi-roam-magpie)** `magpie.roam`<br>v0.1.1 | Add a Magpie gateway as a Pi Roam model provider, with a dynamic model catalog and secure API-key sign-in. | [Caismis](https://github.com/Caismis) | `pi-roam plugin install npm:pi-roam-magpie` | [GitHub](https://github.com/Caismis/pi-roam-magpie) |
+| **[Model filter for Pi Roam](https://github.com/andornaut/pi-roam-model-filter)** `andornaut.model-filter`<br>v0.1.0 | Provider-scoped latest, regex and best-effort recent-date filters for Pi Roam's model selection lists. | [Biniam Bekele](https://github.com/andornaut) | `pi-roam plugin install git:github.com/andornaut/pi-roam-model-filter` | [GitHub](https://github.com/andornaut/pi-roam-model-filter) |
 | **[OpenRouter Providers](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/openrouter-providers)** `local.openrouter-providers`<br>v0.1.0 | Compare OpenRouter endpoints and pin one for a conversation. | [IliaFF](https://github.com/IliaFF) | `pi-roam plugin install ./plugins/openrouter-providers  # from checkout of IliaFF/my_pi_roam` | [GitHub](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/openrouter-providers) |
 | **[pi-endpoints](https://github.com/PosvdM/pi-endpoints/tree/main/src/roam)** `posvdm.endpoints`<br>v0.8.0 | Use models through your own API service (CLIProxyAPI, Magpie, new-api relays): its catalog, protocols and limits are read from the service, and you pick which models to enable. | [PosvdM](https://github.com/PosvdM) | `pi-roam plugin install npm:pi-endpoints` | [GitHub](https://github.com/PosvdM/pi-endpoints/tree/main/src/roam) |
 | **[pi-roam-cliproxyapi-provider](https://github.com/ipfans/pi-roam-cliproxyapi-provider)** `com.acgso.cliproxyapi`<br>v0.1.0 | Discover and use CLIProxyAPI models in Pi Roam. | [ipfans](https://github.com/ipfans) (@janxin) | `pi-roam plugin install npm:pi-roam-cliproxyapi-provider` | [GitHub](https://github.com/ipfans/pi-roam-cliproxyapi-provider) |
 
 ### Git, Code & Developer Tools
 
-_8 plugins_
+_9 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -108,16 +111,18 @@ _8 plugins_
 | **[Git workspaces](https://github.com/jbly-dev/pi-roam-plugins/tree/main/workspaces)** `roam.workspaces`<br>v0.6.0 | Isolate new project sessions and workers in Git worktrees, with a persistent Lander queue that tests and lands verified commits. | [jbly-dev](https://github.com/jbly-dev) | `pi-roam plugin install "$P" --pi "$PI_NAME"  # stage first: cd workspaces && npm ci --ignore-scripts && node stage.mjs "$P"` | [GitHub](https://github.com/jbly-dev/pi-roam-plugins/tree/main/workspaces) |
 | **[GitHub](https://github.com/PepijnSenders/pi-roam-plugins/tree/main/github)** `atlas.github`<br>v0.3.1 | A coding session's pull request: its checks, reviews and open review threads, read with the gh command on the session's machine, and watched for the agent, who gets a message when it changes. | [Pepijn Senders](https://github.com/PepijnSenders) | `pi-roam plugin install git:github.com/PepijnSenders/pi-roam-plugins@v0.5.0 --yes` | [GitHub](https://github.com/PepijnSenders/pi-roam-plugins/tree/main/github) |
 | **[Linear](https://github.com/moor84/pi-roam-linear)** `local.linear`<br>v0.1.0 | Browse active Linear tickets by project in a session side pane, remembering the chosen project per Pi project or working folder. | [Mikhail Medvedev](https://github.com/moor84) | `pi-roam plugin install "$PWD"  # run inside a clone of moor84/pi-roam-linear` | [GitHub](https://github.com/moor84/pi-roam-linear) |
+| **[Micromanager](https://github.com/zkamiyama/pi-micromanager/tree/main/roam)** `micromanager.studio`<br>v1.2.1 | Review agent workflows, inspect QC results and manage local Git decisions as the Studio owner. | [zkamiyama](https://github.com/zkamiyama) | `pi-roam plugin install <checkout>/roam` | [GitHub](https://github.com/zkamiyama/pi-micromanager/tree/main/roam) |
 | **[nvimrpc](https://github.com/Sawyer-Powell/systems/tree/main/pi-roam/plugins/nvimrpc)** `sawyer.nvimrpc`<br>v0.1.0 | Let Pi sessions read and edit running Neovim buffers over a WebSocket, with visible agent locks and selection-scoped prompts. | [Sawyer Powell](https://github.com/Sawyer-Powell) | `pi-roam plugin install <checkout>/pi-roam/plugins/nvimrpc` | [GitHub](https://github.com/Sawyer-Powell/systems/tree/main/pi-roam/plugins/nvimrpc) |
 | **[Worktrees](https://github.com/PepijnSenders/pi-roam-plugins/tree/main/worktrees)** `atlas.worktrees`<br>v0.1.1 | Each new session of a project gets its own git worktree and branch, on the machine the project lives on. | [Pepijn Senders](https://github.com/PepijnSenders) | `pi-roam plugin install git:github.com/PepijnSenders/pi-roam-plugins@v0.5.0 --yes` | [GitHub](https://github.com/PepijnSenders/pi-roam-plugins/tree/main/worktrees) |
 
 ### Context & Session Tools
 
-_7 plugins_
+_8 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
 | **[BTW](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/btw)** `narumiruna.btw`<br>v0.0.0 | Ask temporary side questions in a pane beside a conversation without interrupting the main agent, using recent conversation context. | [narumiruna](https://github.com/narumiruna) | `pi-roam plugin install ./packages/btw  # from repo root after npm ci` | [GitHub](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/btw) |
+| **[Compaction policy](https://github.com/umarahzamy/pi-roam-compaction)** `umarahzamy.compaction`<br>v0.1.0 | Global auto-compaction policy: compact around 330k tokens for every offered model, start background compaction at 300k, and keep the newest 30k tokens verbatim. | [umarahzamy](https://github.com/umarahzamy) | `pi-roam plugin install git:github.com/umarahzamy/pi-roam-compaction` | [GitHub](https://github.com/umarahzamy/pi-roam-compaction) |
 | **[Compute Jobs](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/compute-jobs)** `local.computejobs`<br>v0.1.0 | Background jobs on session machines with status, output and optional agent follow-up. | [IliaFF](https://github.com/IliaFF) | `pi-roam plugin install ./plugins/compute-jobs  # from checkout of IliaFF/my_pi_roam` | [GitHub](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/compute-jobs) |
 | **[Context Fold](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/context-fold)** `local.contextfold`<br>v0.7.0 | Fold old tool output out of model requests without changing the transcript. | [IliaFF](https://github.com/IliaFF) | `pi-roam plugin install ./plugins/context-fold  # from checkout of IliaFF/my_pi_roam` | [GitHub](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/context-fold) |
 | **[Pi Remote Session](https://github.com/tavon-ai/pi-remote-session/tree/main/roam)** `tavon.remote-session`<br>v0.3.0 | Keep using local Pi CLI tools, files and models while saving transcripts into native Roam sessions you can browse and resume. | [Matthias Lübken](https://github.com/luebken) (@luebken) | `npm install -g @tavon-ai/pir  # then stage $(npm root -g)/@tavon-ai/pir/roam -> pi-roam plugin check -> copy to plugin dir -> pi-roam apply` | [GitHub](https://github.com/tavon-ai/pi-remote-session/tree/main/roam) · [X post](https://x.com/luebken/status/2135348340665835774) |
@@ -127,11 +132,12 @@ _7 plugins_
 
 ### Session Sidebar & Organization
 
-_5 plugins_
+_6 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
 | **[Automatic Session Names](https://github.com/Sawyer-Powell/systems/tree/main/pi-roam/plugins/session-names)** `sawyer.session-names`<br>v0.1.0 | Names each new session once, from its first message, with a short title made by a cheap no-thinking DeepSeek call. | [Sawyer Powell](https://github.com/Sawyer-Powell) | `pi-roam plugin install <checkout>/pi-roam/plugins/session-names` | [GitHub](https://github.com/Sawyer-Powell/systems/tree/main/pi-roam/plugins/session-names) |
+| **[New in session](https://github.com/umarahzamy/pi-roam-session-new)** `umarahzamy.sessionnew`<br>v0.1.0 | A command that opens the session area's own New… add sheet (the one behind the tab bar's + menu), where a thing made opens as a view in the session. | [umarahzamy](https://github.com/umarahzamy) | `pi-roam plugin install git:github.com/umarahzamy/pi-roam-session-new` | [GitHub](https://github.com/umarahzamy/pi-roam-session-new) |
 | **[Roam Control](https://github.com/henn1001/pi-roam-stuff/tree/master/packages/roam-control)** `henn1001.roam-control`<br>v0.1.0 | Owner-authenticated HTTP access to sessions. | [henn1001](https://github.com/henn1001) | `pi-roam plugin install https://github.com/henn1001/pi-roam-stuff.git --yes` | [GitHub](https://github.com/henn1001/pi-roam-stuff/tree/master/packages/roam-control) |
 | **[T3 Thread](https://github.com/xingkaixin/pi-roam-plugins/tree/main/pi-roam-t3-thread)** `xingkaixin.t3-thread`<br>v0.1.0 | Organize Coding sessions by what needs your attention, with snooze and settle actions. | [Kevin (xingkaixin)](https://github.com/xingkaixin) (@xingkaixin) | `pi-roam plugin install git:github.com/xingkaixin/pi-roam-plugins` | [GitHub](https://github.com/xingkaixin/pi-roam-plugins/tree/main/pi-roam-t3-thread) · [X post](https://x.com/xingkaixin/status/2135223580866801905) |
 | **[Tasks](https://github.com/Soleone/pi-roam-tasks)** `soleone.tasks`<br>v0.2.9 | Show the current project's Tasks category and bring a task into the session draft. | [Dennis Theisen](https://github.com/Soleone) (@soleone) | `pi-roam plugin install git:github.com/Soleone/pi-roam-tasks@v0.2.9` | [GitHub](https://github.com/Soleone/pi-roam-tasks) |
@@ -153,12 +159,13 @@ _7 plugins_
 
 ### Search, Web & Browsing
 
-_6 plugins_
+_7 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
 | **[Browser](https://github.com/jan-bures/pi-roam-plugins/tree/main/browser/plugin)** `local.browser`<br>v0.1.0 | A browser beside the chat that you and the agent share: it runs on Pi's machine, and both see and use the same pages. | [Jan Bureš](https://github.com/jan-bures) (@janbures12) | `pi-roam plugin install "$PWD/browser/plugin" --yes  # run from repo root` | [GitHub](https://github.com/jan-bures/pi-roam-plugins/tree/main/browser/plugin) |
 | **[Codex Web Search](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/codex-search)** `my-pi-roam.codex-search`<br>v0.1.0 | Search the public web with the session's OpenAI Codex sign-in. | [IliaFF](https://github.com/IliaFF) | `pi-roam plugin install ./plugins/codex-search  # from checkout of IliaFF/my_pi_roam` | [GitHub](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/codex-search) |
+| **[Kagi](https://github.com/danieroux/pi-roam-kagi-search)** `kagi`<br>v0.1.0 | Kagi Search and Extract through the official Kagi APIs, with the API key kept in Pi's vault. | [Danie Roux](https://github.com/danieroux) (@danieroux) | `pi-roam plugin install git:github.com/danieroux/pi-roam-kagi-search` | [GitHub](https://github.com/danieroux/pi-roam-kagi-search) |
 | **[Pi Browser](https://github.com/rolandkakonyi/pi-roam-browser)** `rolandkakonyi.browser`<br>v0.1.0 | A Chromium browser beside Pi Roam conversations, with shared control, annotations and developer tools. | [Roland Kákonyi](https://github.com/rolandkakonyi) (@rolandkdev) | `pi-roam plugin install git:github.com/rolandkakonyi/pi-roam-browser` | [GitHub](https://github.com/rolandkakonyi/pi-roam-browser) |
 | **[Provider Web Search](https://github.com/PosvdM/pi-roam-web-search)** `posvdm.web-search`<br>v0.1.0 | Gives agents web_search and url_context using the current model provider's built-in search tools and existing login, with no extra keys. | [PosvdM](https://github.com/PosvdM) | `pi-roam plugin install npm:pi-roam-web-search` | [GitHub](https://github.com/PosvdM/pi-roam-web-search) |
 | **[Roam Web Search](https://github.com/haytham818/pi-roam-plugins/tree/master/packages/roam-websearch)** `roam.websearch`<br>v0.1.0 | Web search for agents through Exa or Tavily: the owner chooses the provider and saves its API key in Pi's vault, and agents search the web with one tool. | [haytham](https://github.com/haytham818) | `pi-roam plugin install <checkout>  # clone repo, then install repo folder; root chord loads packages/*` | [GitHub](https://github.com/haytham818/pi-roam-plugins/tree/master/packages/roam-websearch) |
@@ -181,7 +188,7 @@ _8 plugins_
 
 ### Automation & Scheduling
 
-_4 plugins_
+_5 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -189,14 +196,16 @@ _4 plugins_
 | **[Schedule](https://github.com/PepijnSenders/pi-roam-plugins/tree/main/schedule)** `atlas.schedule`<br>v0.1.0 | Scheduled tasks: at set times, start a new session at a place with a prompt, so an agent does the work unattended. | [Pepijn Senders](https://github.com/PepijnSenders) | `pi-roam plugin install git:github.com/PepijnSenders/pi-roam-plugins@v0.5.0 --yes` | [GitHub](https://github.com/PepijnSenders/pi-roam-plugins/tree/main/schedule) |
 | **[Scheduled tasks](https://github.com/thehumanworks/pi-roam-plugins/tree/main/scheduled-tasks)** `nothumanwork.scheduled`<br>v0.2.0 | Prompts that run on a schedule: each run starts a new session where the task lives, or returns to the chat it was made in. | [Tomas Roda](https://github.com/thehumanworks) | `pi-roam plugin install <checkout>/scheduled-tasks  # full path via Plugins > Add plugin` | [GitHub](https://github.com/thehumanworks/pi-roam-plugins/tree/main/scheduled-tasks) |
 | **[Schedules](https://github.com/jan-bures/pi-roam-plugins/tree/main/schedules/plugin)** `local.schedules`<br>v0.1.0 | Start an agent at a time, again and again, or when a webhook arrives. | [Jan Bureš](https://github.com/jan-bures) (@janbures12) | `pi-roam plugin install "$PWD/schedules/plugin" --yes  # run from repo root` | [GitHub](https://github.com/jan-bures/pi-roam-plugins/tree/main/schedules/plugin) |
+| **[Session Wakeup (会话唤醒)](https://github.com/PosvdM/pi-roam-wakeup)** `posvdm.wakeup`<br>v0.1.0 | Wakes the main session at a scheduled time or on autopilot quota warnings and watchdog alerts. | [PosvdM](https://github.com/PosvdM) | `pi-roam plugin install git:github.com/PosvdM/pi-roam-wakeup` | [GitHub](https://github.com/PosvdM/pi-roam-wakeup) |
 
 ### UI, Themes & Accessibility
 
-_13 plugins_
+_14 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
 | **[Aurora Glass](https://github.com/bestdonger/pi-roam-aurora-glass)** `bestdonger.aurora-glass`<br>v1.3.0 | Animated auroras and glass surfaces. Search for Aurora Glass to customize your theme. | [张伟东](https://github.com/bestdonger) | `pi-roam plugin install git:github.com/bestdonger/pi-roam-aurora-glass@v1.3.0` | [GitHub](https://github.com/bestdonger/pi-roam-aurora-glass) · [Demo](https://bestdonger.github.io/pi-roam-aurora-glass/) |
+| **[Elyx](https://www.npmjs.com/package/@elyx-design/pi-roam-plugin)** `elyx`<br>v0.1.0 | Elyx designs beside a session: a live canvas for its .elyx files, and tools for its agents to show and render them. | Emanuel Sá (@emanuelsa) | `pi-roam plugin install npm:@elyx-design/pi-roam-plugin` | [npm](https://www.npmjs.com/package/@elyx-design/pi-roam-plugin) · [Demo](https://elyx.design) |
 | **[Fonts](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/fonts)** `narumiruna.fonts`<br>v0.0.0 | Choose personal fonts for the interface, chat and prose, and code and terminals, with a searchable picker of locally installed fonts. | [narumiruna](https://github.com/narumiruna) | `pi-roam plugin install ./packages/fonts  # from repo root after npm ci` | [GitHub](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/fonts) |
 | **[IME Fix](https://github.com/xingkaixin/pi-roam-plugins/tree/main/pi-roam-ime-fix)** `xingkaixin.ime-fix`<br>v0.1.0 | Keep the Enter that commits IME text from sending a Pi Roam message in WebKit. | [Kevin (xingkaixin)](https://github.com/xingkaixin) (@xingkaixin) | `pi-roam plugin install git:github.com/xingkaixin/pi-roam-plugins` | [GitHub](https://github.com/xingkaixin/pi-roam-plugins/tree/main/pi-roam-ime-fix) · [X post](https://x.com/xingkaixin/status/2135223580866801905) |
 | **[Intelligent UI](https://github.com/xingkaixin/pi-roam-plugins/tree/main/pi-roam-intelligent-ui)** `xingkaixin.intelligent-ui`<br>v0.1.0 | Compose interactive charts, comparisons, checklists and calculators in Pi conversations. | [Kevin (xingkaixin)](https://github.com/xingkaixin) (@xingkaixin) | `pi-roam plugin install git:github.com/xingkaixin/pi-roam-plugins` | [GitHub](https://github.com/xingkaixin/pi-roam-plugins/tree/main/pi-roam-intelligent-ui) · [X post](https://x.com/xingkaixin/status/2135223580866801905) |
