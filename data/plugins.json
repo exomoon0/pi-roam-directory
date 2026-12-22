@@ -9,10 +9,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install https://github.com/badlogic/pi-roam-approvals",
     "author_name": "Mario Zechner",
-    "author_x": "@badlogicgames",
     "author_github": "https://github.com/badlogic",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest badlogic/pi-roam-approvals/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Bash allow/ask/deny rules with parked tool calls, approval cards under the call and in Inbox; author calls it an example pattern (Durable beforeTool gate) more than a product."
   },
@@ -26,10 +23,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/roam/oidc",
     "author_name": "Nickolaj Jepsen",
-    "author_x": null,
     "author_github": "https://github.com/nickolaj-jepsen",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest nickolaj-jepsen/agents/roam/oidc/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Signs owners and others in with an OpenID Connect provider (Kanidm, Keycloak, Authentik) with roles by group; needs public HTTPS + public address + provider client config and pi-roam config check. Lives in nickolaj-jepsen personal repo."
   },
@@ -43,11 +37,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/rolandkakonyi/pi-roam-device-link",
     "author_name": "Roland Kákonyi",
-    "author_x": "@rolandkdev",
     "author_github": "https://github.com/rolandkakonyi",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-device-link/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/rolandkdev)",
+    "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-device-link/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v1.1.0. Requires pi.sign-in. Adds Scan QR code and Paste sign-in link actions to the signed-out screen so iPhone Home Screen web apps open the link in the right window; accepts only current-origin device-link URLs."
   },
   {
@@ -60,10 +51,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>  # clone repo, then install repo folder; root chord loads packages/*",
     "author_name": "haytham",
-    "author_x": null,
     "author_github": "https://github.com/haytham818",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest haytham818/pi-roam-plugins/packages/roam-secrets/plugin.json (branch master); checked 2026-12-22",
     "notes": "v0.1.0. Asks a person for a secret in a dialog, keeps it out of conversation, and lets agents use it within a scope and time limit; part of haytham818 monorepo."
   },
@@ -77,11 +65,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install \"$PWD/secrets/plugin\" --yes  # run from repo root",
     "author_name": "Jan Bureš",
-    "author_x": "@janbures12",
     "author_github": "https://github.com/jan-bures",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/secrets/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/janbures12)",
+    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/secrets/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Private cards where agents ask for API keys/tokens/passwords; values stay out of chat and go to owner-only files for 24 hours."
   },
   {
@@ -94,10 +79,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/pi-roam/plugins/sign-in-code",
     "author_name": "Sawyer Powell",
-    "author_x": null,
     "author_github": "https://github.com/Sawyer-Powell",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest Sawyer-Powell/systems/pi-roam/plugins/sign-in-code/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Signs in a second device by minting a 6-digit single-use code at /_pi-roam/sign-in/code/make; from Sawyer-Powell systems repo."
   },
@@ -111,10 +93,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/bootstrap/capabilities/roam/plugin",
     "author_name": "Thurston Sandberg",
-    "author_x": null,
     "author_github": "https://github.com/thurstonsand",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest thurstonsand/ansiblonomicon/bootstrap/capabilities/roam/plugin/plugin.json (branch main); checked 2026-12-22",
     "notes": "v1.0.0. Bunker: the SSH machines a Pi Roam instance works on (requires pi.ssh). Lives inside thurstonsand's personal Nix/Ansible bootstrap repo (ansiblonomicon) rather than a standalone plugin repo; install the bootstrap/capabilities/roam/plugin folder."
   },
@@ -128,10 +107,7 @@
     "demo_url": "https://codewire.sh",
     "install_cmd": "pi-roam plugin install https://github.com/codewiresh/pi-roam-codewire",
     "author_name": "Codewire",
-    "author_x": null,
     "author_github": "https://github.com/codewiresh",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest codewiresh/pi-roam-codewire/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.4. Gives agents isolated Codewire Cloud Sandboxes and Local VMs with credential-proxy security, suspend/resume, snapshots and live previews; needs Codewire CLI (cw) installed and signed in."
   },
@@ -145,12 +121,9 @@
     "demo_url": "https://cubicle.sh",
     "install_cmd": "pi-roam plugin install https://github.com/cubicle-hq/pi-roam-cubicle",
     "author_name": "Dries (cubicle-hq)",
-    "author_x": "@Steen3S",
     "author_github": "https://github.com/cubicle-hq",
-    "tweet_url": "https://x.com/Steen3S/status/2135277114387493269",
-    "tweet_date": "2026-12-22",
-    "verified_source": "GitHub plugin.json manifest cubicle-hq/pi-roam-cubicle/plugin.json (branch main); checked 2026-12-22; X posts https://x.com/Steen3S/status/2135277114387493269 and https://x.com/pidotdev/status/2135086931742728508",
-    "notes": "v1.0.1. Linux sandbox machine for Pi Roam: edit files, run commands over SSH and preview the live app beside chat; Cubicle handles SSH keys. Author ship post by Dries (@Steen3S) https://x.com/Steen3S/status/2135277114387493269; also mentioned by @pidotdev https://x.com/pidotdev/status/2135086931742728508."
+    "verified_source": "GitHub plugin.json manifest cubicle-hq/pi-roam-cubicle/plugin.json (branch main); checked 2026-12-22; X posts and",
+    "notes": "v1.0.1. Linux sandbox machine for Pi Roam: edit files, run commands over SSH and preview the live app beside chat; Cubicle handles SSH keys. Author ship post by Dries also mentioned by @pidotdev"
   },
   {
     "id": "fly.sprites",
@@ -162,10 +135,7 @@
     "demo_url": "https://sprites.dev",
     "install_cmd": "pi-roam plugin install git:github.com/superfly/pi-roam-sprites",
     "author_name": "fly.io",
-    "author_x": null,
     "author_github": "https://github.com/superfly",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest superfly/pi-roam-sprites/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.6.0. Requires pi.secrets and Fly.io Sprites credentials."
   },
@@ -179,10 +149,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install https://github.com/badlogic/pi-roam-gondolin",
     "author_name": "Mario Zechner",
-    "author_x": "@badlogicgames",
     "author_github": "https://github.com/badlogic",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest badlogic/pi-roam-gondolin/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Gondolin local Linux micro-VM sandboxes as machines, with allowed folders and network hosts; built on earendil-works/gondolin."
   },
@@ -196,10 +163,7 @@
     "demo_url": "https://sprites.dev",
     "install_cmd": "pi-roam plugin install git:github.com/superfly/sprites-pi-roam",
     "author_name": "fly.io",
-    "author_x": null,
     "author_github": "https://github.com/superfly",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest superfly/sprites-pi-roam/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Fly.io Sprites persistent Linux VMs as Pi Roam machines; agents run tools in a Sprite that wakes on demand. Requires Sprites credentials; peer dependency on @earendil-works/pi-roam (not on npm yet), so follow README for local-dev setup if needed."
   },
@@ -213,11 +177,8 @@
     "demo_url": "https://tuist.dev",
     "install_cmd": "pi-roam plugin install npm:@tuist/pi-sandbox",
     "author_name": "Tuist",
-    "author_x": "@tuistdev",
     "author_github": "https://github.com/tuist",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest tuist/tuist/pi-sandbox/roam/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/tuistdev)",
+    "verified_source": "GitHub plugin.json manifest tuist/tuist/pi-sandbox/roam/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.0.0. Linux and macOS sandboxes from Tuist as machines; Macs include Xcode and iOS simulators. Ships in npm @tuist/pi-sandbox, needs Pi Roam 1.11+ and Tuist sign-in; Tuist bills while a sandbox runs."
   },
   {
@@ -230,10 +191,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/HazAT/pi-roam-plugins",
     "author_name": "Daniel Griesser",
-    "author_x": "@DanielGri",
     "author_github": "https://github.com/HazAT",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest HazAT/pi-roam-plugins/plugins/claude-code/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.2.0. Requires pi.providers and pi.shell-env plus the claude CLI installed and signed in on the Pi machine."
   },
@@ -247,10 +205,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/server/default/plugins/cliproxyapi  # or clone whole repo to ~/.config/pi",
     "author_name": "jalaxy33",
-    "author_x": null,
     "author_github": "https://github.com/jalaxy33",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest jalaxy33/pi-roam-dotfiles/server/default/plugins/cliproxyapi/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. CLIProxyAPI model provider (enter base URL and API key, fetch/refresh model list) from jalaxy33's personal pi-roam-dotfiles repo cloned into ~/.config/pi; community reference rather than a packaged release."
   },
@@ -264,10 +219,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./fast  # from repo clone; install only the fast/ folder",
     "author_name": "jbly-dev",
-    "author_x": null,
     "author_github": "https://github.com/jbly-dev",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest jbly-dev/pi-roam-plugins/fast/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Requires pi.harness and pi.providers; targets Pi Roam 1.10+; sets service_tier priority (Fast) or ultrafast for selected GPT models (Ultra Fast) on built-in OpenAI/OpenAI Codex responses only; paid modes can increase costs and eligibility is not guaranteed; install the folder, not the repo root."
   },
@@ -281,10 +233,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/vitillo/pi-google-subscription",
     "author_name": "Roberto Vitillo",
-    "author_x": null,
     "author_github": "https://github.com/vitillo",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest vitillo/pi-google-subscription/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Uses your Google AI subscription (via pi CLI login) as a model provider in Pi Roam; requires Pi CLI installed on the same machine or PI_CLI_BIN set."
   },
@@ -298,10 +247,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/andornaut/pi-roam-llama-cpp",
     "author_name": "Biniam Bekele",
-    "author_x": null,
     "author_github": "https://github.com/andornaut",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest andornaut/pi-roam-llama-cpp/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Discovers live llama.cpp router models and uses OpenAI-compatible chat with automatic catalog refresh."
   },
@@ -315,11 +261,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install \"$PWD/mac-studio/plugin\" --yes  # run from repo root",
     "author_name": "Jan Bureš",
-    "author_x": "@janbures12",
     "author_github": "https://github.com/jan-bures",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/mac-studio/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/janbures12)",
+    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/mac-studio/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Auto-discovers and refreshes models from a local Mac Studio gateway."
   },
   {
@@ -332,10 +275,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install npm:pi-roam-magpie",
     "author_name": "Caismis",
-    "author_x": null,
     "author_github": "https://github.com/Caismis",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest Caismis/pi-roam-magpie/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.1. Magpie gateway model provider with dynamic catalog and vault-backed API-key sign-in; requires pi.providers, pi.auth, pi.secrets."
   },
@@ -349,10 +289,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/andornaut/pi-roam-model-filter",
     "author_name": "Biniam Bekele",
-    "author_x": null,
     "author_github": "https://github.com/andornaut",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest andornaut/pi-roam-model-filter/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Requires pi.preferences and pi.providers."
   },
@@ -366,10 +303,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./plugins/openrouter-providers  # from checkout of IliaFF/my_pi_roam",
     "author_name": "IliaFF",
-    "author_x": null,
     "author_github": "https://github.com/IliaFF",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest IliaFF/my_pi_roam/plugins/openrouter-providers/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Compares OpenRouter endpoints and pins one for a conversation; from IliaFF personal plugin monorepo."
   },
@@ -383,10 +317,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install npm:pi-endpoints",
     "author_name": "PosvdM",
-    "author_x": null,
     "author_github": "https://github.com/PosvdM",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest PosvdM/pi-endpoints/src/roam/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.8.0. Uses models through your own API service (CLIProxyAPI, Magpie, new-api relays): catalog, protocols and limits come from the service and you enable selected models. Also Pi CLI compatible (pi install npm:pi-endpoints); manifest lives at src/roam/plugin.json."
   },
@@ -400,11 +331,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install npm:pi-roam-cliproxyapi-provider",
     "author_name": "ipfans",
-    "author_x": "@janxin",
     "author_github": "https://github.com/ipfans",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest ipfans/pi-roam-cliproxyapi-provider/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/janxin)",
+    "verified_source": "GitHub plugin.json manifest ipfans/pi-roam-cliproxyapi-provider/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Discovers and uses CLIProxyAPI models in Pi Roam; published on npm as pi-roam-cliproxyapi-provider."
   },
   {
@@ -417,11 +345,8 @@
     "demo_url": "https://clove.fast",
     "install_cmd": "pi-roam plugin install git:github.com/theskumar/pi-roam-clove",
     "author_name": "Saurabh Kumar",
-    "author_x": "@_theskumar",
     "author_github": "https://github.com/theskumar",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest theskumar/pi-roam-clove/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/_theskumar)",
+    "verified_source": "GitHub plugin.json manifest theskumar/pi-roam-clove/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.2.1. Makes agents use clove in repositories clove manages and blocks git worktree add there; requires clove."
   },
   {
@@ -434,11 +359,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/PriNova/cua-driver",
     "author_name": "PriNova | Tino Wening",
-    "author_x": "@TinoWening",
     "author_github": "https://github.com/PriNova",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest PriNova/cua-driver/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/TinoWening)",
+    "verified_source": "GitHub plugin.json manifest PriNova/cua-driver/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.1. Windows desktop automation with a persistent CUA REPL and explicit per-app approvals; also packaged as a standalone Pi extension, but includes a Pi Roam plugin manifest."
   },
   {
@@ -451,11 +373,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install .  # from a checkout",
     "author_name": "nicabar",
-    "author_x": "@nicabar",
     "author_github": "https://github.com/nicabarnimble",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest nicabarnimble/pi-roam-datastar/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/nicabar)",
+    "verified_source": "GitHub plugin.json manifest nicabarnimble/pi-roam-datastar/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Authenticated server-rendered Datastar counter example plugin (thing with persisted state and viewer/participant grants); loaded manually and opened at /x/nicabar.datastar/counter/.../open. Developer sample."
   },
   {
@@ -468,10 +387,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install \"$P\" --pi \"$PI_NAME\"  # stage first: cd workspaces && npm ci --ignore-scripts && node stage.mjs \"$P\"",
     "author_name": "jbly-dev",
-    "author_x": null,
     "author_github": "https://github.com/jbly-dev",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest jbly-dev/pi-roam-plugins/workspaces/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.6.0. Requires pi.harness, pi.sessions, pi.environments, pi.coding and pi.transcript; Pi Roam 1.10+ with local POSIX storage, Git worktrees, /bin/sh, Node 26.15.1+ and npm; README says verify and stage a standalone folder with workspaces/stage.mjs and install only that staged path, never the repo root; push is off unless configured."
   },
@@ -485,10 +401,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/PepijnSenders/pi-roam-plugins@v0.5.0 --yes",
     "author_name": "Pepijn Senders",
-    "author_x": null,
     "author_github": "https://github.com/PepijnSenders",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest PepijnSenders/pi-roam-plugins/github/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.3.1. Shows a coding session's PR checks, reviews and open threads by reading them with gh on the session machine, and watches PRs for the agent; needs gh installed and signed in on every session machine."
   },
@@ -502,10 +415,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install \"$PWD\"  # run inside a clone of moor84/pi-roam-linear",
     "author_name": "Mikhail Medvedev",
-    "author_x": null,
     "author_github": "https://github.com/moor84",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest moor84/pi-roam-linear/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Targets Pi Roam 1.10.0; requires a Pi owner account and a read-only Linear personal API key; keep the cloned folder in place; open via + > Linear or Cmd/Ctrl+Shift+L."
   },
@@ -519,10 +429,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/roam",
     "author_name": "zkamiyama",
-    "author_x": null,
     "author_github": "https://github.com/zkamiyama",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest zkamiyama/pi-micromanager/roam/plugin.json (branch main); checked 2026-12-22",
     "notes": "v1.2.1. Human-steerable control plane for Pi agent swarms."
   },
@@ -536,10 +443,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/pi-roam/plugins/nvimrpc",
     "author_name": "Sawyer Powell",
-    "author_x": null,
     "author_github": "https://github.com/Sawyer-Powell",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest Sawyer-Powell/systems/pi-roam/plugins/nvimrpc/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Lets Pi sessions read and edit running Neovim buffers over WebSocket with visible agent locks and selection-scoped prompts; from Sawyer-Powell systems dotfiles repo."
   },
@@ -553,10 +457,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/PepijnSenders/pi-roam-plugins@v0.5.0 --yes",
     "author_name": "Pepijn Senders",
-    "author_x": null,
     "author_github": "https://github.com/PepijnSenders",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest PepijnSenders/pi-roam-plugins/worktrees/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.1. Gives each new project session its own git worktree and branch on the machine where the project lives."
   },
@@ -570,10 +471,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./packages/btw  # from repo root after npm ci",
     "author_name": "narumiruna",
-    "author_x": null,
     "author_github": "https://github.com/narumiruna",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest narumiruna/pi-roam-plugins/packages/btw/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.0.0. Requires pi.harness, pi.sessions, pi.providers, pi.transcript and pi.commands; side pane is temporary and has no tools; sends up to 40,000 characters of recent user messages and replies to the current model provider with no tools. From an npm-workspace monorepo (Node.js 26.15.1+; run npm ci first and install each packages/ folder separately)."
   },
@@ -587,10 +485,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/umarahzamy/pi-roam-compaction",
     "author_name": "umarahzamy",
-    "author_x": null,
     "author_github": "https://github.com/umarahzamy",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest umarahzamy/pi-roam-compaction/plugin.json (branch master); checked 2026-12-22",
     "notes": "v0.1.0. Requires pi.harness."
   },
@@ -604,10 +499,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./plugins/compute-jobs  # from checkout of IliaFF/my_pi_roam",
     "author_name": "IliaFF",
-    "author_x": null,
     "author_github": "https://github.com/IliaFF",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest IliaFF/my_pi_roam/plugins/compute-jobs/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Background jobs on session machines with status, output and optional agent follow-up; from IliaFF personal plugin monorepo."
   },
@@ -621,10 +513,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./plugins/context-fold  # from checkout of IliaFF/my_pi_roam",
     "author_name": "IliaFF",
-    "author_x": null,
     "author_github": "https://github.com/IliaFF",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest IliaFF/my_pi_roam/plugins/context-fold/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.7.0. Folds old tool output out of model requests without changing the transcript; from IliaFF personal plugin monorepo."
   },
@@ -638,12 +527,9 @@
     "demo_url": null,
     "install_cmd": "npm install -g @tavon-ai/pir  # then stage $(npm root -g)/@tavon-ai/pir/roam -> pi-roam plugin check -> copy to plugin dir -> pi-roam apply",
     "author_name": "Matthias Lübken",
-    "author_x": "@luebken",
     "author_github": "https://github.com/luebken",
-    "tweet_url": "https://x.com/luebken/status/2135348340665835774",
-    "tweet_date": "2026-12-22",
-    "verified_source": "GitHub plugin.json manifest tavon-ai/pi-remote-session/roam/plugin.json (branch main); checked 2026-12-22; X post https://x.com/luebken/status/2135348340665835774",
-    "notes": "v0.3.0. Pilot: local Pi CLI keeps local tools/files/model configuration and writes transcripts into native Roam sessions; bundled worker plugin must match the CLI version; README stages roam/ from the installed npm package, runs pi-roam plugin check then copies into a plugin dir and applies. Do not prompt from Roam while the CLI is active; test fixtures are not the installable plugin. X author post https://x.com/luebken/status/2135348340665835774."
+    "verified_source": "GitHub plugin.json manifest tavon-ai/pi-remote-session/roam/plugin.json (branch main); checked 2026-12-22; X post",
+    "notes": "v0.3.0. Pilot: local Pi CLI keeps local tools/files/model configuration and writes transcripts into native Roam sessions; bundled worker plugin must match the CLI version; README stages roam/ from the installed npm package, runs pi-roam plugin check then copies into a plugin dir and applies. Do not prompt from Roam while the CLI is active; test fixtures are not the installable plugin. X author post"
   },
   {
     "id": "pi-roam-context-autocompact",
@@ -655,10 +541,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/andornaut/pi-roam-context-autocompact",
     "author_name": "Biniam Bekele",
-    "author_x": null,
     "author_github": "https://github.com/andornaut",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest andornaut/pi-roam-context-autocompact/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Keeps model contexts bounded with catalog-aware background compaction at a soft target and a later hard threshold."
   },
@@ -672,11 +555,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install \"$PWD/details/plugin\" --yes  # run from repo root",
     "author_name": "Jan Bureš",
-    "author_x": "@janbures12",
     "author_github": "https://github.com/jan-bures",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/details/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/janbures12)",
+    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/details/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Session details card showing work location, Git changes, subagents and context; other plugins can contribute sections."
   },
   {
@@ -689,11 +569,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install \"$PWD/side-chat/plugin\" --yes  # run from repo root",
     "author_name": "Jan Bureš",
-    "author_x": "@janbures12",
     "author_github": "https://github.com/jan-bures",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/side-chat/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/janbures12)",
+    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/side-chat/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Quick side question about a session in a pane beside it (/btw) while its agent keeps working undisturbed."
   },
   {
@@ -706,10 +583,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/pi-roam/plugins/session-names",
     "author_name": "Sawyer Powell",
-    "author_x": null,
     "author_github": "https://github.com/Sawyer-Powell",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest Sawyer-Powell/systems/pi-roam/plugins/session-names/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Names each new session once from its first message using a cheap no-thinking model call (DeepSeek over OpenRouter when available); from Sawyer-Powell systems repo."
   },
@@ -723,10 +597,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/umarahzamy/pi-roam-session-new",
     "author_name": "umarahzamy",
-    "author_x": null,
     "author_github": "https://github.com/umarahzamy",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest umarahzamy/pi-roam-session-new/plugin.json (branch master); checked 2026-12-22",
     "notes": "v0.1.0. Requires pi.coding and pi.transcript."
   },
@@ -740,10 +611,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install https://github.com/henn1001/pi-roam-stuff.git --yes",
     "author_name": "henn1001",
-    "author_x": null,
     "author_github": "https://github.com/henn1001",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest henn1001/pi-roam-stuff/packages/roam-control/plugin.json (branch master); checked 2026-12-22",
     "notes": "v0.1.0. Owner-authenticated HTTP API and pirocli.py CLI for managing sessions; requires Pi Roam 1.10+ and the sessions/coding/sign-in plugins, plus Python 3.11+/uv for the CLI; part of henn1001/pi-roam-stuff."
   },
@@ -757,11 +625,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/xingkaixin/pi-roam-plugins",
     "author_name": "Kevin (xingkaixin)",
-    "author_x": "@xingkaixin",
     "author_github": "https://github.com/xingkaixin",
-    "tweet_url": "https://x.com/xingkaixin/status/2135223580866801905",
-    "tweet_date": "2026-12-22",
-    "verified_source": "GitHub plugin.json manifest xingkaixin/pi-roam-plugins/pi-roam-t3-thread/plugin.json (branch main); checked 2026-12-22; X post https://x.com/xingkaixin/status/2135223580866801905",
+    "verified_source": "GitHub plugin.json manifest xingkaixin/pi-roam-plugins/pi-roam-t3-thread/plugin.json (branch main); checked 2026-12-22; X post",
     "notes": "v0.1.0. Organizes Coding sessions by what needs your attention, with snooze and settle actions; part of xingkaixin/pi-roam-plugins."
   },
   {
@@ -774,11 +639,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/Soleone/pi-roam-tasks@v0.2.9",
     "author_name": "Dennis Theisen",
-    "author_x": "@soleone",
     "author_github": "https://github.com/Soleone",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest Soleone/pi-roam-tasks/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/soleone)",
+    "verified_source": "GitHub plugin.json manifest Soleone/pi-roam-tasks/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.2.9. Shows the current project's Tasks category and brings a task into the session draft; requires a recent Tasks desktop release on the same device."
   },
   {
@@ -791,12 +653,9 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install npm:@dbachelder/pi-roam-threads",
     "author_name": "Dan Bachelder",
-    "author_x": "@BachelderDan",
     "author_github": "https://github.com/dbachelder",
-    "tweet_url": "https://x.com/BachelderDan/status/2135274262537904270",
-    "tweet_date": "2026-12-22",
-    "verified_source": "GitHub plugin.json manifest dbachelder/pi-roam-threads/plugin.json (branch main); checked 2026-12-22; X posts https://x.com/BachelderDan/status/2135274262537904270 and https://x.com/badlogicgames/status/2135295722731778533",
-    "notes": "v0.5.1. Sidebar grouping sessions into Inbox, Working, Snoozed, Settled and Archived, modeled after T3 Code; PR titles/states use gh. Author post https://x.com/BachelderDan/status/2135274262537904270; also highlighted by @badlogicgames https://x.com/badlogicgames/status/2135295722731778533; 32 stars at check time."
+    "verified_source": "GitHub plugin.json manifest dbachelder/pi-roam-threads/plugin.json (branch main); checked 2026-12-22; X posts and",
+    "notes": "v0.5.1. Sidebar grouping sessions into Inbox, Working, Snoozed, Settled and Archived, modeled after T3 Code; PR titles/states use gh.com/badlogicgames/status/2135295722731778533; 32 stars at check time."
   },
   {
     "id": "jalco.ask",
@@ -808,11 +667,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/plugins/ask",
     "author_name": "Justin Levine",
-    "author_x": "@jalcowastaken",
     "author_github": "https://github.com/jal-co",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest jal-co/pi-radius-experiments/plugins/ask/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/jalcowastaken)",
+    "verified_source": "GitHub plugin.json manifest jal-co/pi-radius-experiments/plugins/ask/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Primitives for agents to ask people things and wait: multi-question form (single/multi-select, option descriptions, previews, notes, Other) plus settings; personal experiment repo."
   },
   {
@@ -825,11 +681,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install https://github.com/badlogic/pi-roam-discord",
     "author_name": "Mario Zechner",
-    "author_x": "@badlogicgames",
     "author_github": "https://github.com/badlogic",
-    "tweet_url": "https://x.com/badlogicgames/status/2135154197343424525",
-    "tweet_date": "2026-12-21",
-    "verified_source": "GitHub plugin.json manifest badlogic/pi-roam-discord/plugin.json (branch main); checked 2026-12-22; X post https://x.com/badlogicgames/status/2135154197343424525",
+    "verified_source": "GitHub plugin.json manifest badlogic/pi-roam-discord/plugin.json (branch main); checked 2026-12-22; X post",
     "notes": "v0.1.0. Discord bot bridge: each enabled channel gets its own session and each thread a subagent; Mario Zechner announced pidalf is now a Pi Roam plugin. Requires a Discord application/bot."
   },
   {
@@ -842,10 +695,7 @@
     "demo_url": "https://phux.sh",
     "install_cmd": "pi-roam plugin install ./integrations/pi-roam  # from phux checkout",
     "author_name": "no-phux",
-    "author_x": null,
     "author_github": "https://github.com/no-phux",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest no-phux/phux/integrations/pi-roam/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Gives selected sessions a phux address so agents in phux and Pi can message each other; needs Pi Roam 1.10+, phux 0.181+ and Node 26.15.1+; install the integrations/pi-roam folder from a phux checkout."
   },
@@ -859,10 +709,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./plugins/telegram  # from checkout",
     "author_name": "forge-z",
-    "author_x": null,
     "author_github": "https://github.com/forge-z",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest forge-z/pi-roam-apps/plugins/telegram/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.7.0. Continue an existing Pi Roam session from an allowlisted Telegram private chat without mirroring web chats; install only the plugins/telegram folder; includes SKILL.md."
   },
@@ -876,11 +723,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/cad0p/pi-member-frame",
     "author_name": "Pier Carlo Cadoppi",
-    "author_x": "@vaipier",
     "author_github": "https://github.com/cad0p",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest cad0p/pi-member-frame/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/vaipier)",
+    "verified_source": "GitHub plugin.json manifest cad0p/pi-member-frame/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.2.0. Frames each member's message with its authenticated sender and names the shared space's members in the system prompt; releases via a piercloud archive unpacked into the plugin folder."
   },
   {
@@ -893,10 +737,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./packages/share  # from repo root after npm ci",
     "author_name": "narumiruna",
-    "author_x": null,
     "author_github": "https://github.com/narumiruna",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest narumiruna/pi-roam-plugins/packages/share/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.0.0. Requires pi.transcript, pi.sessions and pi.commands; includes a pinned @earendil-works/pi-coding-agent; configure sessionShareDestination (auto/radius/gist) in Pi settings; gist needs gh on the server PATH and radius needs /login radius; PI_SHARE_VIEWER_URL can point to a custom viewer."
   },
@@ -910,10 +751,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/PepijnSenders/pi-roam-plugins@v0.5.0 --yes",
     "author_name": "Pepijn Senders",
-    "author_x": null,
     "author_github": "https://github.com/PepijnSenders",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest PepijnSenders/pi-roam-plugins/connectors/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Slack and Gmail MCP servers with the owner's own Slack/Google OAuth apps; read-only by default and sends require approval; requires pi.auth, pi.harness, pi.mcp, pi.secrets."
   },
@@ -927,11 +765,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install \"$PWD/browser/plugin\" --yes  # run from repo root",
     "author_name": "Jan Bureš",
-    "author_x": "@janbures12",
     "author_github": "https://github.com/jan-bures",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/browser/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/janbures12)",
+    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/browser/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Shared browser pane beside chat running on Pi's machine; both person and agent see and operate the same pages."
   },
   {
@@ -944,10 +779,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./plugins/codex-search  # from checkout of IliaFF/my_pi_roam",
     "author_name": "IliaFF",
-    "author_x": null,
     "author_github": "https://github.com/IliaFF",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest IliaFF/my_pi_roam/plugins/codex-search/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Web search through the session owner's OpenAI Codex sign-in; from IliaFF personal plugin monorepo."
   },
@@ -961,10 +793,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/danieroux/pi-roam-kagi-search",
     "author_name": "Danie Roux",
-    "author_x": "@danieroux",
     "author_github": "https://github.com/danieroux",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest danieroux/pi-roam-kagi-search/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Requires pi.harness, pi.secrets, and a Kagi API key."
   },
@@ -978,11 +807,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/rolandkakonyi/pi-roam-browser",
     "author_name": "Roland Kákonyi",
-    "author_x": "@rolandkdev",
     "author_github": "https://github.com/rolandkakonyi",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-browser/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/rolandkdev)",
+    "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-browser/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Chromium browser beside Pi Roam conversations with shared control, annotations and developer tools; install Chromium with playwright. README currently tells users to add git:github.com/rolandkakonyi/pi-browser@main although the repo is rolandkakonyi/pi-roam-browser; verify the source string."
   },
   {
@@ -995,10 +821,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install npm:pi-roam-web-search",
     "author_name": "PosvdM",
-    "author_x": null,
     "author_github": "https://github.com/PosvdM",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest PosvdM/pi-roam-web-search/plugin.json (branch main); checked 2026-12-22; npm pi-roam-web-search v0.1.0 checked 2026-12-22",
     "notes": "v0.1.0. Ports web_search and url_context tool parameters, descriptions and responses from pi-web-search 1.7.0; supports Anthropic Messages and OpenAI Responses web_search, and Gemini url_context on Gemini conversations; returns an error when the current model provider does not support search; published on npm as pi-roam-web-search."
   },
@@ -1012,10 +835,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>  # clone repo, then install repo folder; root chord loads packages/*",
     "author_name": "haytham",
-    "author_x": null,
     "author_github": "https://github.com/haytham818",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest haytham818/pi-roam-plugins/packages/roam-websearch/plugin.json (branch master); checked 2026-12-22",
     "notes": "v0.1.0. Exa or Tavily web search for agents; owner chooses provider and stores the API key in Pi's vault; part of haytham818 monorepo."
   },
@@ -1029,11 +849,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install https://github.com/fu5ha/pi-roam-web-access",
     "author_name": "Gray Olson",
-    "author_x": "@fu5ha",
     "author_github": "https://github.com/fu5ha",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest fu5ha/pi-roam-web-access/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/fu5ha)",
+    "verified_source": "GitHub plugin.json manifest fu5ha/pi-roam-web-access/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Gives agents pi-web-access's web_search, fetch_content, get_search_content and source_check tools on each session machine; defaults to Exa with no API key. Wraps the Pi CLI extension nicobailon/pi-web-access."
   },
   {
@@ -1046,11 +863,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install \"$PWD/dictation/plugin\" --yes  # run from repo root",
     "author_name": "Jan Bureš",
-    "author_x": "@janbures12",
     "author_github": "https://github.com/jan-bures",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/dictation/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/janbures12)",
+    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/dictation/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Speak into the composer; transcription runs on the Pi's own server and the recording is never stored."
   },
   {
@@ -1063,11 +877,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/rolandkakonyi/pi-roam-inline-image",
     "author_name": "Roland Kákonyi",
-    "author_x": "@rolandkdev",
     "author_github": "https://github.com/rolandkakonyi",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-inline-image/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/rolandkdev)",
+    "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-inline-image/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Shows local images below assistant replies and opens them in a full-screen viewer."
   },
   {
@@ -1080,10 +891,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/pi-roam/plugins/voice",
     "author_name": "Sawyer Powell",
-    "author_x": null,
     "author_github": "https://github.com/Sawyer-Powell",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest Sawyer-Powell/systems/pi-roam/plugins/voice/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Go Live voice call button in composers using pi-codex-voice to speak with and hear answers from a session; from Sawyer-Powell systems repo."
   },
@@ -1097,10 +905,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/Firerer/pi-roam-dictation",
     "author_name": "Di",
-    "author_x": null,
     "author_github": "https://github.com/Firerer",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest Firerer/pi-roam-dictation/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.2.2. Requires T3 Code's speech runtime plus Qwen3 ASR 0.6B Q8_0 installed on the Pi server under the same OS account; tested with Pi Roam 1.10.0 on Linux; no speech API key required; browser needs microphone access over HTTPS or localhost."
   },
@@ -1114,10 +919,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/PepijnSenders/pi-roam-plugins@v0.5.0 --yes",
     "author_name": "Pepijn Senders",
-    "author_x": null,
     "author_github": "https://github.com/PepijnSenders",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest PepijnSenders/pi-roam-plugins/voice/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Browser speech-recognition dictation into the session composer for editing before sending."
   },
@@ -1131,10 +933,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install https://github.com/badlogic/pi-roam-voice",
     "author_name": "Mario Zechner",
-    "author_x": "@badlogicgames",
     "author_github": "https://github.com/badlogic",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest badlogic/pi-roam-voice/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Voice mode button in every composer streams speech to an sts-server speech service and sends each finished utterance as a message; needs a running speech service."
   },
@@ -1148,10 +947,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/andornaut/pi-roam-whisper-dictation",
     "author_name": "Biniam Bekele",
-    "author_x": null,
     "author_github": "https://github.com/andornaut",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest andornaut/pi-roam-whisper-dictation/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Start/stop dictation via a Wyoming Faster Whisper server (default tcp://127.0.0.1:10300); recordings are converted to 16 kHz mono PCM and inserted as editable text."
   },
@@ -1165,10 +961,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/pi-roam/plugins/ytcurate",
     "author_name": "Sawyer Powell",
-    "author_x": null,
     "author_github": "https://github.com/Sawyer-Powell",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest Sawyer-Powell/systems/pi-roam/plugins/ytcurate/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Personal YouTube curation tools: queue downloads into Jellyfin, inspect the queue, manage preferences and rate videos; port of a personal Pi extension; from Sawyer-Powell systems repo."
   },
@@ -1182,10 +975,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/persistent-reasoning  # full path via Plugins > Add plugin",
     "author_name": "Tomas Roda",
-    "author_x": null,
     "author_github": "https://github.com/thehumanworks",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest thehumanworks/pi-roam-plugins/persistent-reasoning/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.3.0. Gives GPT-6.3 Astra a per-turn deadline and local clock with Sign in with ChatGPT; off by default; install the persistent-reasoning folder individually."
   },
@@ -1199,10 +989,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/PepijnSenders/pi-roam-plugins@v0.5.0 --yes",
     "author_name": "Pepijn Senders",
-    "author_x": null,
     "author_github": "https://github.com/PepijnSenders",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest PepijnSenders/pi-roam-plugins/schedule/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Starts a new session at a set time in a chosen place with a prompt for unattended work."
   },
@@ -1216,10 +1003,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/scheduled-tasks  # full path via Plugins > Add plugin",
     "author_name": "Tomas Roda",
-    "author_x": null,
     "author_github": "https://github.com/thehumanworks",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest thehumanworks/pi-roam-plugins/scheduled-tasks/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.2.0. Scheduled prompts: each run starts a new session where the task lives or returns to the original chat; install the scheduled-tasks folder individually."
   },
@@ -1233,11 +1017,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install \"$PWD/schedules/plugin\" --yes  # run from repo root",
     "author_name": "Jan Bureš",
-    "author_x": "@janbures12",
     "author_github": "https://github.com/jan-bures",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/schedules/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/janbures12)",
+    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/schedules/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Starts agents at set times, repeatedly, or when a webhook arrives."
   },
   {
@@ -1250,10 +1031,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/PosvdM/pi-roam-wakeup",
     "author_name": "PosvdM",
-    "author_x": null,
     "author_github": "https://github.com/PosvdM",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest PosvdM/pi-roam-wakeup/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Requires pi.harness and pi.sessions."
   },
@@ -1267,10 +1045,7 @@
     "demo_url": "https://bestdonger.github.io/pi-roam-aurora-glass/",
     "install_cmd": "pi-roam plugin install git:github.com/bestdonger/pi-roam-aurora-glass@v1.3.0",
     "author_name": "张伟东",
-    "author_x": null,
     "author_github": "https://github.com/bestdonger",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest bestdonger/pi-roam-aurora-glass/plugin.json (branch main); checked 2026-12-22",
     "notes": "v1.3.0. Customizable animated aurora and liquid-glass theme; live preview on GitHub Pages; README in English and Chinese."
   },
@@ -1284,10 +1059,7 @@
     "demo_url": "https://elyx.design",
     "install_cmd": "pi-roam plugin install npm:@elyx-design/pi-roam-plugin",
     "author_name": "Emanuel Sá",
-    "author_x": "@emanuelsa",
     "author_github": null,
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "npm package @elyx-design/pi-roam-plugin@0.1.0 plugin.json manifest; checked 2026-12-22",
     "notes": "v0.1.0. Requires pi.environments, pi.files, pi.harness, and pi.sign-in."
   },
@@ -1301,10 +1073,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./packages/fonts  # from repo root after npm ci",
     "author_name": "narumiruna",
-    "author_x": null,
     "author_github": "https://github.com/narumiruna",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest narumiruna/pi-roam-plugins/packages/fonts/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.0.0. Requires pi.preferences, pi.chrome and pi.commands; saves font names to the account while each browser uses its locally installed fonts; listing installed fonts needs Local Font Access (desktop Chrome/Edge over HTTPS or localhost), though names can be typed manually; monorepo install after npm ci."
   },
@@ -1318,11 +1087,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/xingkaixin/pi-roam-plugins",
     "author_name": "Kevin (xingkaixin)",
-    "author_x": "@xingkaixin",
     "author_github": "https://github.com/xingkaixin",
-    "tweet_url": "https://x.com/xingkaixin/status/2135223580866801905",
-    "tweet_date": "2026-12-22",
-    "verified_source": "GitHub plugin.json manifest xingkaixin/pi-roam-plugins/pi-roam-ime-fix/plugin.json (branch main); checked 2026-12-22; X post https://x.com/xingkaixin/status/2135223580866801905",
+    "verified_source": "GitHub plugin.json manifest xingkaixin/pi-roam-plugins/pi-roam-ime-fix/plugin.json (branch main); checked 2026-12-22; X post",
     "notes": "v0.1.0. Prevents the Enter that commits IME text (Chinese Pinyin on macOS WebKit) from sending a Pi Roam message; XingKaiXin built it after hitting the bug (announced 2026-12-22)."
   },
   {
@@ -1335,11 +1101,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/xingkaixin/pi-roam-plugins",
     "author_name": "Kevin (xingkaixin)",
-    "author_x": "@xingkaixin",
     "author_github": "https://github.com/xingkaixin",
-    "tweet_url": "https://x.com/xingkaixin/status/2135223580866801905",
-    "tweet_date": "2026-12-22",
-    "verified_source": "GitHub plugin.json manifest xingkaixin/pi-roam-plugins/pi-roam-intelligent-ui/plugin.json (branch main); checked 2026-12-22; X post https://x.com/xingkaixin/status/2135223580866801905",
+    "verified_source": "GitHub plugin.json manifest xingkaixin/pi-roam-plugins/pi-roam-intelligent-ui/plugin.json (branch main); checked 2026-12-22; X post",
     "notes": "v0.1.0. Lets agents compose interactive charts, comparisons, checklists and calculators inside Pi conversations; part of xingkaixin/pi-roam-plugins."
   },
   {
@@ -1352,10 +1115,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./plugin  # from cloned repo (git clone --recurse-submodules)",
     "author_name": "ClickPM",
-    "author_x": null,
     "author_github": "https://github.com/ClickPM",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest ClickPM/pi-roam-odin/plugin/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Native UI bridge that streams sessions/transcripts to Pi Roam Remastered (separate native SwiftUI/WinUI shell); does nothing in a browser tab. Repo vendors upstream pi as a submodule and needs a full build."
   },
@@ -1369,10 +1129,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/claudejaune/OmaRoam",
     "author_name": "Jean-Claude",
-    "author_x": null,
     "author_github": "https://github.com/claudejaune",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest claudejaune/OmaRoam/omaroam-pixel/plugin.json (branch main); checked 2026-12-22",
     "notes": "v1.0.1. From claudejaune/OmaRoam, which installs both OmaPixel and OmaThemes; adds OmaPixel settings under the user menu; animations from omarchy.org; no extra keys."
   },
@@ -1386,10 +1143,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/claudejaune/OmaRoam",
     "author_name": "Jean-Claude",
-    "author_x": null,
     "author_github": "https://github.com/claudejaune",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest claudejaune/OmaRoam/omaroam-themes/plugin.json (branch main); checked 2026-12-22",
     "notes": "v1.0.1. From claudejaune/OmaRoam, which installs both OmaThemes and OmaPixel; includes 22 Omarchy light/dark themes plus custom themes, light/dark/Omarchy appearance modes, and optional desktop-theme following through the Omarchy Theme Sync browser extension; installs from GitHub without npm."
   },
@@ -1403,11 +1157,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/rolandkakonyi/pi-roam-annotations",
     "author_name": "Roland Kákonyi",
-    "author_x": "@rolandkdev",
     "author_github": "https://github.com/rolandkakonyi",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-annotations/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/rolandkdev)",
+    "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-annotations/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v1.2.0. Comment on passages in Pi Roam replies and send them together in one message."
   },
   {
@@ -1420,11 +1171,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/plugins/pierre-theme",
     "author_name": "Justin Levine",
-    "author_x": "@jalcowastaken",
     "author_github": "https://github.com/jal-co",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest jal-co/pi-radius-experiments/plugins/pierre-theme/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/jalcowastaken)",
+    "verified_source": "GitHub plugin.json manifest jal-co/pi-radius-experiments/plugins/pierre-theme/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Pierre Dark theme for Pi Roam's dark scheme using the Rex terminal palette with Geist and Geist Mono; personal experiment repo."
   },
   {
@@ -1437,12 +1185,9 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/pi-roam-quote-selection",
     "author_name": "Stefan Otte",
-    "author_x": "@s_____otte",
     "author_github": "https://github.com/sotte",
-    "tweet_url": "https://x.com/s_____otte/status/2135368921083744615",
-    "tweet_date": "2026-12-22",
-    "verified_source": "GitHub plugin.json manifest sotte/pi-roam-quote-selection/plugin.json (branch main); checked 2026-12-22; X post https://x.com/s_____otte/status/2135368921083744615",
-    "notes": "v0.1.0. Quotes highlighted text from your messages or Pi's answers into the reply draft; author post https://x.com/s_____otte/status/2135368921083744615."
+    "verified_source": "GitHub plugin.json manifest sotte/pi-roam-quote-selection/plugin.json (branch main); checked 2026-12-22; X post",
+    "notes": "v0.1.0. Quotes highlighted text from your messages or Pi's answers into the reply draft; author post"
   },
   {
     "id": "xingkaixin.appearance",
@@ -1454,11 +1199,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/xingkaixin/pi-roam-plugins",
     "author_name": "Kevin (xingkaixin)",
-    "author_x": "@xingkaixin",
     "author_github": "https://github.com/xingkaixin",
-    "tweet_url": "https://x.com/xingkaixin/status/2135311128884576307",
-    "tweet_date": "2026-12-22",
-    "verified_source": "GitHub plugin.json manifest xingkaixin/pi-roam-plugins/pi-roam-appearance/plugin.json (branch main); checked 2026-12-22; X post https://x.com/xingkaixin/status/2135311128884576307",
+    "verified_source": "GitHub plugin.json manifest xingkaixin/pi-roam-plugins/pi-roam-appearance/plugin.json (branch main); checked 2026-12-22; X post",
     "notes": "v0.1.0. GitHub Light and Dark themes with personal fonts for interface, Markdown, code and terminals; part of xingkaixin/pi-roam-plugins."
   },
   {
@@ -1471,10 +1213,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/pi-roam/plugins/ui-pass",
     "author_name": "Sawyer Powell",
-    "author_x": null,
     "author_github": "https://github.com/Sawyer-Powell",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest Sawyer-Powell/systems/pi-roam/plugins/ui-pass/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Calmer chat styling: denser transcript type, measured lines, quieter bubbles/code and a fitted footer; from Sawyer-Powell systems repo."
   },
@@ -1488,12 +1227,9 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/nufegia/pi-roam-ui-themes@stable",
     "author_name": "Daotuan Wang",
-    "author_x": "@DaotuanWang",
     "author_github": "https://github.com/nufegia",
-    "tweet_url": "https://x.com/DaotuanWang/status/2135303099229348219",
-    "tweet_date": "2026-12-22",
-    "verified_source": "GitHub plugin.json manifest nufegia/pi-roam-ui-themes/plugin.json (branch main); checked 2026-12-22; X post https://x.com/DaotuanWang/status/2135303099229348219",
-    "notes": "v0.3.2. Three light and dark themes with refined typography, adjustable spacing and chat widths; formerly Roam Refined (same ID refined.appearance); install from stable branch; author post https://x.com/DaotuanWang/status/2135303099229348219."
+    "verified_source": "GitHub plugin.json manifest nufegia/pi-roam-ui-themes/plugin.json (branch main); checked 2026-12-22; X post",
+    "notes": "v0.3.2. Three light and dark themes with refined typography, adjustable spacing and chat widths; formerly Roam Refined (same ID refined.appearance); install from stable branch; author post"
   },
   {
     "id": "my-pi-roam.algo",
@@ -1505,10 +1241,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./plugins/algo-visualizer  # from checkout of IliaFF/my_pi_roam",
     "author_name": "IliaFF",
-    "author_x": null,
     "author_github": "https://github.com/IliaFF",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest IliaFF/my_pi_roam/plugins/algo-visualizer/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Shows an algorithm map beside the source snapshot; from IliaFF personal plugin monorepo."
   },
@@ -1522,10 +1255,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/nguyenhoanrv/pi-roam-blog-lingo",
     "author_name": "nguyenhoanrv",
-    "author_x": null,
     "author_github": "https://github.com/nguyenhoanrv",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest nguyenhoanrv/pi-roam-blog-lingo/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.6.1. Translates technical blog posts into your language, keeps them in a topic library, and answers questions about passages as you read."
   },
@@ -1539,10 +1269,7 @@
     "demo_url": "https://pi.dev/roam",
     "install_cmd": "pi-roam plugin install https://github.com/badlogic/pi-build-your-pi",
     "author_name": "Mario Zechner",
-    "author_x": "@badlogicgames",
     "author_github": "https://github.com/badlogic",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest badlogic/pi-build-your-pi/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Prototype first-start walkthrough that explains Pi concepts by building the real Pi; README says to place the folder in a plugin folder and Apply. Open /?app=demo.build.app."
   },
@@ -1556,10 +1283,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/lutfikeskin/pi-roam-notebook@v0.2.1",
     "author_name": "lutfikeskin",
-    "author_x": null,
     "author_github": "https://github.com/lutfikeskin",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest lutfikeskin/pi-roam-notebook/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.2.1. Notebook Studio: view and edit notebooks in Files, and owners can run, inspect and debug Python on the Pi server."
   },
@@ -1573,10 +1297,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./plugins/memory  # from checkout",
     "author_name": "forge-z",
-    "author_x": null,
     "author_github": "https://github.com/forge-z",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest forge-z/pi-roam-apps/plugins/memory/plugin.json (branch main); checked 2026-12-22",
     "notes": "v1.1.0. Searchable notebooks with revision history, local BM25 ranking and optional AI review; install only the plugins/memory folder. Repo includes a SKILL.md installer."
   },
@@ -1590,10 +1311,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>  # clone repo, then install repo folder; root chord loads packages/*",
     "author_name": "haytham",
-    "author_x": null,
     "author_github": "https://github.com/haytham818",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest haytham818/pi-roam-plugins/packages/roam-todos/plugin.json (branch master); checked 2026-12-22",
     "notes": "v0.1.0. Per-session task list the agent writes before work and checks off as it finishes, shown above the composer; part of haytham818 monorepo."
   },
@@ -1607,10 +1325,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install https://github.com/tmdgusya/Understanding",
     "author_name": "tmdgusya",
-    "author_x": null,
     "author_github": "https://github.com/tmdgusya",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest tmdgusya/Understanding/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Notebook for learning a topic with Pi: a concept is highlighted only after you explain it in your own words; 5 stars; install directly from the GitHub URL. Author handle tmdgusya."
   },
@@ -1624,10 +1339,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/Excoriate/pi-roam-workbench@v1.3.0",
     "author_name": "Alex",
-    "author_x": null,
     "author_github": "https://github.com/Excoriate",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest Excoriate/pi-roam-workbench/plugin.json (branch main); checked 2026-12-22",
     "notes": "v1.3.0. Walkthroughs that explain code and data flow inside chat and let you test predictions; requires pi.transcript, pi.sessions, pi.files, pi.html-widgets, pi.canvas."
   },
@@ -1641,10 +1353,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./plugins/codex-usage  # from checkout of IliaFF/my_pi_roam",
     "author_name": "IliaFF",
-    "author_x": null,
     "author_github": "https://github.com/IliaFF",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest IliaFF/my_pi_roam/plugins/codex-usage/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Shows Codex subscription quota in the composer; from IliaFF personal plugin monorepo."
   },
@@ -1658,10 +1367,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./plugins/host-load  # from checkout of IliaFF/my_pi_roam",
     "author_name": "IliaFF",
-    "author_x": null,
     "author_github": "https://github.com/IliaFF",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest IliaFF/my_pi_roam/plugins/host-load/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Live CPU, memory, disk and GPU metrics for machines accessible in a session; from IliaFF personal plugin monorepo."
   },
@@ -1675,11 +1381,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/nicabarnimble/pi-roam-otel --yes",
     "author_name": "nicabar",
-    "author_x": "@nicabar",
     "author_github": "https://github.com/nicabarnimble",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest nicabarnimble/pi-roam-otel/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/nicabar)",
+    "verified_source": "GitHub plugin.json manifest nicabarnimble/pi-roam-otel/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Exports lightweight OTLP/HTTP traces from Pi Roam sessions; payload capture is off by default; configured by env vars/JSON. README installs a local folder with --yes."
   },
   {
@@ -1692,10 +1395,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/nstfn/pi-roam-quota@v0.1.1",
     "author_name": "Stefan Negouai",
-    "author_x": null,
     "author_github": "https://github.com/nstfn",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest nstfn/pi-roam-quota/plugin.json at v0.1.1 (branch main); checked 2026-12-22",
     "notes": "v0.1.1. Requires pi.transcript and pi.providers; meter beside the model picker shows used/remaining percentage, local reset time, countdown and last observation for local Codex, Claude Code and Antigravity CLIs; readings come from local CLIs, not an API billing estimate; color changes at 80% and 95% used."
   },
@@ -1709,12 +1409,9 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install https://github.com/kapdon/pi-roam-stats.git",
     "author_name": "kapdon",
-    "author_x": "@kapdon_",
     "author_github": "https://github.com/kapdon",
-    "tweet_url": "https://x.com/kapdon_/status/2135308615162695779",
-    "tweet_date": "2026-12-22",
-    "verified_source": "GitHub plugin.json manifest kapdon/pi-roam-stats/plugin.json (branch main); checked 2026-12-22; X post https://x.com/kapdon_/status/2135308615162695779",
-    "notes": "v0.1.0. Model usage, token, cache, timing and cost analytics across every session on this Pi; author post https://x.com/kapdon_/status/2135308615162695779."
+    "verified_source": "GitHub plugin.json manifest kapdon/pi-roam-stats/plugin.json (branch main); checked 2026-12-22; X post",
+    "notes": "v0.1.0. Model usage, token, cache, timing and cost analytics across every session on this Pi; author post"
   },
   {
     "id": "roam.quota",
@@ -1726,10 +1423,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>  # clone repo, then install repo folder; root chord loads packages/*",
     "author_name": "haytham",
-    "author_x": null,
     "author_github": "https://github.com/haytham818",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest haytham818/pi-roam-plugins/packages/roam-quota/plugin.json (branch master); checked 2026-12-22",
     "notes": "v0.1.0. Shows OpenCode Go usage limits and DeepSeek API balance/pricing period; part of haytham818 chord workspace monorepo."
   },
@@ -1743,11 +1437,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/luongnv89/pi-roam-plugins",
     "author_name": "Luong NGUYEN",
-    "author_x": "@luongnv89",
     "author_github": "https://github.com/luongnv89",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest luongnv89/pi-roam-plugins/plugins/statusline/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/luongnv89)",
+    "verified_source": "GitHub plugin.json manifest luongnv89/pi-roam-plugins/plugins/statusline/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. From luongnv89/pi-roam-plugins, which installs both Statusline and Own server; figures sit under the composer and can be toggled in Settings > Preferences > Statusline; plugin IDs use the montimage.* namespace."
   },
   {
@@ -1760,11 +1451,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/Soleone/pi-roam-token-cache-meter",
     "author_name": "Dennis Theisen",
-    "author_x": "@soleone",
     "author_github": "https://github.com/Soleone",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest Soleone/pi-roam-token-cache-meter/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/soleone)",
+    "verified_source": "GitHub plugin.json manifest Soleone/pi-roam-token-cache-meter/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.4.0. Replaces the composer cache-hit chip with session and last-request cache details."
   },
   {
@@ -1777,10 +1465,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install ./plugins/token-speed  # from checkout of IliaFF/my_pi_roam",
     "author_name": "IliaFF",
-    "author_x": null,
     "author_github": "https://github.com/IliaFF",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest IliaFF/my_pi_roam/plugins/token-speed/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Live generation speed and first-token latency in the composer; from IliaFF personal plugin monorepo."
   },
@@ -1794,10 +1479,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/nelsonmilian/pi-tps --yes",
     "author_name": "Nelson Milian",
-    "author_x": null,
     "author_github": "https://github.com/nelsonmilian",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest nelsonmilian/pi-tps/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Live tokens/s in the composer footer while streaming and when idle, with a popover of output, duration and TTFT details."
   },
@@ -1811,11 +1493,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install \"$PWD/usage/plugin\" --yes  # run from repo root",
     "author_name": "Jan Bureš",
-    "author_x": "@janbures12",
     "author_github": "https://github.com/jan-bures",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/usage/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/janbures12)",
+    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/usage/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Shows how much of Claude, Codex and OpenCode Go plans is used, when limits reset, and what Pi used per day/model."
   },
   {
@@ -1828,11 +1507,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install \"$PWD/alerts/plugin\" --yes  # run from repo root",
     "author_name": "Jan Bureš",
-    "author_x": "@janbures12",
     "author_github": "https://github.com/jan-bures",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/alerts/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/janbures12)",
+    "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/alerts/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Web Push alerts on phone and desktop when an agent needs you, fails or finishes, even with the page closed; requires push setup and pi.roam-approvals-like sign-in/preferences/secrets."
   },
   {
@@ -1845,10 +1521,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install https://github.com/henn1001/pi-roam-stuff.git --yes",
     "author_name": "henn1001",
-    "author_x": null,
     "author_github": "https://github.com/henn1001",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest henn1001/pi-roam-stuff/packages/app-launcher/plugin.json (branch master); checked 2026-12-22",
     "notes": "v0.1.0. Opens the session folder in a configured app on the Pi host; part of henn1001/pi-roam-stuff."
   },
@@ -1862,10 +1535,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/keep-awake  # full path via Plugins > Add plugin",
     "author_name": "Tomas Roda",
-    "author_x": null,
     "author_github": "https://github.com/thehumanworks",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest thehumanworks/pi-roam-plugins/keep-awake/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Switch that stops the Pi host computer from sleeping while Pi is running; install the keep-awake folder individually."
   },
@@ -1879,11 +1549,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/plugin",
     "author_name": "Ramiro Carnicer Souble",
-    "author_x": "@ram4_dev",
     "author_github": "https://github.com/ram4-dev",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest ram4-dev/pi-roam-mobile/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/ram4_dev)",
+    "verified_source": "GitHub plugin.json manifest ram4-dev/pi-roam-mobile/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.3.0. Server-side plugin for the Pi Roam iOS/Android client (ram4-dev/pi-roam-mobile): lets the mobile app read/write sessions and pushes a notification when an agent answers or fails; requires the companion mobile app from the same repo."
   },
   {
@@ -1896,11 +1563,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/luongnv89/pi-roam-plugins",
     "author_name": "Luong NGUYEN",
-    "author_x": "@luongnv89",
     "author_github": "https://github.com/luongnv89",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest luongnv89/pi-roam-plugins/plugins/own-server/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/luongnv89)",
+    "verified_source": "GitHub plugin.json manifest luongnv89/pi-roam-plugins/plugins/own-server/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.3.0. From luongnv89/pi-roam-plugins, which installs both Own server and Statusline; disable either on the Plugins page; uses Tailscale or an SSH tunnel and needs no Radius; plugin IDs use the montimage.* namespace."
   },
   {
@@ -1913,11 +1577,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install <checkout>/plugin  # after ./macos/install.sh",
     "author_name": "Roland Kákonyi",
-    "author_x": "@rolandkdev",
     "author_github": "https://github.com/rolandkakonyi",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-notifications/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/rolandkdev)",
+    "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-notifications/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Native macOS notifications for new Pi Roam Inbox requests; clicking opens the exact request in the desktop app. Run ./macos/install.sh to build the helper app, then add the /plugin folder (not repo root)."
   },
   {
@@ -1930,10 +1591,7 @@
     "demo_url": "https://pifi-site.pages.dev",
     "install_cmd": "pi-roam plugin install <pifi-checkout>/modules/roam",
     "author_name": "Spencer",
-    "author_x": null,
     "author_github": "https://github.com/justmytwospence",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest justmytwospence/pifi/modules/roam/plugin.json (branch dev); checked 2026-12-22",
     "notes": "v0.1.0. Read-only visibility for PiFi over Pi Roam sessions (working, failed, unread, waiting); writes a same-user feed at ~/.local/state/pifi-feeds/roam.json and requires a roam.enabled marker file plus PiFi. Ships in the PiFi repo/NPM package as @spencerboucher/pifi-roam."
   },
@@ -1947,10 +1605,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install https://github.com/badlogic/pi-public-address",
     "author_name": "Mario Zechner",
-    "author_x": "@badlogicgames",
     "author_github": "https://github.com/badlogic",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest badlogic/pi-public-address/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.2.0. Lets the owner set extra public host names besides localhost (reverse proxy/tunnel) in the Public address thing."
   },
@@ -1964,12 +1619,9 @@
     "demo_url": null,
     "install_cmd": "# bundled in dielect/pi-roam-railway; deploy via https://railway.com/deploy/pi-roam",
     "author_name": "dielect",
-    "author_x": "@notinarushrq",
     "author_github": "https://github.com/dielect",
-    "tweet_url": "https://x.com/notinarushrq/status/2135391194381537390",
-    "tweet_date": "2026-12-22",
-    "verified_source": "GitHub plugin.json manifest dielect/pi-roam-railway/plugin/plugin.json (branch main); checked 2026-12-22; X post https://x.com/notinarushrq/status/2135391194381537390",
-    "notes": "v0.1.0. Small host-admission plugin inside an unofficial Railway/Docker template that packages unmodified upstream Pi Roam; allows RAILWAY_PUBLIC_DOMAIN plus ROAM_EXTRA_HOSTS, with Caddy HTTPS, WebSockets, a one-time owner sign-in link and a persistent /data volume. Not made or endorsed by Earendil; template source announced by @notinarushrq https://x.com/notinarushrq/status/2135391194381537390."
+    "verified_source": "GitHub plugin.json manifest dielect/pi-roam-railway/plugin/plugin.json (branch main); checked 2026-12-22; X post",
+    "notes": "v0.1.0. Small host-admission plugin inside an unofficial Railway/Docker template that packages unmodified upstream Pi Roam; allows RAILWAY_PUBLIC_DOMAIN plus ROAM_EXTRA_HOSTS, with Caddy HTTPS, WebSockets, a one-time owner sign-in link and a persistent /data volume. Not made or endorsed by Earendil; template source announced by @notinarushrq"
   },
   {
     "id": "rolandkakonyi.remotes",
@@ -1981,11 +1633,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install \"$PWD\"  # from a clone on each Pi",
     "author_name": "Roland Kákonyi",
-    "author_x": "@rolandkdev",
     "author_github": "https://github.com/rolandkakonyi",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-remote-sessions/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/rolandkdev)",
+    "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-remote-sessions/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Requires Pi Roam 1.10 or 1.11 on both ends and the same plugin revision on each Pi; local Pi's server must reach the remote Pi at a trusted HTTPS origin; pair with a one-time five-minute code; remote runs continue when the local Pi disconnects."
   },
   {
@@ -1998,10 +1647,7 @@
     "demo_url": "https://itsaxon.github.io/pi-roam-tailscale/",
     "install_cmd": "pi-roam plugin install git:github.com/itsaxon/pi-roam-tailscale",
     "author_name": "itsaxon",
-    "author_x": null,
     "author_github": "https://github.com/itsaxon",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest itsaxon/pi-roam-tailscale/plugin.json (branch main); checked 2026-12-22",
     "notes": "v1.1.0. One-switch Tailscale Serve/Funnel automatic HTTPS and MagicDNS host admission for self-hosted Pi Roam without Radius; needs Tailscale admin DNS setup."
   },
@@ -2015,11 +1661,8 @@
     "demo_url": "https://ram4-dev.github.io/dino-ranking/",
     "install_cmd": "pi-roam plugin install https://github.com/ram4-dev/dino-ranking.git",
     "author_name": "Ramiro Carnicer Souble",
-    "author_x": "@ram4_dev",
     "author_github": "https://github.com/ram4-dev",
-    "tweet_url": null,
-    "tweet_date": null,
-    "verified_source": "GitHub plugin.json manifest ram4-dev/dino-ranking/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (https://x.com/ram4_dev)",
+    "verified_source": "GitHub plugin.json manifest ram4-dev/dino-ranking/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Dino runner game with shared public ranking embeddable in Pi Roam via GitHub Pages; requires internet. Spanish README; description translated from manifest."
   },
   {
@@ -2032,11 +1675,8 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install https://github.com/badlogic/pi-gamelab",
     "author_name": "Mario Zechner",
-    "author_x": "@badlogicgames",
     "author_github": "https://github.com/badlogic",
-    "tweet_url": "https://x.com/badlogicgames/status/2135067859587854359",
-    "tweet_date": "2026-12-21",
-    "verified_source": "GitHub plugin.json manifest badlogic/pi-gamelab/plugin.json (branch main); checked 2026-12-22; X post https://x.com/badlogicgames/status/2135067859587854359",
+    "verified_source": "GitHub plugin.json manifest badlogic/pi-gamelab/plugin.json (branch main); checked 2026-12-22; X post",
     "notes": "v0.1.0. Kid-oriented game lab: a robot face and voice loop makes games; needs a speech service address/token (sts-server) and parent-managed rules; 17 stars."
   },
   {
@@ -2049,10 +1689,7 @@
     "demo_url": null,
     "install_cmd": "pi-roam plugin install npm:pi-roam-zh-plugin",
     "author_name": "Howryann",
-    "author_x": null,
     "author_github": "https://github.com/Howryann",
-    "tweet_url": null,
-    "tweet_date": null,
     "verified_source": "GitHub plugin.json manifest Howryann/pi-roam-zh-plugin/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Simplified Chinese (zh-Hans) UI translations for Pi Roam built-in plugins (README lists 40 namespaces and 3,292 keys); published on npm; tested with Pi Roam 1.10 and 1.11."
   }

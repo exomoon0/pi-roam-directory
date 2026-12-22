@@ -6,7 +6,6 @@
 - **Install command:**
 - **Author name:**
 - **Author GitHub:**
-- **Author X (optional, verified only):**
 - **Demo URL (optional):**
 - **Category:**
 - **Short description:**
