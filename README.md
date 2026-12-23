@@ -4,7 +4,7 @@ A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Eare
 
 Last verified: **2026-12-23** (UTC).
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (129 community Pi Roam plugins across 86 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (130 community Pi Roam plugins across 87 public repositories and packages)
 
 ## Contents
 
@@ -52,7 +52,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-128 verified community plugins across 85 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+130 verified community plugins across 87 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 ### Approvals, Secrets & Sign-in
 
@@ -146,7 +146,7 @@ _6 plugins_
 
 ### Messaging & Collaboration
 
-_7 plugins_
+_8 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -157,6 +157,7 @@ _7 plugins_
 | **[pi-member-frame](https://github.com/cad0p/pi-member-frame)** `pc.memberframe`<br>v0.2.0 | Frames each member's message with its authenticated sender and names the shared space's members in the system prompt. | [Pier Carlo Cadoppi](https://github.com/cad0p) | `pi-roam plugin install git:github.com/cad0p/pi-member-frame` | [GitHub](https://github.com/cad0p/pi-member-frame) |
 | **[Share conversation](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/share)** `narumiruna.share`<br>v0.0.0 | Preview selected messages and publish a conversation snapshot with Pi CLI's /share via Radius or a secret GitHub Gist. | [narumiruna](https://github.com/narumiruna) | `pi-roam plugin install ./packages/share  # from repo root after npm ci` | [GitHub](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/share) |
 | **[Slack and Gmail](https://github.com/PepijnSenders/pi-roam-plugins/tree/main/connectors)** `atlas.connectors`<br>v0.1.0 | Slack's and Google's own MCP servers for the agents, signed in with the owner's own Slack app and Google client: read only by default, and anything that sends or changes waits for a person's yes. | [Pepijn Senders](https://github.com/PepijnSenders) | `pi-roam plugin install git:github.com/PepijnSenders/pi-roam-plugins@v0.5.0 --yes` | [GitHub](https://github.com/PepijnSenders/pi-roam-plugins/tree/main/connectors) |
+| **[Wow Drop](https://github.com/psteinweber/pi-roam-wow-drop)** `wow.drop`<br>v0.1.0 | A button that sends a message to any session without opening it. | [psteinweber](https://github.com/psteinweber) | `pi-roam plugin install git:github.com/psteinweber/pi-roam-wow-drop` | [GitHub](https://github.com/psteinweber/pi-roam-wow-drop) |
 
 ### Search, Web & Browsing
 
