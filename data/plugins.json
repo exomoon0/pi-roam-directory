@@ -546,6 +546,20 @@
     "notes": "v0.7.0. Folds old tool output out of model requests without changing the transcript; from IliaFF personal plugin monorepo."
   },
   {
+    "id": "wuchao.conversation-nav",
+    "name": "Conversation Toolkit",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Search and bookmark messages in the current conversation, preview turns on a timeline, and stash a draft while asking a quick question.",
+    "repo_url": "https://github.com/jerrywu001/pi-roam-plugins/tree/main/packages/conversation-nav",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@wc57242263/pi-roam-conversation-toolkit",
+    "author_name": "jerrywu001",
+    "author_github": "https://github.com/jerrywu001",
+    "verified_source": "GitHub plugin.json manifest jerrywu001/pi-roam-plugins/packages/conversation-nav/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. The npm package installs just this plugin and requires npm on the Pi host. Up/Down recall earlier prompts. Bookmarks and stashed drafts stay in the browser. Image and looping MP4 backgrounds are desktop-only."
+  },
+  {
     "id": "tavon.remote-session",
     "name": "Pi Remote Session",
     "scope": "pi-roam",
