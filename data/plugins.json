@@ -462,6 +462,20 @@
     "notes": "v0.1.1. Gives each new project session its own git worktree and branch on the machine where the project lives."
   },
   {
+    "id": "ruter.agent-profiles",
+    "name": "Agent Profiles",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Role presets for main conversations and subagents: role prompts, models, thinking levels, optional tool allowlists and switching policies.",
+    "repo_url": "https://github.com/ruter/agent-profiles",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ruter/agent-profiles@v0.1.1",
+    "author_name": "Ruter",
+    "author_github": "https://github.com/ruter",
+    "verified_source": "GitHub plugin.json manifest ruter/agent-profiles/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.1. Requires pi.harness, pi.providers, pi.sessions, pi.transcript, pi.subagents, pi.coding, pi.mentions and pi.commands; targets Pi Roam 1.10.0 (peerDependencies ^1.10.0) and Node.js >=26.15.1. Replaces StartComposer (start screen) and SubagentsBar (session bar) via Components (replaces: true), so other plugins replacing the same tokens may conflict; disabling restores the built-in UI. On Windows without Developer Mode, directory symlinks may fail with EPERM; use manual copying instead (exclude node_modules, copy to ~/.config/pi/server/<instance>/plugins/ruter-agent-profiles/, then Apply) and never enable two copies at once."
+  },
+  {
     "id": "narumiruna.btw",
     "name": "BTW",
     "scope": "pi-roam",
