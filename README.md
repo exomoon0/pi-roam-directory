@@ -4,7 +4,7 @@ A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Eare
 
 Last verified: **2026-12-23** (UTC).
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (133 community Pi Roam plugins across 91 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (134 community Pi Roam plugins across 92 public repositories and packages)
 
 ## Contents
 
@@ -52,7 +52,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-133 verified community plugins across 91 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+134 verified community plugins across 92 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 ### Approvals, Secrets & Sign-in
 
@@ -135,7 +135,7 @@ _10 plugins_
 
 ### Session Sidebar & Organization
 
-_6 plugins_
+_7 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -145,6 +145,7 @@ _6 plugins_
 | **[T3 Thread](https://github.com/xingkaixin/pi-roam-plugins/tree/main/pi-roam-t3-thread)** `xingkaixin.t3-thread`<br>v0.1.0 | Organize Coding sessions by what needs your attention, with snooze and settle actions. | [Kevin (xingkaixin)](https://github.com/xingkaixin) | `pi-roam plugin install git:github.com/xingkaixin/pi-roam-plugins` | [GitHub](https://github.com/xingkaixin/pi-roam-plugins/tree/main/pi-roam-t3-thread) |
 | **[Tasks](https://github.com/Soleone/pi-roam-tasks)** `soleone.tasks`<br>v0.2.9 | Show the current project's Tasks category and bring a task into the session draft. | [Dennis Theisen](https://github.com/Soleone) | `pi-roam plugin install git:github.com/Soleone/pi-roam-tasks@v0.2.9` | [GitHub](https://github.com/Soleone/pi-roam-tasks) |
 | **[Threads](https://github.com/dbachelder/pi-roam-threads)** `dbachelder.threads`<br>v0.5.1 | A sidebar that groups sessions into Inbox, Working, Snoozed, Settled and Archived. | [Dan Bachelder](https://github.com/dbachelder) | `pi-roam plugin install npm:@dbachelder/pi-roam-threads` | [GitHub](https://github.com/dbachelder/pi-roam-threads) |
+| **[Wow Sidebar](https://github.com/psteinweber/pi-roam-wow-sidebar)** `wow.sidebar`<br>v0.1.0 | Pin projects to a row of icons in the sidebar and switch between them. | [psteinweber](https://github.com/psteinweber) | `pi-roam plugin install git:github.com/psteinweber/pi-roam-wow-sidebar` | [GitHub](https://github.com/psteinweber/pi-roam-wow-sidebar) |
 
 ### Messaging & Collaboration
 

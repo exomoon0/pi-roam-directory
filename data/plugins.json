@@ -700,6 +700,20 @@
     "notes": "v0.5.1. Sidebar grouping sessions into Inbox, Working, Snoozed, Settled and Archived, modeled after T3 Code; PR titles/states use gh.com/badlogicgames/status/2135295722731778533; 32 stars at check time."
   },
   {
+    "id": "wow.sidebar",
+    "name": "Wow Sidebar",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Pin projects to a row of icons in the sidebar and switch between them.",
+    "repo_url": "https://github.com/psteinweber/pi-roam-wow-sidebar",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/psteinweber/pi-roam-wow-sidebar",
+    "author_name": "psteinweber",
+    "author_github": "https://github.com/psteinweber",
+    "verified_source": "GitHub plugin.json manifest psteinweber/pi-roam-wow-sidebar/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. No account or external service needed. Requires pi.coding, pi.preferences and pi.sessions. Wraps Pi Roam's built-in sidebar, so it can't run beside another plugin that replaces the sidebar, and a Pi Roam update can break parts of it. Experimental and written by AI agents; tested on Pi Roam 1.10.0 and 1.11.0. Texts in English and German."
+  },
+  {
     "id": "jalco.ask",
     "name": "Ask",
     "scope": "pi-roam",
