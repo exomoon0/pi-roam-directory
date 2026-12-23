@@ -4,7 +4,7 @@ A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Eare
 
 Last verified: **2026-12-23** (UTC).
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (130 community Pi Roam plugins across 87 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (132 community Pi Roam plugins across 90 public repositories and packages)
 
 ## Contents
 
@@ -52,7 +52,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-130 verified community plugins across 87 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+132 verified community plugins across 90 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 ### Approvals, Secrets & Sign-in
 
@@ -117,15 +117,17 @@ _9 plugins_
 
 ### Context & Session Tools
 
-_9 plugins_
+_10 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
+| **[Agent Profiles](https://github.com/ruter/agent-profiles)** `ruter.agent-profiles`<br>v0.1.1 | Role presets for main conversations and subagents: role prompts, models, thinking levels, optional tool allowlists and switching policies. | [Ruter](https://github.com/ruter) | `pi-roam plugin install git:github.com/ruter/agent-profiles@v0.1.1` | [GitHub](https://github.com/ruter/agent-profiles) |
 | **[BTW](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/btw)** `narumiruna.btw`<br>v0.0.0 | Ask temporary side questions in a pane beside a conversation without interrupting the main agent, using recent conversation context. | [narumiruna](https://github.com/narumiruna) | `pi-roam plugin install ./packages/btw  # from repo root after npm ci` | [GitHub](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/btw) |
 | **[Compaction policy](https://github.com/umarahzamy/pi-roam-compaction)** `umarahzamy.compaction`<br>v0.1.0 | Global auto-compaction policy: compact around 330k tokens for every offered model, start background compaction at 300k, and keep the newest 30k tokens verbatim. | [umarahzamy](https://github.com/umarahzamy) | `pi-roam plugin install git:github.com/umarahzamy/pi-roam-compaction` | [GitHub](https://github.com/umarahzamy/pi-roam-compaction) |
 | **[Compaction Thresholds](https://github.com/PosvdM/pi-roam-compaction-thresholds)** `posvdm.compaction-thresholds`<br>v0.1.0 | Sets, per model, how many tokens of context start automatic compaction. | [PosvdM](https://github.com/PosvdM) | `pi-roam plugin install git:github.com/PosvdM/pi-roam-compaction-thresholds` | [GitHub](https://github.com/PosvdM/pi-roam-compaction-thresholds) |
 | **[Compute Jobs](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/compute-jobs)** `local.computejobs`<br>v0.1.0 | Background jobs on session machines with status, output and optional agent follow-up. | [IliaFF](https://github.com/IliaFF) | `pi-roam plugin install ./plugins/compute-jobs  # from checkout of IliaFF/my_pi_roam` | [GitHub](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/compute-jobs) |
 | **[Context Fold](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/context-fold)** `local.contextfold`<br>v0.7.0 | Fold old tool output out of model requests without changing the transcript. | [IliaFF](https://github.com/IliaFF) | `pi-roam plugin install ./plugins/context-fold  # from checkout of IliaFF/my_pi_roam` | [GitHub](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/context-fold) |
+| **[Conversation Toolkit](https://github.com/jerrywu001/pi-roam-plugins/tree/main/packages/conversation-nav)** `wuchao.conversation-nav`<br>v0.1.0 | Search and bookmark messages in the current conversation, preview turns on a timeline, and stash a draft while asking a quick question. | [jerrywu001](https://github.com/jerrywu001) | `pi-roam plugin install npm:@wc57242263/pi-roam-conversation-toolkit` | [GitHub](https://github.com/jerrywu001/pi-roam-plugins/tree/main/packages/conversation-nav) |
 | **[Pi Remote Session](https://github.com/tavon-ai/pi-remote-session/tree/main/roam)** `tavon.remote-session`<br>v0.3.0 | Keep using local Pi CLI tools, files and models while saving transcripts into native Roam sessions you can browse and resume. | [Matthias Lübken](https://github.com/luebken) | `npm install -g @tavon-ai/pir  # then stage $(npm root -g)/@tavon-ai/pir/roam -> pi-roam plugin check -> copy to plugin dir -> pi-roam apply` | [GitHub](https://github.com/tavon-ai/pi-remote-session/tree/main/roam) |
 | **[pi-roam-context-autocompact](https://github.com/andornaut/pi-roam-context-autocompact)** `pi-roam-context-autocompact`<br>v0.1.0 | Keep model contexts bounded with catalog-aware background compaction at a soft target and a later hard threshold. | [Biniam Bekele](https://github.com/andornaut) | `pi-roam plugin install git:github.com/andornaut/pi-roam-context-autocompact` | [GitHub](https://github.com/andornaut/pi-roam-context-autocompact) |
 | **[Session details](https://github.com/jan-bures/pi-roam-plugins/tree/main/details/plugin)** `local.details`<br>v0.1.0 | A card beside a session's chat: where it works, Git changes, its subagents and its context. Other plugins add sections to it. | [Jan Bureš](https://github.com/jan-bures) | `pi-roam plugin install "$PWD/details/plugin" --yes  # run from repo root` | [GitHub](https://github.com/jan-bures/pi-roam-plugins/tree/main/details/plugin) |
