@@ -4,7 +4,7 @@ A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Eare
 
 Last verified: **2026-12-23** (UTC).
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (132 community Pi Roam plugins across 90 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (133 community Pi Roam plugins across 91 public repositories and packages)
 
 ## Contents
 
@@ -52,7 +52,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-132 verified community plugins across 90 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+133 verified community plugins across 91 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 ### Approvals, Secrets & Sign-in
 

@@ -798,6 +798,20 @@
     "notes": "v0.1.0. Slack and Gmail MCP servers with the owner's own Slack/Google OAuth apps; read-only by default and sends require approval; requires pi.auth, pi.harness, pi.mcp, pi.secrets."
   },
   {
+    "id": "wow.drop",
+    "name": "Wow Drop",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "A button that sends a message to any session without opening it.",
+    "repo_url": "https://github.com/psteinweber/pi-roam-wow-drop",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/psteinweber/pi-roam-wow-drop",
+    "author_name": "psteinweber",
+    "author_github": "https://github.com/psteinweber",
+    "verified_source": "GitHub plugin.json manifest psteinweber/pi-roam-wow-drop/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. No account or external service needed. Requires pi.sessions and pi.things. Page part only, no server code. Experimental and written by AI agents; tested on Pi Roam 1.10.0 and 1.11.0. Texts in English and German."
+  },
+  {
     "id": "wow.inbox",
     "name": "Wow Inbox",
     "scope": "pi-roam",
