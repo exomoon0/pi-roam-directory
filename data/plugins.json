@@ -462,6 +462,20 @@
     "notes": "v0.1.1. Gives each new project session its own git worktree and branch on the machine where the project lives."
   },
   {
+    "id": "ruter.agent-profiles",
+    "name": "Agent Profiles",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Role presets for main conversations and subagents: role prompts, models, thinking levels, optional tool allowlists and switching policies.",
+    "repo_url": "https://github.com/ruter/agent-profiles",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ruter/agent-profiles@v0.1.1",
+    "author_name": "Ruter",
+    "author_github": "https://github.com/ruter",
+    "verified_source": "GitHub plugin.json manifest ruter/agent-profiles/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.1. Requires pi.harness, pi.providers, pi.sessions, pi.transcript, pi.subagents, pi.coding, pi.mentions and pi.commands; targets Pi Roam 1.10.0 (peerDependencies ^1.10.0) and Node.js >=26.15.1. Replaces StartComposer (start screen) and SubagentsBar (session bar) via Components (replaces: true), so other plugins replacing the same tokens may conflict; disabling restores the built-in UI. On Windows without Developer Mode, directory symlinks may fail with EPERM; use manual copying instead (exclude node_modules, copy to ~/.config/pi/server/<instance>/plugins/ruter-agent-profiles/, then Apply) and never enable two copies at once."
+  },
+  {
     "id": "narumiruna.btw",
     "name": "BTW",
     "scope": "pi-roam",
@@ -530,6 +544,20 @@
     "author_github": "https://github.com/IliaFF",
     "verified_source": "GitHub plugin.json manifest IliaFF/my_pi_roam/plugins/context-fold/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.7.0. Folds old tool output out of model requests without changing the transcript; from IliaFF personal plugin monorepo."
+  },
+  {
+    "id": "wuchao.conversation-nav",
+    "name": "Conversation Toolkit",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Search and bookmark messages in the current conversation, preview turns on a timeline, and stash a draft while asking a quick question.",
+    "repo_url": "https://github.com/jerrywu001/pi-roam-plugins/tree/main/packages/conversation-nav",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@wc57242263/pi-roam-conversation-toolkit",
+    "author_name": "jerrywu001",
+    "author_github": "https://github.com/jerrywu001",
+    "verified_source": "GitHub plugin.json manifest jerrywu001/pi-roam-plugins/packages/conversation-nav/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. The npm package installs just this plugin and requires npm on the Pi host. Up/Down recall earlier prompts. Bookmarks and stashed drafts stay in the browser. Image and looping MP4 backgrounds are desktop-only."
   },
   {
     "id": "tavon.remote-session",
@@ -782,6 +810,20 @@
     "author_github": "https://github.com/psteinweber",
     "verified_source": "GitHub plugin.json manifest psteinweber/pi-roam-wow-drop/plugin.json (branch main); checked 2026-12-23",
     "notes": "v0.1.0. No account or external service needed. Requires pi.sessions and pi.things. Page part only, no server code. Experimental and written by AI agents; tested on Pi Roam 1.10.0 and 1.11.0. Texts in English and German."
+  },
+  {
+    "id": "wow.inbox",
+    "name": "Wow Inbox",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "A decision inbox: tasks from your agents, answers with context, snooze and filters.",
+    "repo_url": "https://github.com/psteinweber/pi-roam-wow-inbox",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/psteinweber/pi-roam-wow-inbox",
+    "author_name": "psteinweber",
+    "author_github": "https://github.com/psteinweber",
+    "verified_source": "GitHub plugin.json manifest psteinweber/pi-roam-wow-inbox/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. No account or external service needed. Replaces Pi Roam's built-in question form and relies on the Inbox page's markup, so a Pi Roam update can break parts of it. Has a server part. Experimental and written by AI agents; tested on Pi Roam 1.10.0 and 1.11.0. Texts in English and German."
   },
   {
     "id": "local.browser",
