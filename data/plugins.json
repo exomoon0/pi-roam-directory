@@ -14,6 +14,20 @@
     "notes": "v0.1.0. Bash allow/ask/deny rules with parked tool calls, approval cards under the call and in Inbox; author calls it an example pattern (Durable beforeTool gate) more than a product."
   },
   {
+    "id": "guardrails",
+    "name": "Guardrails",
+    "scope": "pi-roam",
+    "category": "Approvals, Secrets & Sign-in",
+    "description": "Allow, deny or ask before tool calls with per-thread rules and policies a parent can lock for workers.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/guardrails",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/guardrails/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
     "id": "fireproof.oidc",
     "name": "OpenID Connect sign-in",
     "scope": "pi-roam",
@@ -154,6 +168,34 @@
     "notes": "v0.1.0. Gondolin local Linux micro-VM sandboxes as machines, with allowed folders and network hosts; built on earendil-works/gondolin."
   },
   {
+    "id": "instabox-ui",
+    "name": "Instabox",
+    "scope": "pi-roam",
+    "category": "Sandboxes & Machines",
+    "description": "Manage InstaBox machines, files, ports and snapshots through the signed-in host CLI. Cloud usage can cost money.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/instabox-ui",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/instabox-ui/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
+    "id": "fleet.instabox",
+    "name": "InstaBox Fleet",
+    "scope": "pi-roam",
+    "category": "Sandboxes & Machines",
+    "description": "Run Pi sessions on InstaBox VMs and see linked threads and leases. Requires an InstaBox account and SSH access. VM usage can incur charges.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/fleet-instabox",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/fleet-instabox/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
     "id": "flydotio.sprites",
     "name": "Sprites",
     "scope": "pi-roam",
@@ -180,6 +222,20 @@
     "author_github": "https://github.com/tuist",
     "verified_source": "GitHub plugin.json manifest tuist/tuist/pi-sandbox/roam/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.0.0. Linux and macOS sandboxes from Tuist as machines; Macs include Xcode and iOS simulators. Ships in npm @tuist/pi-sandbox, needs Pi Roam 1.11+ and Tuist sign-in; Tuist bills while a sandbox runs."
+  },
+  {
+    "id": "acp",
+    "name": "ACP Agents",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Run Antigravity or Mistral Vibe sessions through ACP. Install and sign in to the corresponding CLI on the host.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/acp",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/acp/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "ultimate.claude-code",
@@ -294,6 +350,20 @@
     "notes": "v0.1.0. Requires pi.preferences and pi.providers."
   },
   {
+    "id": "composer",
+    "name": "Model Picker & Presets",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Search models by provider and save a model and reasoning level under a short alias.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/composer",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/composer/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
     "id": "local.openrouter-providers",
     "name": "OpenRouter Providers",
     "scope": "pi-roam",
@@ -334,6 +404,20 @@
     "author_github": "https://github.com/ipfans",
     "verified_source": "GitHub plugin.json manifest ipfans/pi-roam-cliproxyapi-provider/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Discovers and uses CLIProxyAPI models in Pi Roam; published on npm as pi-roam-cliproxyapi-provider."
+  },
+  {
+    "id": "checkpoints",
+    "name": "Checkpoints",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Capture a Git tree before a turn’s first file change and rewind from the session pane. Requires a Git workspace.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/checkpoints",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/checkpoints/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "theskumar.clove",
@@ -476,6 +560,20 @@
     "notes": "v0.1.1. Requires pi.harness, pi.providers, pi.sessions, pi.transcript, pi.subagents, pi.coding, pi.mentions and pi.commands; targets Pi Roam 1.10.0 (peerDependencies ^1.10.0) and Node.js >=26.15.1. Replaces StartComposer (start screen) and SubagentsBar (session bar) via Components (replaces: true), so other plugins replacing the same tokens may conflict; disabling restores the built-in UI. On Windows without Developer Mode, directory symlinks may fail with EPERM; use manual copying instead (exclude node_modules, copy to ~/.config/pi/server/<instance>/plugins/ruter-agent-profiles/, then Apply) and never enable two copies at once."
   },
   {
+    "id": "auto-continue",
+    "name": "Auto-Continue",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Opt a thread into bounded retries after provider errors or continuation after output limits. Extra turns can incur charges.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/auto-continue",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/auto-continue/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
     "id": "narumiruna.btw",
     "name": "BTW",
     "scope": "pi-roam",
@@ -560,6 +658,20 @@
     "notes": "v0.1.0. The npm package installs just this plugin and requires npm on the Pi host. Up/Down recall earlier prompts. Bookmarks and stashed drafts stay in the browser. Image and looping MP4 backgrounds are desktop-only."
   },
   {
+    "id": "council",
+    "name": "Council",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Ask read-only advisors to compare answers before a chair summarizes them. Requires Ascend and model access.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/council",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/council/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. Off by default. Tested with Pi Roam 1.10.0."
+  },
+  {
     "id": "tavon.remote-session",
     "name": "Pi Remote Session",
     "scope": "pi-roam",
@@ -616,6 +728,34 @@
     "notes": "v0.1.0. Quick side question about a session in a pane beside it (/btw) while its agent keeps working undisturbed."
   },
   {
+    "id": "swarm",
+    "name": "Swarm",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Give a lead agent parallel workers with separate models, tool permissions and workspaces. Requires Ascend.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/swarm",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/swarm/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
+    "id": "ascend",
+    "name": "Ascend",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Group Pi and ACP sessions, snooze a thread or check a linked pull request from the sidebar. Live PR status needs an authenticated gh CLI.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/ascend",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/ascend/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
     "id": "sawyer.session-names",
     "name": "Automatic Session Names",
     "scope": "pi-roam",
@@ -628,6 +768,34 @@
     "author_github": "https://github.com/Sawyer-Powell",
     "verified_source": "GitHub plugin.json manifest Sawyer-Powell/systems/pi-roam/plugins/session-names/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Names each new session once from its first message using a cheap no-thinking model call (DeepSeek over OpenRouter when available); from Sawyer-Powell systems repo."
+  },
+  {
+    "id": "canvas",
+    "name": "Canvas",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "See sessions and their subagents on a board grouped by project or state. Requires Ascend.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/canvas",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/canvas/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. Off by default. Tested with Pi Roam 1.10.0."
+  },
+  {
+    "id": "feed",
+    "name": "Feed",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Review sessions one at a time, with those waiting for an answer first. Requires Ascend.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/feed",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/feed/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "umarahzamy.sessionnew",
@@ -714,6 +882,20 @@
     "notes": "v0.1.0. No account or external service needed. Requires pi.coding, pi.preferences and pi.sessions. Wraps Pi Roam's built-in sidebar, so it can't run beside another plugin that replaces the sidebar, and a Pi Roam update can break parts of it. Experimental and written by AI agents; tested on Pi Roam 1.10.0 and 1.11.0. Texts in English and German."
   },
   {
+    "id": "amp",
+    "name": "Amp",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Read and follow up on Amp threads from Pi Roam. Requires an Amp API token.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/amp",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/amp/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. Off by default. Tested with Pi Roam 1.10.0."
+  },
+  {
     "id": "jalco.ask",
     "name": "Ask",
     "scope": "pi-roam",
@@ -726,6 +908,20 @@
     "author_github": "https://github.com/jal-co",
     "verified_source": "GitHub plugin.json manifest jal-co/pi-radius-experiments/plugins/ask/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Primitives for agents to ask people things and wait: multi-question form (single/multi-select, option descriptions, previews, notes, Other) plus settings; personal experiment repo."
+  },
+  {
+    "id": "capy",
+    "name": "Capy",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Browse Capy folders, follow Captain chat and check usage. Requires a Capy API key.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/capy",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/capy/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. Off by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "badlogic.discord",
@@ -1036,6 +1232,20 @@
     "notes": "v0.1.0. Requires pi.things, pi.coding, pi.auth, pi.secrets, pi.harness and Spotify OAuth."
   },
   {
+    "id": "vision",
+    "name": "Vision Bridge",
+    "scope": "pi-roam",
+    "category": "Voice, Dictation & Media",
+    "description": "Let a text-only model inspect an image by sending it to a configured vision model. Provider charges may apply.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/vision",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/vision/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
     "id": "atlas.voice",
     "name": "Voice",
     "scope": "pi-roam",
@@ -1090,6 +1300,20 @@
     "author_github": "https://github.com/Sawyer-Powell",
     "verified_source": "GitHub plugin.json manifest Sawyer-Powell/systems/pi-roam/plugins/ytcurate/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Personal YouTube curation tools: queue downloads into Jellyfin, inspect the queue, manage preferences and rate videos; port of a personal Pi extension; from Sawyer-Powell systems repo."
+  },
+  {
+    "id": "automations",
+    "name": "Automations",
+    "scope": "pi-roam",
+    "category": "Automation & Scheduling",
+    "description": "Schedule one-off or recurring agent runs and compare Sydney and India times. The Pi host must stay online. Model costs apply.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/automations",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/automations/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "nothumanwork.persistent",
@@ -1596,6 +1820,20 @@
     "notes": "v0.1.0. Shows OpenCode Go usage limits and DeepSeek API balance/pricing period; part of haytham818 chord workspace monorepo."
   },
   {
+    "id": "stats",
+    "name": "Stats",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Check token use, response speed and cost per turn or across sessions.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/stats",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/stats/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
     "id": "montimage.statusline",
     "name": "Statusline",
     "scope": "pi-roam",
@@ -1708,6 +1946,20 @@
     "notes": "v0.1.0. Opens the session folder in a configured app on the Pi host; part of henn1001/pi-roam-stuff."
   },
   {
+    "id": "executor",
+    "name": "Executor",
+    "scope": "pi-roam",
+    "category": "Remote Access & Host Utilities",
+    "description": "Let sessions call connected apps through the host’s signed-in Executor CLI. Only use with trusted agents.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/executor",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/executor/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
     "id": "nothumanwork.awake",
     "name": "Keep awake",
     "scope": "pi-roam",
@@ -1818,6 +2070,20 @@
     "author_github": "https://github.com/rolandkakonyi",
     "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-remote-sessions/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Requires Pi Roam 1.10 or 1.11 on both ends and the same plugin revision on each Pi; local Pi's server must reach the remote Pi at a trusted HTTPS origin; pair with a one-time five-minute code; remote runs continue when the local Pi disconnects."
+  },
+  {
+    "id": "roam-api",
+    "name": "Roam API",
+    "scope": "pi-roam",
+    "category": "Remote Access & Host Utilities",
+    "description": "Manage sessions and schedules through a scoped REST API, CLI or stdio MCP client. An owner must issue a key.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/roam-api",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/roam-api/plugin.json (branch main); checked 2026-12-23",
+    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "itsaxon.tailscale",
