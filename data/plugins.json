@@ -2268,6 +2268,20 @@
     "notes": "v0.2.0. Frames each member's message with its authenticated sender and names the shared space's members in the system prompt; releases via a piercloud archive unpacked into the plugin folder."
   },
   {
+    "id": "sudoish.ask",
+    "name": "Questions",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Agents ask their questions as a card in the chat: pick one, pick several, yes or no, or a written answer, one after another, with the agent's recommendation marked.",
+    "repo_url": "https://github.com/sudoish/pi-ask",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/sudoish/pi-ask",
+    "author_name": "Thiago Pacheco",
+    "author_github": "https://github.com/sudoish",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/sudoish/pi-ask); submitted by its maintainer 2026-12-24",
+    "notes": "v0.1.0."
+  },
+  {
     "id": "roam.ask",
     "name": "Roam Ask",
     "scope": "pi-roam",
