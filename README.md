@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (523 community Pi Roam plugins across 278 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (524 community Pi Roam plugins across 279 public repositories and packages)
 
 ## Contents
 
@@ -50,7 +50,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-523 verified community plugins across 278 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+524 verified community plugins across 279 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 ### Approvals, Secrets & Sign-in
 
@@ -392,7 +392,7 @@ _31 plugins_
 
 ### Search, Web & Browsing
 
-_28 plugins_
+_29 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -409,6 +409,7 @@ _28 plugins_
 | **[Firecrawl web](https://github.com/shariqriazz/pi-roam-power-pack/tree/main/plugins/firecrawl)** `powerpack.firecrawl`<br>v0.1.1 | Direct Firecrawl v2 web search, JavaScript-rendered scraping, and developer index search with encrypted key storage and no CLI dependency. Requires pi.secrets. | [Shariq Riaz](https://github.com/shariqriazz) | `pi-roam plugin install git:github.com/shariqriazz/pi-roam-power-pack` | [GitHub](https://github.com/shariqriazz/pi-roam-power-pack/tree/main/plugins/firecrawl) |
 | **[Grok Tools](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/grok-tools)** `howaboua.grok-tools`<br>v0.1.0 | Hosted search, browsing and image generation for Grok subscriptions. | [Howaboua](https://github.com/IgorWarzocha) | `pi-roam plugin install npm:@howaboua/pi-roam-grok-tools` | [GitHub](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/grok-tools) |
 | **[Kagi](https://github.com/danieroux/pi-roam-kagi-search)** `kagi`<br>v0.1.0 | Kagi Search and Extract through the official Kagi APIs, with the API key kept in Pi's vault. | [Danie Roux](https://github.com/danieroux) | `pi-roam plugin install git:github.com/danieroux/pi-roam-kagi-search` | [GitHub](https://github.com/danieroux/pi-roam-kagi-search) |
+| **[Marketplace](https://github.com/followdeKlerk/pi-roam-marketplace)** `ndk.marketplace`<br>v0.2.0 | Browse, search, and one-click install community Pi Roam plugins from this directory, inside Pi Roam. Cards show version, category, author and installed state; catalog refreshes every 12 hours. Requires Pi Roam 1.11.0+. | [Nathan de Klerk](https://github.com/followdeKlerk) | `pi-roam plugin install git:github.com/followdeKlerk/pi-roam-marketplace` | [GitHub](https://github.com/followdeKlerk/pi-roam-marketplace) |
 | **[On0ma](https://github.com/sinlalune/on0ma)** `toure.on0ma`<br>v0.1.9 | Compare brand names across INPI France and EU trademarks, RNE companies and RDAP domains. | [sinlalune](https://github.com/sinlalune) | `pi-roam plugin install git:github.com/sinlalune/on0ma` | [GitHub](https://github.com/sinlalune/on0ma) |
 | **[Pi Browser](https://github.com/rolandkakonyi/pi-roam-browser)** `rolandkakonyi.browser`<br>v0.1.0 | A Chromium browser beside Pi Roam conversations, with shared control, annotations and developer tools. | [Roland Kákonyi](https://github.com/rolandkakonyi) | `pi-roam plugin install git:github.com/rolandkakonyi/pi-roam-browser` | [GitHub](https://github.com/rolandkakonyi/pi-roam-browser) |
 | **[Provider Web Search](https://github.com/PosvdM/pi-roam-web-search)** `posvdm.web-search`<br>v0.1.0 | Gives agents web_search and url_context using the current model provider's built-in search tools and existing login, with no extra keys. | [PosvdM](https://github.com/PosvdM) | `pi-roam plugin install npm:pi-roam-web-search` | [GitHub](https://github.com/PosvdM/pi-roam-web-search) |
