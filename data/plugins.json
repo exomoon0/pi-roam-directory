@@ -235,7 +235,7 @@
     "author_name": "T3 Labs",
     "author_github": "https://github.com/T3-Venture-Labs-Limited",
     "verified_source": "GitHub plugin.json manifest (https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/main/fnox-secrets); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "sawyer.sign-in-code",
@@ -263,7 +263,7 @@
     "author_name": "Ramiro Carnicer Souble",
     "author_github": "https://github.com/ram4-dev",
     "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-balancer); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "boxd.machines",
@@ -389,7 +389,7 @@
     "author_name": "Frostyard",
     "author_github": "https://github.com/frostyard",
     "verified_source": "GitHub plugin.json manifest (https://github.com/frostyard/roam-incus); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "instabox-ui",
@@ -599,7 +599,7 @@
     "author_name": "Pier Carlo Cadoppi",
     "author_github": "https://github.com/cad0p",
     "verified_source": "GitHub plugin.json manifest (https://github.com/cad0p/pi-config/tree/main/packages/classification-guideline); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "jalco.claude-pool",
@@ -669,7 +669,7 @@
     "author_name": "Daniel Griesser",
     "author_github": "https://github.com/HazAT",
     "verified_source": "GitHub plugin.json manifest HazAT/pi-roam-plugins/plugins/claude-code/plugin.json (branch main); checked 2026-12-22",
-    "notes": "v0.2.0. Requires pi.providers and pi.shell-env plus the claude CLI installed and signed in on the Pi machine."
+    "notes": "v0.3.0. Requires pi.providers and pi.shell-env plus the claude CLI installed and signed in on the Pi machine."
   },
   {
     "id": "svx.claude-sub",
@@ -683,7 +683,7 @@
     "author_name": "Sven",
     "author_github": "https://github.com/svensvx",
     "verified_source": "GitHub plugin.json manifest (https://github.com/svensvx/pi-roam-claude-sub); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "cliproxyapi",
@@ -753,7 +753,7 @@
     "author_name": "Pier Carlo Cadoppi",
     "author_github": "https://github.com/cad0p",
     "verified_source": "GitHub plugin.json manifest (https://github.com/cad0p/pi-fallback-provider); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "roam.fast",
@@ -879,7 +879,7 @@
     "author_name": "Edikabe",
     "author_github": "https://github.com/edikabe",
     "verified_source": "GitHub plugin.json manifest (https://github.com/edikabe/pi-roam-lmstudio); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "lmstudio",
@@ -1033,7 +1033,7 @@
     "author_name": "Robert",
     "author_github": "https://github.com/rtpm",
     "verified_source": "GitHub plugin.json manifest (https://github.com/rtpm/pi-roam-omlx-provider); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "david.openai",
@@ -1201,7 +1201,7 @@
     "author_name": "Pier Carlo Cadoppi",
     "author_github": "https://github.com/cad0p",
     "verified_source": "GitHub plugin.json manifest (https://github.com/cad0p/pi-config/tree/main/packages/bash-timeout); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "howaboua.sites",
@@ -1327,7 +1327,7 @@
     "author_name": "tavon.ai",
     "author_github": "https://github.com/tavon-ai",
     "verified_source": "GitHub plugin.json manifest (https://github.com/tavon-ai/pi-environment-tab); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "souliane.factory",
@@ -1859,7 +1859,7 @@
     "author_name": "Roland Kákonyi",
     "author_github": "https://github.com/rolandkakonyi",
     "verified_source": "GitHub plugin.json manifest (https://github.com/rolandkakonyi/pi-roam-terminal-plus); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "jl.turn-review",
@@ -1915,7 +1915,7 @@
     "author_name": "MINTY1st",
     "author_github": "https://github.com/MINTY1st",
     "verified_source": "GitHub plugin.json manifest (https://github.com/MINTY1st/pi-roam-work-hub); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "workbench",
@@ -2167,7 +2167,7 @@
     "author_name": "Caismis",
     "author_github": "https://github.com/Caismis",
     "verified_source": "GitHub plugin.json manifest (https://github.com/Caismis/pi-roam-compaction-model); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "umarahzamy.compaction",
@@ -2265,7 +2265,7 @@
     "author_name": "Grigorii S.",
     "author_github": "https://github.com/socaseinpoint",
     "verified_source": "GitHub plugin.json manifest (https://github.com/socaseinpoint/pi-roam-context-reminder); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "continuo.core",
@@ -2461,7 +2461,7 @@
     "author_name": "Rui Carmo",
     "author_github": "https://github.com/rcarmo",
     "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/goals); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "pasevin.kurowire",
@@ -2517,7 +2517,7 @@
     "author_name": "JupiterD",
     "author_github": "https://github.com/JupiterD",
     "verified_source": "GitHub plugin.json manifest (https://github.com/JupiterD/pi-roam-mcp-better); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "howaboua.nested-agents-md",
@@ -2881,7 +2881,7 @@
     "author_name": "Trần Minh Trí",
     "author_github": "https://github.com/minhtri2710",
     "verified_source": "GitHub plugin.json manifest (https://github.com/minhtri2710/swarm-roam); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "swarm",
@@ -3833,7 +3833,7 @@
     "author_name": "Ying Xiang",
     "author_github": "https://github.com/geminixiang",
     "verified_source": "GitHub plugin.json manifest (https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-inbox); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "superdao.needs-you",
@@ -3861,7 +3861,7 @@
     "author_name": "Ramiro Carnicer Souble",
     "author_github": "https://github.com/ram4-dev",
     "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-mail); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "phux.mail",
@@ -3903,7 +3903,7 @@
     "author_name": "Pier Carlo Cadoppi",
     "author_github": "https://github.com/cad0p",
     "verified_source": "GitHub plugin.json manifest cad0p/pi-member-frame/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
-    "notes": "v0.2.0. Frames each member's message with its authenticated sender and names the shared space's members in the system prompt; releases via a piercloud archive unpacked into the plugin folder."
+    "notes": "v0.3.0. Frames each member's message with its authenticated sender and names the shared space's members in the system prompt; releases via a piercloud archive unpacked into the plugin folder."
   },
   {
     "id": "sudoish.ask",
@@ -4057,7 +4057,7 @@
     "author_name": "dan bachelder",
     "author_github": "https://github.com/dbachelder",
     "verified_source": "GitHub plugin.json manifest (https://github.com/dbachelder/pi-roam-ardia); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "bscott.browser",
@@ -4071,7 +4071,7 @@
     "author_name": "Brian Scott",
     "author_github": "https://github.com/bscott",
     "verified_source": "GitHub plugin.json manifest (https://github.com/bscott/pi-roam-browser-plugin); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "forge.browser",
@@ -4239,7 +4239,7 @@
     "author_name": "Nathan de Klerk",
     "author_github": "https://github.com/followdeKlerk",
     "verified_source": "GitHub plugin.json manifest followdeKlerk/pi-roam-marketplace/plugin.json (branch main); checked 2026-12-24",
-    "notes": "v0.2.0. Catalog is this directory's data/plugins.json; installing runs pi-roam plugin install on the host, monorepos cloned under ~/.local/share/pi/marketplace-clones. Requires Pi Roam 1.11.0+."
+    "notes": "v0.3.0. Catalog is this directory's data/plugins.json; installing runs pi-roam plugin install on the host, monorepos cloned under ~/.local/share/pi/marketplace-clones. Requires Pi Roam 1.11.0+."
   },
   {
     "id": "toure.on0ma",
@@ -4659,7 +4659,7 @@
     "author_name": "T3 Labs",
     "author_github": "https://github.com/T3-Venture-Labs-Limited",
     "verified_source": "GitHub plugin.json manifest (https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/main/studio); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "raccoon.transcripts",
@@ -4673,7 +4673,7 @@
     "author_name": "Cristian Piersinaru",
     "author_github": "https://github.com/crpier",
     "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/transcripts); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "vision",
@@ -4897,7 +4897,7 @@
     "author_name": "forge-z",
     "author_github": "https://github.com/forge-z",
     "verified_source": "GitHub plugin.json manifest forge-z/pi-roam-apps/plugins/scheduler/plugin.json (branch main); checked 2026-12-22",
-    "notes": "v0.2.0. Pairs with forge.telegram for persistent scheduled reminders."
+    "notes": "v0.3.0. Pairs with forge.telegram for persistent scheduled reminders."
   },
   {
     "id": "ram4.reminders",
@@ -4995,7 +4995,7 @@
     "author_name": "Tomas Roda",
     "author_github": "https://github.com/thehumanworks",
     "verified_source": "GitHub plugin.json manifest thehumanworks/pi-roam-plugins/scheduled-tasks/plugin.json (branch main); checked 2026-12-22",
-    "notes": "v0.2.0. Scheduled prompts: each run starts a new session where the task lives or returns to the original chat; install the scheduled-tasks folder individually."
+    "notes": "v0.3.0. Scheduled prompts: each run starts a new session where the task lives or returns to the original chat; install the scheduled-tasks folder individually."
   },
   {
     "id": "crpier.scheduler",
@@ -5373,7 +5373,7 @@
     "author_name": "David Gasquez",
     "author_github": "https://github.com/davidgasquez",
     "verified_source": "GitHub plugin.json manifest (https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/inline-media); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "david.inline-widgets",
@@ -5569,7 +5569,7 @@
     "author_name": "LJimmy9",
     "author_github": "https://github.com/LJimmy9",
     "verified_source": "GitHub plugin.json manifest (https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/resume-keyboard); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "rolandk.quote",
@@ -5765,7 +5765,7 @@
     "author_name": "Luong NGUYEN",
     "author_github": "https://github.com/luongnv89",
     "verified_source": "GitHub plugin.json manifest (https://github.com/luongnv89/pi-roam-plugins/tree/main/plugins/themes); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "rcarmo.themes",
@@ -6185,7 +6185,7 @@
     "author_name": "tavon.ai",
     "author_github": "https://github.com/tavon-ai",
     "verified_source": "GitHub plugin.json manifest (https://github.com/tavon-ai/pi-obsidian-base); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "rcarmo.office",
@@ -6227,7 +6227,7 @@
     "author_name": "Nabajit",
     "author_github": "https://github.com/nabajitb",
     "verified_source": "GitHub plugin.json manifest (https://github.com/nabajitb/pi-roam-mol-blender); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "raccoon.knowledge",
@@ -6367,7 +6367,7 @@
     "author_name": "Edikabe",
     "author_github": "https://github.com/edikabe",
     "verified_source": "GitHub plugin.json manifest (https://github.com/edikabe/pi-roam-bambulab); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "crpier.cachemiss",
@@ -6605,7 +6605,7 @@
     "author_name": "Samarth Saxena",
     "author_github": "https://github.com/awesamarth",
     "verified_source": "GitHub plugin.json manifest (https://github.com/awesamarth/pi-roam-usage); checked 2026-12-23",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "minty.quota-bar",
@@ -6983,7 +6983,7 @@
     "author_name": "Kth",
     "author_github": "https://github.com/KthKuang",
     "verified_source": "GitHub plugin.json manifest (https://github.com/KthKuang/pi-roam-delegates); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "executor",
@@ -7095,7 +7095,7 @@
     "author_name": "Edikabe",
     "author_github": "https://github.com/edikabe",
     "verified_source": "GitHub plugin.json manifest (https://github.com/edikabe/pi-roam-pangolin); checked 2026-12-24",
-    "notes": "v0.2.0. Verified community Pi Roam plugin."
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "rolandk.notifications",
@@ -7179,7 +7179,7 @@
     "author_name": "Mario Zechner",
     "author_github": "https://github.com/badlogic",
     "verified_source": "GitHub plugin.json manifest badlogic/pi-public-address/plugin.json (branch main); checked 2026-12-22",
-    "notes": "v0.2.0. Lets the owner set extra public host names besides localhost (reverse proxy/tunnel) in the Public address thing."
+    "notes": "v0.3.0. Lets the owner set extra public host names besides localhost (reverse proxy/tunnel) in the Public address thing."
   },
   {
     "id": "container.public-host",
