@@ -4,7 +4,7 @@ A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Eare
 
 Last verified: **2026-12-23** (UTC).
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (321 community Pi Roam plugins across 193 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (322 community Pi Roam plugins across 194 public repositories and packages)
 
 ## Contents
 
@@ -52,7 +52,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-321 verified community plugins across 193 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+322 verified community plugins across 194 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 ### Approvals, Secrets & Sign-in
 
@@ -133,7 +133,7 @@ _29 plugins_
 
 ### Git, Code & Developer Tools
 
-_35 plugins_
+_36 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -154,6 +154,7 @@ _35 plugins_
 | **[GitHub](https://github.com/luongnv89/pi-roam-plugins/tree/main/plugins/github)** `luongnv89.github`<br>v0.4.1 | The open pull requests and issues of a session's repository, from GitHub or GitLab, in a side view: resolve and review them with a new session, merge and close them. | [Luong NGUYEN](https://github.com/luongnv89) | `pi-roam plugin install git:github.com/luongnv89/pi-roam-plugins` | [GitHub](https://github.com/luongnv89/pi-roam-plugins/tree/main/plugins/github) |
 | **[GitHub](https://github.com/PriNova)** `prinova.github`<br>v1.1.1 | GitHub repository tools: read files, list directories, search code, glob files, list repositories and search commits. | PriNova \ | `[PriNova/pi-github-tools](https://github.com/PriNova/pi-github-tools)` | [GitHub](https://github.com/PriNova) |
 | **[Hunk](https://github.com/modem-dev/pi-roam-hunk)** `modem.hunk`<br>v0.1.0 | Diffs and files in Hunk, in a pane beside the conversation. Requires pi.environments, pi.files, pi.sessions, pi.transcript. | [Modem](https://github.com/modem-dev) | `pi-roam plugin install git:github.com/modem-dev/pi-roam-hunk` | [GitHub](https://github.com/modem-dev/pi-roam-hunk) |
+| **[Infinite Software Factory](https://github.com/arosstale/pi-roam-isf)** `artale.isf`<br>v0.7.0 | The factory's queue in the coding rail: queue work, approve or reject it, run a pass, and see the near loop and the out-of-loop contract. | [Artale](https://github.com/arosstale) | `pi-roam plugin install git:github.com/arosstale/pi-roam-isf` | [GitHub](https://github.com/arosstale/pi-roam-isf) |
 | **[Jira board](https://github.com/tonycsoka/pi-jira-board)** `jackdaw.jira-board`<br>v0.1.0 | A kanban board of Jira tickets and subtasks, synced from Jira with your own API token; drag cards to move them in Jira. Requires pi.secrets. | [Tony Csoka](https://github.com/tonycsoka) | `pi-roam plugin install git:github.com/tonycsoka/pi-jira-board` | [GitHub](https://github.com/tonycsoka/pi-jira-board) |
 | **[JJ](https://github.com/Narwhai/pi-roam-jj)** `roman.jj`<br>v0.1.0 | A session's Jujutsu repository beside Chat: the commit graph, diffs, and the everyday operations (describe, new, edit, move, squash, abandon, bookmarks, pull, push, undo). Requires pi.environments, pi.files, pi.harness, pi.sessions, pi.transcript. | [Roman Soriano](https://github.com/Narwhai) | `pi-roam plugin install "$PWD"  # from a clone` | [GitHub](https://github.com/Narwhai/pi-roam-jj) |
 | **[Linear](https://github.com/moor84/pi-roam-linear)** `local.linear`<br>v0 | Browse active Linear tickets by project in a session side pane, remembering the chosen project per Pi project or working folder. | [Mikhail Medvedev](https://github.com/moor84) | `pi-roam plugin install "$PWD"  # run inside a clone of moor84/pi-roam-linear` | [GitHub](https://github.com/moor84/pi-roam-linear) |

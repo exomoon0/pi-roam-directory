@@ -1022,6 +1022,20 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "artale.isf",
+    "name": "Infinite Software Factory",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "The factory's queue in the coding rail: queue work, approve or reject it, run a pass, and see the near loop and the out-of-loop contract.",
+    "repo_url": "https://github.com/arosstale/pi-roam-isf",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/arosstale/pi-roam-isf",
+    "author_name": "Artale",
+    "author_github": "https://github.com/arosstale",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/arosstale/pi-roam-isf); checked 2026-12-24",
+    "notes": "v0.7.0. Reads a software factory's SQLite queue and ledger, tsf.config.yaml and policy.json; approve, reject, queue work and run a pass invoke the factory's own adw_trigger/adw_queue CLI. ISF_FACTORIES lists the factories. Owner-only routes, no stored data of its own."
+  },
+  {
     "id": "jackdaw.jira-board",
     "name": "Jira board",
     "scope": "pi-roam",
