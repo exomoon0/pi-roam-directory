@@ -42,6 +42,20 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "howaboua.guardian",
+    "name": "Guardian",
+    "scope": "pi-roam",
+    "category": "Approvals, Secrets & Sign-in",
+    "description": "Blocks tool calls, asks you first or has a model check them, by rules you set.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/guardian",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-guardian",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/guardian); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "guardrails",
     "name": "Guardrails",
     "scope": "pi-roam",
@@ -112,6 +126,20 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "roam.oidc",
+    "name": "OpenID Connect",
+    "scope": "pi-roam",
+    "category": "Approvals, Secrets & Sign-in",
+    "description": "Invite-only OpenID Connect sign-in",
+    "repo_url": "https://github.com/srerickson/pi-roam-oidc",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/srerickson/pi-roam-oidc",
+    "author_name": "Seth Erickson",
+    "author_github": "https://github.com/srerickson",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/srerickson/pi-roam-oidc); checked 2026-12-24",
+    "notes": "v0.5.0-test.2. Verified community Pi Roam plugin."
+  },
+  {
     "id": "fireproof.oidc",
     "name": "OpenID Connect sign-in",
     "scope": "pi-roam",
@@ -124,6 +152,20 @@
     "author_github": "https://github.com/nickolaj-jepsen",
     "verified_source": "GitHub plugin.json manifest nickolaj-jepsen/agents/roam/oidc/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Signs owners and others in with an OpenID Connect provider (Kanidm, Keycloak, Authentik) with roles by group; needs public HTTPS + public address + provider client config and pi-roam config check. Lives in nickolaj-jepsen personal repo."
+  },
+  {
+    "id": "vantuh.pwa-sign-in",
+    "name": "Paste a sign-in link",
+    "scope": "pi-roam",
+    "category": "Approvals, Secrets & Sign-in",
+    "description": "Adds a field to the signed-out page to paste a sign-in link, so an app added to an iPhone's Home Screen (which keeps no storage of Safari's) can sign in.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/pwa-sign-in",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/pwa-sign-in",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/pwa-sign-in); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "rolandk.devicelink",
@@ -210,6 +252,20 @@
     "notes": "v0.1.0. Signs in a second device by minting a 6-digit single-use code at /_pi-roam/sign-in/code/make; from Sawyer-Powell systems repo."
   },
   {
+    "id": "ram4.balancer",
+    "name": "Balancer",
+    "scope": "pi-roam",
+    "category": "Sandboxes & Machines",
+    "description": "Chooses the machine a new session opens on: the machines a person allows, their priority, limits and what each has free now.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-balancer",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-balancer); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "boxd.machines",
     "name": "boxd machines",
     "scope": "pi-roam",
@@ -221,6 +277,20 @@
     "author_name": "boxd",
     "author_github": "https://github.com/boxd-sh",
     "verified_source": "GitHub plugin.json manifest (https://github.com/boxd-sh/boxd-pi-roam); checked 2026-12-23",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "modem.boxery",
+    "name": "Boxery status",
+    "scope": "pi-roam",
+    "category": "Sandboxes & Machines",
+    "description": "Boxery VM status below a session's message box: which VMs are running, and whether this session used one.",
+    "repo_url": "https://github.com/modem-dev/boxery/tree/master/pi-roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/pi-roam",
+    "author_name": "Modem",
+    "author_github": "https://github.com/modem-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/modem-dev/boxery/tree/master/pi-roam); checked 2026-12-24",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
@@ -250,6 +320,20 @@
     "author_github": "https://github.com/codewiresh",
     "verified_source": "GitHub plugin.json manifest codewiresh/pi-roam-codewire/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.4. Gives agents isolated Codewire Cloud Sandboxes and Local VMs with credential-proxy security, suspend/resume, snapshots and live previews; needs Codewire CLI (cw) installed and signed in."
+  },
+  {
+    "id": "jl.container",
+    "name": "Container",
+    "scope": "pi-roam",
+    "category": "Sandboxes & Machines",
+    "description": "A button above the message box puts a chat in a Podman container of its own, deleted with the chat.",
+    "repo_url": "https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/container",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install https://github.com/LJimmy9/agent-extensions",
+    "author_name": "LJimmy9",
+    "author_github": "https://github.com/LJimmy9",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/container); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "cubicle.boxes",
@@ -292,6 +376,20 @@
     "author_github": "https://github.com/badlogic",
     "verified_source": "GitHub plugin.json manifest badlogic/pi-roam-gondolin/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Gondolin local Linux micro-VM sandboxes as machines, with allowed folders and network hosts; built on earendil-works/gondolin."
+  },
+  {
+    "id": "bjk.incus",
+    "name": "Incus instances",
+    "scope": "pi-roam",
+    "category": "Sandboxes & Machines",
+    "description": "Incus containers and virtual machines as machines.",
+    "repo_url": "https://github.com/frostyard/roam-incus",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/frostyard/roam-incus",
+    "author_name": "Frostyard",
+    "author_github": "https://github.com/frostyard",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/frostyard/roam-incus); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
   },
   {
     "id": "instabox-ui",
@@ -364,6 +462,48 @@
     "notes": "v0.1.0. Fly.io Sprites persistent Linux VMs as Pi Roam machines; agents run tools in a Sprite that wakes on demand. Requires Sprites credentials; peer dependency on @earendil-works/pi-roam (not on npm yet), so follow README for local-dev setup if needed."
   },
   {
+    "id": "ram4.test-boxes",
+    "name": "Test machines",
+    "scope": "pi-roam",
+    "category": "Sandboxes & Machines",
+    "description": "Machines a test makes: folders of this device behind connections that work, fail or hang.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-balancer/test/machines",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-balancer/test/machines); checked 2026-12-24",
+    "notes": "v0.0.1. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "ram4.test-machines",
+    "name": "Test machines",
+    "scope": "pi-roam",
+    "category": "Sandboxes & Machines",
+    "description": "Machines a test makes: folders of this device behind connections that work, fail or hang.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-captains/test/machines",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-captains/test/machines); checked 2026-12-24",
+    "notes": "v0.0.1. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "ram4.test-placer",
+    "name": "Test placer",
+    "scope": "pi-roam",
+    "category": "Sandboxes & Machines",
+    "description": "A balancer that sends every crew session where the test says.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-captains/test/placer",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-captains/test/placer); checked 2026-12-24",
+    "notes": "v0.0.1. Verified community Pi Roam plugin."
+  },
+  {
     "id": "tuist.sandboxes",
     "name": "Tuist sandboxes",
     "scope": "pi-roam",
@@ -390,6 +530,20 @@
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/acp/plugin.json (branch main); checked 2026-12-23",
     "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
+    "id": "geminixiang.acp",
+    "name": "ACP agents",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Claude Code, Codex and Antigravity in Pi Roam's own chat over ACP (Agent Client Protocol), with the commands and logins already on this machine.",
+    "repo_url": "https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-acp",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/geminixiang/pi-roam-plugins",
+    "author_name": "Ying Xiang",
+    "author_github": "https://github.com/geminixiang",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-acp); checked 2026-12-24",
+    "notes": "v0.4.4. Verified community Pi Roam plugin."
   },
   {
     "id": "estebanforge.antigravity",
@@ -434,6 +588,20 @@
     "notes": "v0.22.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "pc.classification",
+    "name": "Classification",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Tells the agent which classifier model to use, as in the pi CLI, when the chat may use one.",
+    "repo_url": "https://github.com/cad0p/pi-config/tree/main/packages/classification-guideline",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/packages/classification-guideline",
+    "author_name": "Pier Carlo Cadoppi",
+    "author_github": "https://github.com/cad0p",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/cad0p/pi-config/tree/main/packages/classification-guideline); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "jalco.claude-pool",
     "name": "Claude (pool)",
     "scope": "pi-roam",
@@ -445,6 +613,20 @@
     "author_name": "Justin Levine",
     "author_github": "https://github.com/jal-co",
     "verified_source": "GitHub plugin.json manifest (https://github.com/jal-co/pi-roam-stuff/tree/main/plugins/claude-pool); checked 2026-12-23",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "beowulf.claude-code",
+    "name": "Claude Code",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Use Claude Code's local login as a model provider while Pi Roam owns tool execution.",
+    "repo_url": "https://github.com/minhtri2710/claude-code-roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/minhtri2710/claude-code-roam",
+    "author_name": "Trần Minh Trí",
+    "author_github": "https://github.com/minhtri2710",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/minhtri2710/claude-code-roam); checked 2026-12-24",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
@@ -490,6 +672,20 @@
     "notes": "v0.2.0. Requires pi.providers and pi.shell-env plus the claude CLI installed and signed in on the Pi machine."
   },
   {
+    "id": "svx.claude-sub",
+    "name": "Claude Subscription",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Claude models on your Claude Pro or Max subscription, through the Claude Agent SDK and the Claude Code login of the Pi's machine.",
+    "repo_url": "https://github.com/svensvx/pi-roam-claude-sub",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/svensvx/pi-roam-claude-sub",
+    "author_name": "Sven",
+    "author_github": "https://github.com/svensvx",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/svensvx/pi-roam-claude-sub); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "cliproxyapi",
     "name": "CLIProxyAPI",
     "scope": "pi-roam",
@@ -502,6 +698,34 @@
     "author_github": "https://github.com/jalaxy33",
     "verified_source": "GitHub plugin.json manifest jalaxy33/pi-roam-dotfiles/server/default/plugins/cliproxyapi/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. CLIProxyAPI model provider (enter base URL and API key, fetch/refresh model list) from jalaxy33's personal pi-roam-dotfiles repo cloned into ~/.config/pi; community reference rather than a packaged release."
+  },
+  {
+    "id": "continuo.picker",
+    "name": "continuo picker",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Pi's model picker under a main's or a thread's message field, with your presets in it, each naming the model it runs on.",
+    "repo_url": "https://github.com/giuseppeg/pi-continuo/tree/main/plugins/picker",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/giuseppeg/pi-continuo",
+    "author_name": "Giuseppe",
+    "author_github": "https://github.com/giuseppeg",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/giuseppeg/pi-continuo/tree/main/plugins/picker); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "continuo.presets",
+    "name": "continuo presets",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Named sets of models for mains and threads, each with fallbacks to move to when a model reaches its limit or a provider is down.",
+    "repo_url": "https://github.com/giuseppeg/pi-continuo/tree/main/plugins/presets",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/giuseppeg/pi-continuo",
+    "author_name": "Giuseppe",
+    "author_github": "https://github.com/giuseppeg",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/giuseppeg/pi-continuo/tree/main/plugins/presets); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "thurstonsand.doppelclaude",
@@ -560,6 +784,62 @@
     "notes": "v0.1.0. Uses your Google AI subscription (via pi CLI login) as a model provider in Pi Roam; requires Pi CLI installed on the same machine or PI_CLI_BIN set."
   },
   {
+    "id": "ram4.antigravity",
+    "name": "Harnesses",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Runs a conversation's turns in Claude Code, Codex, OpenCode or Antigravity, on the machine the session works on, chosen in the model picker: one card with the providers, their models, the reasoning level, the speed and the session's access.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-antigravity",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-antigravity); checked 2026-12-24",
+    "notes": "v0.4.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "howaboua.openai-responses",
+    "name": "Howaboua Codex",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "OpenAI and Codex Responses provider with ChatGPT Plus/Pro OAuth, fast mode tiers, verbosity controls, Responses Lite framing, subagent headers, and cache affinity.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/codex-provider",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-codex-provider",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/codex-provider); checked 2026-12-24",
+    "notes": "v0.1.1. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "howaboua.google-interactions",
+    "name": "Howaboua Google",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Gemini Interactions for Pi Roam using Google AI Studio or Google AI Ultra.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/google-interactions-provider-beta",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-google-interactions-provider-beta",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/google-interactions-provider-beta); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "vantuh.kiro-acp",
+    "name": "Kiro ACP",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Kiro's models as a model provider, driven over `kiro-cli acp` on this machine by the local pi-kiro-acp package: Kiro sees the session's own tools, never its built-ins, and keeps its own sign-in.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/kiro-acp",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/kiro-acp",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/kiro-acp); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "andornaut.llama-cpp",
     "name": "llama.cpp for Pi Roam",
     "scope": "pi-roam",
@@ -574,6 +854,34 @@
     "notes": "v0.1.0. Discovers live llama.cpp router models and uses OpenAI-compatible chat with automatic catalog refresh."
   },
   {
+    "id": "designcomputer.llamacpp-router",
+    "name": "llama.cpp router",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Independent Pi Roam plugin for a shared llama.cpp development host: lists presets with live loaded state and runs unloaded presets on the router's loaded model. Created for our own use and shared for others; Pi Roam is currently in alpha release.",
+    "repo_url": "https://github.com/designcomputer/llamacpp-router",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/designcomputer/llamacpp-router",
+    "author_name": "Dana K. Williams",
+    "author_github": "https://github.com/designcomputer",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/designcomputer/llamacpp-router); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "edikabe.lmstudio",
+    "name": "LM Studio",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Inspect, load and unload local LM Studio models from Pi Roam.",
+    "repo_url": "https://github.com/edikabe/pi-roam-lmstudio",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/edikabe/pi-roam-lmstudio",
+    "author_name": "Edikabe",
+    "author_github": "https://github.com/edikabe",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/edikabe/pi-roam-lmstudio); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "lmstudio",
     "name": "LM Studio",
     "scope": "pi-roam",
@@ -585,6 +893,20 @@
     "author_name": "Carlos Rodrigues",
     "author_github": "https://github.com/vampaz",
     "verified_source": "GitHub plugin.json manifest (https://github.com/vampaz/pi-roam-lmstudio); checked 2026-12-23",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "tricktrap.lmstudio",
+    "name": "LM Studio",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Use LM Studio endpoints for local models",
+    "repo_url": "https://github.com/tricktrap/pi-roam-lmstudio",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/tricktrap/pi-roam-lmstudio",
+    "author_name": "Patrick Frampton",
+    "author_github": "https://github.com/tricktrap",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/tricktrap/pi-roam-lmstudio); checked 2026-12-24",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
@@ -642,6 +964,20 @@
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/composer/plugin.json (branch main); checked 2026-12-23",
     "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
+    "id": "local.model-order",
+    "name": "Modelos por fecha",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Los selectores de modelos ordenan del más nuevo al más viejo.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-model-order",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-model-order); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "gtrabanco.nan",
@@ -770,6 +1106,48 @@
     "notes": "v0.1.0. Discovers and uses CLIProxyAPI models in Pi Roam; published on npm as pi-roam-cliproxyapi-provider."
   },
   {
+    "id": "qwenwork.connect",
+    "name": "QwenWork Connect",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "千问办公（QwenWork）模型提供方：国内版与国际版，浏览器/PAT 登录、动态模型目录、多协议直连、账号额度与身份切换。",
+    "repo_url": "https://github.com/M12REDX/pi-qwenwork-connect",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/M12REDX/pi-qwenwork-connect",
+    "author_name": "Jerry Kong",
+    "author_github": "https://github.com/M12REDX",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/M12REDX/pi-qwenwork-connect); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "narka.requesty",
+    "name": "Requesty",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "A Requesty model provider for Pi Roam.",
+    "repo_url": "https://github.com/narkaTee/pi-roam-requesty",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/narkaTee/pi-roam-requesty",
+    "author_name": "Jan Ullrich",
+    "author_github": "https://github.com/narkaTee",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/narkaTee/pi-roam-requesty); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "pc.retryhint",
+    "name": "Retry when the server says",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "A failed request is sent again when the wait the server asked for is over, as in the pi CLI.",
+    "repo_url": "https://github.com/cad0p/pi-config/tree/main/packages/retry-hint",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/packages/retry-hint",
+    "author_name": "Pier Carlo Cadoppi",
+    "author_github": "https://github.com/cad0p",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/cad0p/pi-config/tree/main/packages/retry-hint); checked 2026-12-24",
+    "notes": "v0.1.1. Verified community Pi Roam plugin."
+  },
+  {
     "id": "lutfi238.workbuddy",
     "name": "WorkBuddy AI",
     "scope": "pi-roam",
@@ -795,6 +1173,48 @@
     "author_name": "David Gasquez",
     "author_github": "https://github.com/davidgasquez",
     "verified_source": "GitHub plugin.json manifest (https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/auto-commit); checked 2026-12-23",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "jl.background-bash",
+    "name": "Background bash",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "A message to an agent interrupts its wait for a bash command or script, which goes on in the background. After 30 seconds the agent is asked whether there is a shorter way.",
+    "repo_url": "https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/background-bash",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install https://github.com/LJimmy9/agent-extensions",
+    "author_name": "LJimmy9",
+    "author_github": "https://github.com/LJimmy9",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/background-bash); checked 2026-12-24",
+    "notes": "v0.6.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "pc.bashtimeout",
+    "name": "Bash timeout",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Stops a bash command after 120 seconds unless the call names its own timeout, as in the pi CLI.",
+    "repo_url": "https://github.com/cad0p/pi-config/tree/main/packages/bash-timeout",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/packages/bash-timeout",
+    "author_name": "Pier Carlo Cadoppi",
+    "author_github": "https://github.com/cad0p",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/cad0p/pi-config/tree/main/packages/bash-timeout); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "howaboua.sites",
+    "name": "ChatGPT Sites",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Manage and deploy ChatGPT Sites from local Git projects.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/chatgpt-sites",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-chatgpt-sites",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/chatgpt-sites); checked 2026-12-24",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
@@ -882,6 +1302,20 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "rcarmo.editor",
+    "name": "Editor",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "CodeMirror 6 + Shiki in-pane file editor for local and remote pi-env machines with optimistic concurrency, Vim mode, and RBAC read-only fallback.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/editor",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/editor); checked 2026-12-24",
+    "notes": "v0.5.2. Verified community Pi Roam plugin."
+  },
+  {
     "id": "tavonai.environment",
     "name": "Environment Tab",
     "scope": "pi-roam",
@@ -935,6 +1369,34 @@
     "author_name": "Martin Gratzer",
     "author_github": "https://github.com/mgratzer",
     "verified_source": "GitHub plugin.json manifest (https://github.com/mgratzer/forge/tree/main/pi-roam); checked 2026-12-23",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "vantuh.branch",
+    "name": "Git branch",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Shows the git branch where a conversation works in its composer's footer; switches and creates branches, or moves the conversation to the worktree that has one.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/branch",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/branch",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/branch); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "pc.giteditor",
+    "name": "Git editor",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "An agent's git never waits for an editor: it keeps the message git wrote, as in the pi CLI.",
+    "repo_url": "https://github.com/cad0p/pi-config/tree/main/packages/git-editor-env",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/packages/git-editor-env",
+    "author_name": "Pier Carlo Cadoppi",
+    "author_github": "https://github.com/cad0p",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/cad0p/pi-config/tree/main/packages/git-editor-env); checked 2026-12-24",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
@@ -1006,6 +1468,62 @@
     "author_github": null,
     "verified_source": "GitHub plugin.json manifest (https://github.com/PriNova); checked 2026-12-23",
     "notes": "v1.1.1. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "ram4.github-prs",
+    "name": "GitHub PRs",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Open GitHub pull requests from Pi Roam conversations, inspect CI and diffs, review and merge them, and let agents review too.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-github-prs",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-github-prs); checked 2026-12-24",
+    "notes": "v0.4.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "howaboua.github-watch",
+    "name": "GitHub Watch",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Persistent GitHub watches on the conversation's machine.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/github-watch",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-github-watch",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/github-watch); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "beowulf.lane",
+    "name": "Heavy lane",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "One heavy command at a time per machine: agents run test suites and builds through it, the others wait in line, and people see who runs and who waits.",
+    "repo_url": "https://github.com/minhtri2710/lane-roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/minhtri2710/lane-roam",
+    "author_name": "Trần Minh Trí",
+    "author_github": "https://github.com/minhtri2710",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/minhtri2710/lane-roam); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "mz2.herdr",
+    "name": "Herdr",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Follow selected Herdr workspaces together, with opt-in terminal previews.",
+    "repo_url": "https://github.com/mz2/pi-herdr",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/mz2/pi-herdr",
+    "author_name": "Matias Piipari",
+    "author_github": "https://github.com/mz2",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/mz2/pi-herdr); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "modem.hunk",
@@ -1134,6 +1652,20 @@
     "notes": "v1.2.1. Human-steerable control plane for Pi agent swarms."
   },
   {
+    "id": "jl.neovim",
+    "name": "Neovim",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "A real Neovim in a pane beside the chat, with its own built-in configuration: a file viewer you edit like text, a fuzzy finder, and colours that follow the page. One Neovim per project folder, which keeps running while you reload or update Pi. Needs Neovim 0.13 or newer on the machine the session works on.",
+    "repo_url": "https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/neovim",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install https://github.com/LJimmy9/agent-extensions",
+    "author_name": "LJimmy9",
+    "author_github": "https://github.com/LJimmy9",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/neovim); checked 2026-12-24",
+    "notes": "v0.1.2. Verified community Pi Roam plugin."
+  },
+  {
     "id": "sawyer.nvimrpc",
     "name": "nvimrpc",
     "scope": "pi-roam",
@@ -1148,6 +1680,20 @@
     "notes": "v0.1.0. Lets Pi sessions read and edit running Neovim buffers over WebSocket with visible agent locks and selection-scoped prompts; from Sawyer-Powell systems dotfiles repo."
   },
   {
+    "id": "vantuh.changes-key",
+    "name": "Open changes command",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Adds the command Open changes, which shows the session's Changes pane, so a key (Cmd+A G in keybindings.json) can open it.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/changes-key",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/changes-key",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/changes-key); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "superdao.openspec",
     "name": "OpenSpec",
     "scope": "pi-roam",
@@ -1160,6 +1706,20 @@
     "author_github": "https://github.com/T3-Venture-Labs-Limited",
     "verified_source": "GitHub plugin.json manifest (https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/main/openspec-view); checked 2026-12-23",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "howaboua.pcc",
+    "name": "PCC",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Code Mode, Notebook, shell commands, patching, media inspection, reasoning controls and time reminders.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/codex-conversion",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-codex-conversion",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/codex-conversion); checked 2026-12-24",
+    "notes": "v0.1.1. Verified community Pi Roam plugin."
   },
   {
     "id": "rolandk.diffs",
@@ -1218,6 +1778,76 @@
     "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "idle.review",
+    "name": "Review",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Shared review board for T3 agents",
+    "repo_url": "https://github.com/idle-builders/pi-roam-review",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/idle-builders/pi-roam-review",
+    "author_name": "idle.builders",
+    "author_github": "https://github.com/idle-builders",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/idle-builders/pi-roam-review); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "rcarmo.sample",
+    "name": "Sample counter",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Starter reference plugin demonstrating a Pi Roam thing kind, live server state, React view, and automated tests.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/sample",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/sample); checked 2026-12-24",
+    "notes": "v0.1.5. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "diff.side-by-side",
+    "name": "Side-by-side edits",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Shows an edit's Changes in the steps view side by side: the old lines on the left, the new on the right.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/side-diff",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/side-diff",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/side-diff); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "idle.t3",
+    "name": "T3 Code connector",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Server-side T3 Code connector for Pi Roam plugins",
+    "repo_url": "https://github.com/idle-builders/pi-roam-t3",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/idle-builders/pi-roam-t3",
+    "author_name": "idle.builders",
+    "author_github": "https://github.com/idle-builders",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/idle-builders/pi-roam-t3); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "vantuh.terminal-keys",
+    "name": "Terminal key",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Adds the command Terminal (Cmd+A T in keybindings.json): the Terminals pane, a new terminal at once when it has none, the focus in it. A terminal that ends (Ctrl+D) is removed and its tab closes.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/terminal-keys",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/terminal-keys",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/terminal-keys); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "rolandkakonyi.terminalplus",
     "name": "Terminal Plus",
     "scope": "pi-roam",
@@ -1230,6 +1860,48 @@
     "author_github": "https://github.com/rolandkakonyi",
     "verified_source": "GitHub plugin.json manifest (https://github.com/rolandkakonyi/pi-roam-terminal-plus); checked 2026-12-23",
     "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "jl.turn-review",
+    "name": "Turn review",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Under each finished answer: how many lines its turn changed and how many tools it called. A press opens a card above the message box with all of the turn's diffs, or its tool calls, scripts' own calls included.",
+    "repo_url": "https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/turn-review",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install https://github.com/LJimmy9/agent-extensions",
+    "author_name": "LJimmy9",
+    "author_github": "https://github.com/LJimmy9",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/turn-review); checked 2026-12-24",
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "edikabe.vite",
+    "name": "Vite Dev Server",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Choose dev or dev:* profiles detected in package.json, preview Vite beside your chat and scan a QR code to test the same page on your phone.",
+    "repo_url": "https://github.com/edikabe/pi-roam-vite",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/edikabe/pi-roam-vite",
+    "author_name": "Edikabe",
+    "author_github": "https://github.com/edikabe",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/edikabe/pi-roam-vite); checked 2026-12-24",
+    "notes": "v0.5.1. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "rcarmo.webterm",
+    "name": "Webterm",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Persistent Ghostty WASM terminal pane over KeptTerminals with inline Kitty graphics, regex scrollback search, OSC 133 prompt jumps, OSC 7501 status/bell badges, drop/paste file uploads, and HTML/VT capture export.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/webterm",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/webterm); checked 2026-12-24",
+    "notes": "v0.1.1. Verified community Pi Roam plugin."
   },
   {
     "id": "minty.work-hub",
@@ -1316,6 +1988,20 @@
     "notes": "v0.1.1. Verified community Pi Roam plugin."
   },
   {
+    "id": "brettinternet.assistant",
+    "name": "Assistant",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Private personal assistant session with a persona and no shell.",
+    "repo_url": "https://github.com/brettinternet/pi-roam-plugins/tree/main/plugins/assistant",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/brettinternet/pi-roam-plugins",
+    "author_name": "Brett",
+    "author_github": "https://github.com/brettinternet",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/brettinternet/pi-roam-plugins/tree/main/plugins/assistant); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "sagmans.autocompact",
     "name": "Auto-compact",
     "scope": "pi-roam",
@@ -1344,6 +2030,34 @@
     "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
   },
   {
+    "id": "jl.autocompact",
+    "name": "Autocompact",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Summarizes a conversation's older messages once it reaches about 200,000 tokens, also on models that could take far more. For every session on this Pi, main agents and subagents.",
+    "repo_url": "https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/autocompact",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install https://github.com/LJimmy9/agent-extensions",
+    "author_name": "LJimmy9",
+    "author_github": "https://github.com/LJimmy9",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/autocompact); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "beowulf.bots",
+    "name": "Bots",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "A bot per project with a name, a role and a memory its sessions share, coordinators across projects, and sessions with a standing role such as Reviewer.",
+    "repo_url": "https://github.com/minhtri2710/bots-roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/minhtri2710/bots-roam",
+    "author_name": "Trần Minh Trí",
+    "author_github": "https://github.com/minhtri2710",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/minhtri2710/bots-roam); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "narumiruna.btw",
     "name": "BTW",
     "scope": "pi-roam",
@@ -1356,6 +2070,76 @@
     "author_github": "https://github.com/narumiruna",
     "verified_source": "GitHub plugin.json manifest narumiruna/pi-roam-plugins/packages/btw/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.0.0. Requires pi.harness, pi.sessions, pi.providers, pi.transcript and pi.commands; side pane is temporary and has no tools; sends up to 40,000 characters of recent user messages and replies to the current model provider with no tools. From an npm-workspace monorepo (Node.js 26.15.1+; run npm ci first and install each packages/ folder separately)."
+  },
+  {
+    "id": "g335g.bytheway",
+    "name": "By the way",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "A side space to ask questions about the session without changing it, then hand what you settled back to the session.",
+    "repo_url": "https://github.com/335g/pi-roam-plugins/tree/main/packages/bytheway",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/packages/bytheway",
+    "author_name": "Yoshiki Kudo",
+    "author_github": "https://github.com/335g",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/335g/pi-roam-plugins/tree/main/packages/bytheway); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "pi-roam-compaction",
+    "name": "Cache-preserving compaction",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Reuse OpenAI prompt prefixes and consolidate engineering checkpoints during context compaction.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/compaction",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/compaction\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/compaction); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "ram4.captains",
+    "name": "Captains",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Long-lived agents that direct a crew of sessions, track the work as issues and keep their plan and rules, in a sidebar section of their own.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-captains",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-captains); checked 2026-12-24",
+    "notes": "v0.7.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "sinaptia.chat-annotations",
+    "name": "Chat annotations",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Select part of an answer and quote it in your draft to comment on it.",
+    "repo_url": "https://github.com/sinaptia/pi-roam-chat-annotations",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/sinaptia/pi-roam-chat-annotations",
+    "author_name": "SINAPTIA",
+    "author_github": "https://github.com/sinaptia",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/sinaptia/pi-roam-chat-annotations); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "jl.clear",
+    "name": "Clear context",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "/clear in a session's message box: from the next message on, the agent sees none of the conversation so far. The session, its folder, model and tabs stay, and the messages stay readable above.",
+    "repo_url": "https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/clear",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install https://github.com/LJimmy9/agent-extensions",
+    "author_name": "LJimmy9",
+    "author_github": "https://github.com/LJimmy9",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/clear); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "ruah.compaction",
@@ -1428,6 +2212,20 @@
     "notes": "v0.1.0. Background jobs on session machines with status, output and optional agent follow-up; from IliaFF personal plugin monorepo."
   },
   {
+    "id": "vantuh.context",
+    "name": "Context breakdown",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Replaces the composer's context figure with one whose popover shows what the context holds: the model, how full the window is, and each system prompt section and tool with its size.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/context",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/context",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/context); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "e4779.context-control",
     "name": "Context control",
     "scope": "pi-roam",
@@ -1454,6 +2252,62 @@
     "author_github": "https://github.com/IliaFF",
     "verified_source": "GitHub plugin.json manifest IliaFF/my_pi_roam/plugins/context-fold/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.7.0. Folds old tool output out of model requests without changing the transcript; from IliaFF personal plugin monorepo."
+  },
+  {
+    "id": "socaseinpoint.context-reminder",
+    "name": "Context Reminder",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Asks agents, and subagents you forgot about, to wrap up instead of growing their context forever. You set when.",
+    "repo_url": "https://github.com/socaseinpoint/pi-roam-context-reminder",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/socaseinpoint/pi-roam-context-reminder",
+    "author_name": "Grigorii S.",
+    "author_github": "https://github.com/socaseinpoint",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/socaseinpoint/pi-roam-context-reminder); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "continuo.core",
+    "name": "continuo",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "One main chat that never ends, a main per project, and threads that do the long work and report back.",
+    "repo_url": "https://github.com/giuseppeg/pi-continuo/tree/main/plugins/core",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/giuseppeg/pi-continuo",
+    "author_name": "Giuseppe",
+    "author_github": "https://github.com/giuseppeg",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/giuseppeg/pi-continuo/tree/main/plugins/core); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "continuo.comments",
+    "name": "continuo comments",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Select words in an answer and comment on them: the comment waits in the message field, under its quote.",
+    "repo_url": "https://github.com/giuseppeg/pi-continuo/tree/main/plugins/comments",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/giuseppeg/pi-continuo",
+    "author_name": "Giuseppe",
+    "author_github": "https://github.com/giuseppeg",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/giuseppeg/pi-continuo/tree/main/plugins/comments); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "ruter.conversation-nav",
+    "name": "Conversation Navigation",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Timeline navigation, conversation search, synced bookmarks and search history, and composer shortcuts with a synced prompt stash.",
+    "repo_url": "https://github.com/ruter/pi-roam-plugins/tree/main/packages/conversation-nav",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/packages/conversation-nav",
+    "author_name": "Ruter",
+    "author_github": "https://github.com/ruter",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ruter/pi-roam-plugins/tree/main/packages/conversation-nav); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "wuchao.conversation-nav",
@@ -1526,6 +2380,20 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "eysen.edit-message",
+    "name": "Edit Message",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Edit your prompt without changing the conversation until you send.",
+    "repo_url": "https://github.com/nesyeklaf/pi-roam-plugins/tree/main/packages/edit-message",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@nesyeklaf/pi-roam-edit-message",
+    "author_name": "Falk",
+    "author_github": "https://github.com/nesyeklaf",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/nesyeklaf/pi-roam-plugins/tree/main/packages/edit-message); checked 2026-12-24",
+    "notes": "v0.3.2. Verified community Pi Roam plugin."
+  },
+  {
     "id": "syzygy.edit-message",
     "name": "Edit Message",
     "scope": "pi-roam",
@@ -1538,6 +2406,20 @@
     "author_github": "https://github.com/Kadomis",
     "verified_source": "GitHub plugin.json manifest (https://github.com/Kadomis/pi-edit-message); checked 2026-12-23",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "eysen.fork",
+    "name": "Fork from here",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Start a private session at one of your prompts or a finished agent reply.",
+    "repo_url": "https://github.com/nesyeklaf/pi-roam-plugins/tree/main/packages/fork",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@nesyeklaf/pi-roam-fork",
+    "author_name": "Falk",
+    "author_github": "https://github.com/nesyeklaf",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/nesyeklaf/pi-roam-plugins/tree/main/packages/fork); checked 2026-12-24",
+    "notes": "v0.2.1. Verified community Pi Roam plugin."
   },
   {
     "id": "powerpack.fusion",
@@ -1554,6 +2436,48 @@
     "notes": "v0.1.1. Verified community Pi Roam plugin."
   },
   {
+    "id": "crpier.goal",
+    "name": "Goal",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Give a session a verifiable objective and a finite number of automatic follow-ups.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/goal",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/goal\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/goal); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "rcarmo.goals",
+    "name": "Goals",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Bounded autonomous session goal continuation loops with per-goal model overrides, Preferences defaults, token/turn/time budgets, 3-strike no-progress circuit breaker, and rcarmo.plan composition.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/goals",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/goals); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "pasevin.kurowire",
+    "name": "Kurowire",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Run a crew of agents on one grid: live agent cards joined by uplinks, sectors that are git worktrees, cells of agents who work as one, tasks whose answers come back by themselves, protocols and daemons.",
+    "repo_url": "https://github.com/pasevin/kurowire",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/pasevin/kurowire",
+    "author_name": "Aleksandr Pasevin",
+    "author_github": "https://github.com/pasevin",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/pasevin/kurowire); checked 2026-12-24",
+    "notes": "v0.11.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "yassimba.loom",
     "name": "Loom",
     "scope": "pi-roam",
@@ -1566,6 +2490,48 @@
     "author_github": "https://github.com/Yassimba",
     "verified_source": "GitHub plugin.json manifest (https://github.com/Yassimba/loom); checked 2026-12-23",
     "notes": "v2.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "howaboua.mcp",
+    "name": "MCP",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "MCP servers with tasks, events, skills, apps and questions for you.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/mcp",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-mcp",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/mcp); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "jupiterd.mcpbetter",
+    "name": "MCP Better",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Use Claude Code-style MCP configurations in Code Mode and toggle servers per session.",
+    "repo_url": "https://github.com/JupiterD/pi-roam-mcp-better",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/JupiterD/pi-roam-mcp-better",
+    "author_name": "JupiterD",
+    "author_github": "https://github.com/JupiterD",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/JupiterD/pi-roam-mcp-better); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "howaboua.nested-agents-md",
+    "name": "Nested AGENTS.md",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Lazily discovers ancestor AGENTS.md files and appends them chronologically to keep prompt caching intact.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/subdir-agents",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-subdir-agents",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/subdir-agents); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "hyp.neuralosd",
@@ -1610,6 +2576,34 @@
     "notes": "v0.8.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "beowulf.orchestrator",
+    "name": "Orchestrator",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Plans before changes: the agent writes steps with checks, you comment or approve, and it works through them with recorded proof.",
+    "repo_url": "https://github.com/minhtri2710/orchestrator-roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/minhtri2710/orchestrator-roam",
+    "author_name": "Trần Minh Trí",
+    "author_github": "https://github.com/minhtri2710",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/minhtri2710/orchestrator-roam); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "beowulf.pi-cli-config",
+    "name": "Pi CLI config",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Applies your Pi CLI settings (~/.pi/agent) to Pi Roam: code mode only, queue modes, compaction and AGENTS.md.",
+    "repo_url": "https://github.com/minhtri2710/pi-cli-config",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/minhtri2710/pi-cli-config",
+    "author_name": "Trần Minh Trí",
+    "author_github": "https://github.com/minhtri2710",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/minhtri2710/pi-cli-config); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "forge.office",
     "name": "Pi Office",
     "scope": "pi-roam",
@@ -1636,6 +2630,34 @@
     "author_github": "https://github.com/luebken",
     "verified_source": "GitHub plugin.json manifest tavon-ai/pi-remote-session/roam/plugin.json (branch main); checked 2026-12-22; X post",
     "notes": "v0.3.0. Pilot: local Pi CLI keeps local tools/files/model configuration and writes transcripts into native Roam sessions; bundled worker plugin must match the CLI version; README stages roam/ from the installed npm package, runs pi-roam plugin check then copies into a plugin dir and applies. Do not prompt from Roam while the CLI is active; test fixtures are not the installable plugin. X author post"
+  },
+  {
+    "id": "thurstonsand.sessions",
+    "name": "Pi Sessions",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "For single-user Pis. Every agent can search and recall all indexed sessions, including private ones. Start a child from a briefing.",
+    "repo_url": "https://github.com/thurstonsand/pi-sessions/tree/main/roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/roam",
+    "author_name": "Thurston Sandberg",
+    "author_github": "https://github.com/thurstonsand",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/thurstonsand/pi-sessions/tree/main/roam); checked 2026-12-24",
+    "notes": "v0.26.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "andornaut.pi-sync",
+    "name": "Pi sync",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Mirror Pi Roam's default model, filtered model list, compaction limits and MCP servers into the pi CLI's settings.",
+    "repo_url": "https://github.com/andornaut/pi-roam-pi-sync",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/andornaut/pi-roam-pi-sync",
+    "author_name": "Biniam Bekele",
+    "author_github": "https://github.com/andornaut",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/andornaut/pi-roam-pi-sync); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "pi-goal-x",
@@ -1666,6 +2688,20 @@
     "notes": "v0.1.0. Keeps model contexts bounded with catalog-aware background compaction at a soft target and a later hard threshold."
   },
   {
+    "id": "rcarmo.plan",
+    "name": "Plan",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Session Plan checklist side-pane, 3-state read/write/edit/patch/update agent tools, and prefix-preserving context snapshots.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/plan",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/plan); checked 2026-12-24",
+    "notes": "v0.1.4. Verified community Pi Roam plugin."
+  },
+  {
     "id": "quickquote.selection",
     "name": "Quick Quote",
     "scope": "pi-roam",
@@ -1678,6 +2714,48 @@
     "author_github": "https://github.com/StevenWong12",
     "verified_source": "GitHub plugin.json manifest (https://github.com/StevenWong12/pi-roam-quick-quote); checked 2026-12-23",
     "notes": "v0.4.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "jl.quote-selection",
+    "name": "Quote selection",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Select any part of a conversation's transcript, or of a session's Changes pane, and quote it into the composer with a Quote button that appears beside the selection; pick files in the Changes pane with checks (drag over several) to quote them together. Draws the Changes pane as one list: its file tree, each diff under its file's row.",
+    "repo_url": "https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/quote-selection",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install https://github.com/LJimmy9/agent-extensions",
+    "author_name": "LJimmy9",
+    "author_github": "https://github.com/LJimmy9",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/quote-selection); checked 2026-12-24",
+    "notes": "v0.6.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "introspection.recipes",
+    "name": "Recipes",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Run a Recipe: its skills, tools, subagents, questions, file reviews and phases.",
+    "repo_url": "https://github.com/introspection-org/recipes/tree/main/src/roam/plugin",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@introspection-ai/recipes",
+    "author_name": "Introspection",
+    "author_github": "https://github.com/introspection-org",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/introspection-org/recipes/tree/main/src/roam/plugin); checked 2026-12-24",
+    "notes": "v0.79.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "vantuh.send-modes",
+    "name": "Send modes",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "While the agent works, Send grows into Steer, Queue or Interrupt with a menu to pick: steer the run, queue the message until it ends, or stop it and send.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/send-modes",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/send-modes",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/send-modes); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "local.details",
@@ -1694,6 +2772,34 @@
     "notes": "v0.1.0. Session details card showing work location, Git changes, subagents and context; other plugins can contribute sections."
   },
   {
+    "id": "pc.sessionname",
+    "name": "Session name",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Tells the agent the name of the chat it answers in, as in the pi CLI.",
+    "repo_url": "https://github.com/cad0p/pi-config/tree/main/packages/session-name-notice",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/packages/session-name-notice",
+    "author_name": "Pier Carlo Cadoppi",
+    "author_github": "https://github.com/cad0p",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/cad0p/pi-config/tree/main/packages/session-name-notice); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "local.session-tree",
+    "name": "Session tree",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Browse, label and branch a session with /tree. Bring a summary and optionally the last answer verbatim to the new branch.",
+    "repo_url": "https://github.com/Alexander01998/pi-roam-tree",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/Alexander01998/pi-roam-tree",
+    "author_name": "Alexander01998",
+    "author_github": "https://github.com/Alexander01998",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/Alexander01998/pi-roam-tree); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "local.side-chat",
     "name": "Side chats",
     "scope": "pi-roam",
@@ -1706,6 +2812,34 @@
     "author_github": "https://github.com/jan-bures",
     "verified_source": "GitHub plugin.json manifest jan-bures/pi-roam-plugins/side-chat/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Quick side question about a session in a pane beside it (/btw) while its agent keeps working undisturbed."
+  },
+  {
+    "id": "beowulf.config",
+    "name": "Skill search",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Keeps the skills list out of the prompt: agents search for skills, a clearly matching one loads by itself, and single skills can be switched off.",
+    "repo_url": "https://github.com/minhtri2710/config-roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/minhtri2710/config-roam",
+    "author_name": "Trần Minh Trí",
+    "author_github": "https://github.com/minhtri2710",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/minhtri2710/config-roam); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "howaboua.skills",
+    "name": "Skills",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Progressive, hierarchical skill discovery via an on-demand tool to keep prompt context lean and cache-friendly.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/better-skills-tool",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-better-skills-tool",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/better-skills-tool); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "powerpack.compaction",
@@ -1722,6 +2856,34 @@
     "notes": "v0.1.1. Verified community Pi Roam plugin."
   },
   {
+    "id": "sniproam.session",
+    "name": "SnipRoam",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Run a one-off question against recent agent messages and tool steps in a Pi Roam conversation.",
+    "repo_url": "https://github.com/fmeiraf/sniproam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/fmeiraf/sniproam",
+    "author_name": "Fernando__",
+    "author_github": "https://github.com/fmeiraf",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/fmeiraf/sniproam); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "beowulf.swarm",
+    "name": "Swarm",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "A team of subagents on one goal: a plan people approve, a git worktree per member, tasks with checks, and a board beside the conversation.",
+    "repo_url": "https://github.com/minhtri2710/swarm-roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/minhtri2710/swarm-roam",
+    "author_name": "Trần Minh Trí",
+    "author_github": "https://github.com/minhtri2710",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/minhtri2710/swarm-roam); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "swarm",
     "name": "Swarm",
     "scope": "pi-roam",
@@ -1734,6 +2896,20 @@
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/swarm/plugin.json (branch main); checked 2026-12-23",
     "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
+    "id": "pc.systemprompt",
+    "name": "System prompt",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Writes \"Pi\" for the word \"pi\" in the system prompt, as in the pi CLI. Some subscriptions refuse the lowercase word. It also adds two lines the pi CLI has: be concise, and which model this is.",
+    "repo_url": "https://github.com/cad0p/pi-config/tree/main/packages/system-prompt",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/packages/system-prompt",
+    "author_name": "Pier Carlo Cadoppi",
+    "author_github": "https://github.com/cad0p",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/cad0p/pi-config/tree/main/packages/system-prompt); checked 2026-12-24",
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "powerpack.tasks",
@@ -1764,6 +2940,20 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "beowulf.teamwork",
+    "name": "Teamwork",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Projects a person approves first, run in milestones that independent reviewers must pass.",
+    "repo_url": "https://github.com/minhtri2710/teamwork-roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/minhtri2710/teamwork-roam",
+    "author_name": "Trần Minh Trí",
+    "author_github": "https://github.com/minhtri2710",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/minhtri2710/teamwork-roam); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "david.memory",
     "name": "Thread Memory",
     "scope": "pi-roam",
@@ -1790,6 +2980,20 @@
     "author_github": "https://github.com/souliane",
     "verified_source": "GitHub plugin.json manifest (https://github.com/souliane/pi-roam-factory/tree/main/plugins/todo); checked 2026-12-23",
     "notes": "v0.0.2. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "beowulf.utils",
+    "name": "Utils",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Small helpers for the agent: clearer bash and edit results, safer reads in scripts, model fallback, a fuller compaction summary and idle compaction.",
+    "repo_url": "https://github.com/minhtri2710/utils-roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/minhtri2710/utils-roam",
+    "author_name": "Trần Minh Trí",
+    "author_github": "https://github.com/minhtri2710",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/minhtri2710/utils-roam); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "ascend",
@@ -1876,6 +3080,34 @@
     "notes": "v0.2.1. Verified community Pi Roam plugin."
   },
   {
+    "id": "continuo.sidebar",
+    "name": "continuo sidebar",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "A list of your mains and threads in the sidebar, Pi Roam's own sidebar, or none at all.",
+    "repo_url": "https://github.com/giuseppeg/pi-continuo/tree/main/plugins/sidebar",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/giuseppeg/pi-continuo",
+    "author_name": "Giuseppe",
+    "author_github": "https://github.com/giuseppeg",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/giuseppeg/pi-continuo/tree/main/plugins/sidebar); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "eysen.session-link",
+    "name": "Copy session link",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Copy a session's local URL from its Coding sidebar menu without opening or sharing it.",
+    "repo_url": "https://github.com/nesyeklaf/pi-roam-plugins/tree/main/packages/session-link",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@nesyeklaf/pi-roam-session-link",
+    "author_name": "Falk",
+    "author_github": "https://github.com/nesyeklaf",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/nesyeklaf/pi-roam-plugins/tree/main/packages/session-link); checked 2026-12-24",
+    "notes": "v0.1.2. Verified community Pi Roam plugin."
+  },
+  {
     "id": "roman.coro",
     "name": "Coro",
     "scope": "pi-roam",
@@ -1932,6 +3164,20 @@
     "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
   },
   {
+    "id": "vantuh.finished",
+    "name": "Finished runs",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Tells you in the browser that a session's run has ended: a chime, and a toast for a session you aren't looking at.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/finished",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/finished",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/finished); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "jalco.sidebar",
     "name": "jalco-sidebar",
     "scope": "pi-roam",
@@ -1958,6 +3204,48 @@
     "author_github": "https://github.com/umarahzamy",
     "verified_source": "GitHub plugin.json manifest umarahzamy/pi-roam-session-new/plugin.json (branch master); checked 2026-12-22",
     "notes": "v0.1.0. Requires pi.coding and pi.transcript."
+  },
+  {
+    "id": "panes.focus",
+    "name": "Panes — Focus",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "A keyboard-first carousel for Pi Roam sessions.",
+    "repo_url": "https://github.com/sapihav/panes-focus",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/sapihav/panes-focus",
+    "author_name": "Vlad",
+    "author_github": "https://github.com/sapihav",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/sapihav/panes-focus); checked 2026-12-24",
+    "notes": "v0.1.3. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "vantuh.projects",
+    "name": "Projects",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Your projects at a glance: your own colour on each in the coding rail, and a Projects dashboard (a Home tile) with each project's sessions, their status, what waits for you and its running terminals.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/projects",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/projects",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/projects); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "m.projectsfirst",
+    "name": "Projects first",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Lists projects above sessions in the coding app's sidebar.",
+    "repo_url": "https://github.com/maurimura/pi-roam-extras/tree/main/plugins/projects-first",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/maurimura/pi-roam-extras",
+    "author_name": "maurimura",
+    "author_github": "https://github.com/maurimura",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/maurimura/pi-roam-extras/tree/main/plugins/projects-first); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "rolandk.quickstart",
@@ -2002,6 +3290,20 @@
     "notes": "v0.1.0. Owner-authenticated HTTP API and pirocli.py CLI for managing sessions; requires Pi Roam 1.10+ and the sessions/coding/sign-in plugins, plus Python 3.11+/uv for the CLI; part of henn1001/pi-roam-stuff."
   },
   {
+    "id": "diwu.roam-roles",
+    "name": "Roam Roles",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Names a session after its first answer and provides on-demand summaries using session-authorized Magpie models.",
+    "repo_url": "https://github.com/ssdiwu/magpie-agent-pi-roam/tree/main/companion",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/companion",
+    "author_name": "507",
+    "author_github": "https://github.com/ssdiwu",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ssdiwu/magpie-agent-pi-roam/tree/main/companion); checked 2026-12-24",
+    "notes": "v1.2.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "david.session-keys",
     "name": "Session Keys",
     "scope": "pi-roam",
@@ -2014,6 +3316,20 @@
     "author_github": "https://github.com/davidgasquez",
     "verified_source": "GitHub plugin.json manifest (https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/session-keys); checked 2026-12-23",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "fmeira.panefocus",
+    "name": "Session Kit",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Use project-colored session tabs, keep several chats and shared documents in one session, and name sessions with a model you choose.",
+    "repo_url": "https://github.com/fmeiraf/pi-roam-session-kit",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/fmeiraf/pi-roam-session-kit",
+    "author_name": "Fernando__",
+    "author_github": "https://github.com/fmeiraf",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/fmeiraf/pi-roam-session-kit); checked 2026-12-24",
+    "notes": "v0.11.0. Verified community Pi Roam plugin."
   },
   {
     "id": "terencel.session-namer",
@@ -2030,6 +3346,48 @@
     "notes": "v0.9.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "vantuh.auto-session-name",
+    "name": "Session names",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Names a session from what it was about once its first run ends, with the session's own model, instead of its first message.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/auto-session-name",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/auto-session-name",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/auto-session-name); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "crpier.session-naming",
+    "name": "Session naming",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Generate a session title after three prompts or from the session’s row menu.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/session-naming",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/session-naming\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/session-naming); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "jl.session-keys",
+    "name": "Session shortcuts",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Cmd+1 to Cmd+5 (Ctrl+1 to Ctrl+5 off a Mac) open the first five sessions the coding app's rail lists, counted top to bottom as the rail shows them (pinned first, then the projects' open levels), skipping place headings.",
+    "repo_url": "https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/session-keys",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install https://github.com/LJimmy9/agent-extensions",
+    "author_name": "LJimmy9",
+    "author_github": "https://github.com/LJimmy9",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/session-keys); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "david.sidebar",
     "name": "Sidebar Chevron",
     "scope": "pi-roam",
@@ -2041,6 +3399,34 @@
     "author_name": "David Gasquez",
     "author_github": "https://github.com/davidgasquez",
     "verified_source": "GitHub plugin.json manifest (https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/sidebar); checked 2026-12-23",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "vantuh.rail-keys",
+    "name": "Sidebar cursor",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Adds the command Sessions cursor (Cmd+A S in keybindings.json): the focus on the sidebar's current session, Up and Down step through the sessions and show each, Enter goes to its composer, Escape goes back.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/rail-keys",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/rail-keys",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/rail-keys); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "local.spaces",
+    "name": "Spaces",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "A tab per project in the Coding sidebar, with only that project's chats below.",
+    "repo_url": "https://github.com/Mayhopar/pi-roam-spaces",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/Mayhopar/pi-roam-spaces",
+    "author_name": "Mayhopar",
+    "author_github": "https://github.com/Mayhopar",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/Mayhopar/pi-roam-spaces); checked 2026-12-24",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
@@ -2058,6 +3444,20 @@
     "notes": "v1.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "jl.swipe-up",
+    "name": "Swipe up for sessions",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "On a phone, a swipe up from a session's message box, or from the bottom of a screen without one there, pulls up a sheet of sessions and projects laid out for the thumb, with search and New session. The menu button and the swipe right still open the coding app's sidebar.",
+    "repo_url": "https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/swipe-up",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install https://github.com/LJimmy9/agent-extensions",
+    "author_name": "LJimmy9",
+    "author_github": "https://github.com/LJimmy9",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/swipe-up); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "xingkaixin.t3-thread",
     "name": "T3 Thread",
     "scope": "pi-roam",
@@ -2070,6 +3470,20 @@
     "author_github": "https://github.com/xingkaixin",
     "verified_source": "GitHub plugin.json manifest xingkaixin/pi-roam-plugins/pi-roam-t3-thread/plugin.json (branch main); checked 2026-12-22; X post",
     "notes": "v0.1.0. Organizes Coding sessions by what needs your attention, with snooze and settle actions; part of xingkaixin/pi-roam-plugins."
+  },
+  {
+    "id": "vantuh.tags",
+    "name": "Tags",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Your own colour tags on sessions: set them from a session's menu, see the tagged sessions grouped in the coding rail.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/tags",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/tags",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/tags); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "soleone.tasks",
@@ -2086,6 +3500,20 @@
     "notes": "v0.2.9. Shows the current project's Tasks category and brings a task into the session draft; requires a recent Tasks desktop release on the same device."
   },
   {
+    "id": "crpier.threads",
+    "name": "Threads",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "A sidebar that groups sessions into Inbox, Working, Snoozed and Settled.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/threads",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/threads\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/threads); checked 2026-12-24",
+    "notes": "v0.5.1. Verified community Pi Roam plugin."
+  },
+  {
     "id": "dbachelder.threads",
     "name": "Threads",
     "scope": "pi-roam",
@@ -2098,6 +3526,20 @@
     "author_github": "https://github.com/dbachelder",
     "verified_source": "GitHub plugin.json manifest dbachelder/pi-roam-threads/plugin.json (branch main); checked 2026-12-22; X posts and",
     "notes": "v0.5.1. Sidebar grouping sessions into Inbox, Working, Snoozed, Settled and Archived, modeled after T3 Code; PR titles/states use gh.com/badlogicgames/status/2135295722731778533; 32 stars at check time."
+  },
+  {
+    "id": "crpier.turnbell",
+    "name": "Turn bell",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Opt-in desktop notifications when recent sessions finish answering while Roam is in the background.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/turn-bell",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/turn-bell\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/turn-bell); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "cyber3x.unread-highlight",
@@ -2114,6 +3556,34 @@
     "notes": "v1.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "r4code.working-sessions",
+    "name": "Working sessions",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "A collapsible, live list of working sessions in the Coding sidebar.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-working-sessions",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-working-sessions); checked 2026-12-24",
+    "notes": "v0.1.1. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "ram4.workspaces",
+    "name": "Workspaces",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Separate workspaces in one Pi, each with its own captains and sessions, switched from the foot of the sidebar.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-workspaces",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-workspaces); checked 2026-12-24",
+    "notes": "v0.1.2. Verified community Pi Roam plugin."
+  },
+  {
     "id": "wow.sidebar",
     "name": "Wow Sidebar",
     "scope": "pi-roam",
@@ -2126,6 +3596,20 @@
     "author_github": "https://github.com/psteinweber",
     "verified_source": "GitHub plugin.json manifest psteinweber/pi-roam-wow-sidebar/plugin.json (branch main); checked 2026-12-23",
     "notes": "v0.1.0. No account or external service needed. Requires pi.coding, pi.preferences and pi.sessions. Wraps Pi Roam's built-in sidebar, so it can't run beside another plugin that replaces the sidebar, and a Pi Roam update can break parts of it. Experimental and written by AI agents; tested on Pi Roam 1.10.0 and 1.11.0. Texts in English and German."
+  },
+  {
+    "id": "kagi.task-board",
+    "name": "任务看板",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Task board across sessions: what each session's agent is working on, what needs a person's action, and what is done.",
+    "repo_url": "https://github.com/M12REDX/pi-task-board",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/M12REDX/pi-task-board",
+    "author_name": "Jerry Kong",
+    "author_github": "https://github.com/M12REDX",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/M12REDX/pi-task-board); checked 2026-12-24",
+    "notes": "v0.2.2. Verified community Pi Roam plugin."
   },
   {
     "id": "jalco.agent-messages",
@@ -2156,6 +3640,20 @@
     "notes": "v0.1.0. Install the repository once for all 19 plugins. Off by default. Tested with Pi Roam 1.10.0."
   },
   {
+    "id": "howaboua.ask",
+    "name": "Ask",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Structured user questions and human handoffs in Pi Roam's Inbox.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/ask",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-ask",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/ask); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "jalco.ask",
     "name": "Ask",
     "scope": "pi-roam",
@@ -2184,6 +3682,34 @@
     "notes": "v0.0.2. Verified community Pi Roam plugin."
   },
   {
+    "id": "fishbiscuit.studio",
+    "name": "Atelier Team",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Paint together with a team of Pi Roam agents using native agent-to-agent messages.",
+    "repo_url": "https://github.com/Fishbiscuit/atelier-team",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/Fishbiscuit/atelier-team",
+    "author_name": "Hum Qing Ze",
+    "author_github": "https://github.com/Fishbiscuit",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/Fishbiscuit/atelier-team); checked 2026-12-24",
+    "notes": "v0.1.2. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "raccoon.alerts",
+    "name": "Capture notifications",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Owner-only incident inbox and active alerts. No model or transcript access.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/health-connect/alerts/plugin",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/health-connect/alerts/plugin\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/health-connect/alerts/plugin); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "capy",
     "name": "Capy",
     "scope": "pi-roam",
@@ -2196,6 +3722,62 @@
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/capy/plugin.json (branch main); checked 2026-12-23",
     "notes": "v0.1.0. Install the repository once for all 19 plugins. Off by default. Tested with Pi Roam 1.10.0."
+  },
+  {
+    "id": "howaboua.comms",
+    "name": "Comms",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Persistent notes, conversation history, context rollover, discussion board, and /swarm viewer.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/agent-comms",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-agent-comms",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/agent-comms); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "geminixiang.connectors",
+    "name": "Connectors",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Connect Notion, Linear, Sentry and other services from cards, over their official MCP servers.",
+    "repo_url": "https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-connectors",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/geminixiang/pi-roam-plugins",
+    "author_name": "Ying Xiang",
+    "author_github": "https://github.com/geminixiang",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-connectors); checked 2026-12-24",
+    "notes": "v0.1.2. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "beowulf.inbox",
+    "name": "Decision cards",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "An agent asks several questions in one card; you answer in the conversation or the Inbox, and it gets one compact reply.",
+    "repo_url": "https://github.com/minhtri2710/inbox-roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/minhtri2710/inbox-roam",
+    "author_name": "Trần Minh Trí",
+    "author_github": "https://github.com/minhtri2710",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/minhtri2710/inbox-roam); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "howaboua.disca",
+    "name": "Disca",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Turn a session into a Discord regular with its own character and memory.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/disca",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-disca",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/disca); checked 2026-12-24",
+    "notes": "v0.1.1. Verified community Pi Roam plugin."
   },
   {
     "id": "badlogic.discord",
@@ -2212,6 +3794,48 @@
     "notes": "v0.1.0. Discord bot bridge: each enabled channel gets its own session and each thread a subagent; Mario Zechner announced pidalf is now a Pi Roam plugin. Requires a Discord application/bot."
   },
   {
+    "id": "raccoon.gmail",
+    "name": "Gmail",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Search and organize Gmail and prepare unsent drafts.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/gmail",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/gmail\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/gmail); checked 2026-12-24",
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "ian.hc-inbox",
+    "name": "HC Inbox",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "A rich live web inbox for hc-inbox: questions, replies, forwarding, Linear, and Markdown/diff reviews with Mermaid and annotations.",
+    "repo_url": "https://github.com/doitian/pi-hc-inbox",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/doitian/pi-hc-inbox",
+    "author_name": "ian",
+    "author_github": "https://github.com/doitian",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/doitian/pi-hc-inbox); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "geminixiang.inbox",
+    "name": "Inbox",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "What happens outside Pi Roam (GitHub, mail, chats, workers), collected as CloudEvents from mgrd.",
+    "repo_url": "https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-inbox",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/geminixiang/pi-roam-plugins",
+    "author_name": "Ying Xiang",
+    "author_github": "https://github.com/geminixiang",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-inbox); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "superdao.needs-you",
     "name": "Inbox and Content",
     "scope": "pi-roam",
@@ -2224,6 +3848,20 @@
     "author_github": "https://github.com/T3-Venture-Labs-Limited",
     "verified_source": "GitHub plugin.json manifest (https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/main/needs-you); checked 2026-12-23",
     "notes": "v0.4.1. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "ram4.mail",
+    "name": "Mail",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Read your Gmail and iCloud mail in the sidebar, each person their own: one inbox, search, attachments, archive, trash, labels and folders.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-mail",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-mail); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
   },
   {
     "id": "phux.mail",
@@ -2282,6 +3920,20 @@
     "notes": "v0.1.0."
   },
   {
+    "id": "howaboua.reactions",
+    "name": "Reactions",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "React to a finished reply and send feedback to the agent.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/reactions",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-reactions",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/reactions); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "roam.ask",
     "name": "Roam Ask",
     "scope": "pi-roam",
@@ -2335,6 +3987,20 @@
     "author_name": "Rowan Tran",
     "author_github": "https://github.com/rowantran",
     "verified_source": "GitHub plugin.json manifest (https://github.com/rowantran/pi-extensions/tree/main/roam/slack); checked 2026-12-23",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "howaboua.suggestions",
+    "name": "Suggestions",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Drafts your next message after a reply. You decide whether to send it.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/suggestions",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-suggestions",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/suggestions); checked 2026-12-24",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
@@ -2422,6 +4088,20 @@
     "notes": "v0.4.3. Verified community Pi Roam plugin."
   },
   {
+    "id": "howaboua.browser",
+    "name": "Browser",
+    "scope": "pi-roam",
+    "category": "Search, Web & Browsing",
+    "description": "Control a Chromium browser over CDP with an interactive live screencast side pane.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/browser",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-browser",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/browser); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "local.browser",
     "name": "Browser",
     "scope": "pi-roam",
@@ -2436,6 +4116,20 @@
     "notes": "v0.1.0. Shared browser pane beside chat running on Pi's machine; both person and agent see and operate the same pages."
   },
   {
+    "id": "howaboua.web",
+    "name": "Codex Web Run",
+    "scope": "pi-roam",
+    "category": "Search, Web & Browsing",
+    "description": "Search and browse the web with Codex Web Run.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/codex-web-run",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-codex-web-run",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/codex-web-run); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "my-pi-roam.codex-search",
     "name": "Codex Web Search",
     "scope": "pi-roam",
@@ -2448,6 +4142,20 @@
     "author_github": "https://github.com/IliaFF",
     "verified_source": "GitHub plugin.json manifest IliaFF/my_pi_roam/plugins/codex-search/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Web search through the session owner's OpenAI Codex sign-in; from IliaFF personal plugin monorepo."
+  },
+  {
+    "id": "continuo.web-fetch",
+    "name": "continuo web fetch",
+    "scope": "pi-roam",
+    "category": "Search, Web & Browsing",
+    "description": "A tool for every agent that reads one public web page as text.",
+    "repo_url": "https://github.com/giuseppeg/pi-continuo/tree/main/plugins/web-fetch",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/giuseppeg/pi-continuo",
+    "author_name": "Giuseppe",
+    "author_github": "https://github.com/giuseppeg",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/giuseppeg/pi-continuo/tree/main/plugins/web-fetch); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "donsetch.tools",
@@ -2490,6 +4198,20 @@
     "author_github": "https://github.com/shariqriazz",
     "verified_source": "GitHub plugin.json manifest (https://github.com/shariqriazz/pi-roam-power-pack/tree/main/plugins/firecrawl); checked 2026-12-23",
     "notes": "v0.1.1. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "howaboua.grok-tools",
+    "name": "Grok Tools",
+    "scope": "pi-roam",
+    "category": "Search, Web & Browsing",
+    "description": "Hosted search, browsing and image generation for Grok subscriptions.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/grok-tools",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-grok-tools",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/grok-tools); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "kagi",
@@ -2560,6 +4282,20 @@
     "author_github": "https://github.com/haytham818",
     "verified_source": "GitHub plugin.json manifest haytham818/pi-roam-plugins/packages/roam-websearch/plugin.json (branch master); checked 2026-12-22",
     "notes": "v0.1.0. Exa or Tavily web search for agents; owner chooses provider and stores the API key in Pi's vault; part of haytham818 monorepo."
+  },
+  {
+    "id": "raccoon.browser",
+    "name": "Signed-in Browser",
+    "scope": "pi-roam",
+    "category": "Search, Web & Browsing",
+    "description": "Read signed-in pages and manage shopping carts on request.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/browser/plugin",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/browser/plugin\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/browser/plugin); checked 2026-12-24",
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
   },
   {
     "id": "tshuw.web",
@@ -2660,6 +4396,20 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "walterra.webtools",
+    "name": "Web tools",
+    "scope": "pi-roam",
+    "category": "Search, Web & Browsing",
+    "description": "Agent tools for web search (Kagi Search) and page fetching as Markdown (Jina Reader).",
+    "repo_url": "https://github.com/walterra/pi-roam-plugins/tree/main/plugins/webtools",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/walterra/pi-roam-plugins --yes",
+    "author_name": "Walter M. Rafelsberger",
+    "author_github": "https://github.com/walterra",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/walterra/pi-roam-plugins/tree/main/plugins/webtools); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "yextractor",
     "name": "YExtractor",
     "scope": "pi-roam",
@@ -2671,6 +4421,20 @@
     "author_name": "Luigi Maselli",
     "author_github": "https://github.com/grigio",
     "verified_source": "GitHub plugin.json manifest (https://github.com/grigio/yextractor-pi-roam); checked 2026-12-23",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "weaxs.stock",
+    "name": "股票分析",
+    "scope": "pi-roam",
+    "category": "Search, Web & Browsing",
+    "description": "自选股、行情走势与六市场指数",
+    "repo_url": "https://github.com/Weaxs/stock-analysis-plugin/tree/main/pi/roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$HOME/.pi/agent/npm/node_modules/stock-analysis-plugin\"  # after pi install npm:stock-analysis-plugin",
+    "author_name": "Weaxs",
+    "author_github": "https://github.com/Weaxs",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/Weaxs/stock-analysis-plugin/tree/main/pi/roam); checked 2026-12-24",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
@@ -2686,6 +4450,20 @@
     "author_github": "https://github.com/narumiruna",
     "verified_source": "GitHub plugin.json manifest (https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/codex-voice); checked 2026-12-23",
     "notes": "v0.0.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "geminixiang.dictation",
+    "name": "Dictation",
+    "scope": "pi-roam",
+    "category": "Voice, Dictation & Media",
+    "description": "Speak into the message box: Taiwanese Mandarin mixed with English, recognized on your own machine.",
+    "repo_url": "https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-dictation",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/geminixiang/pi-roam-plugins",
+    "author_name": "Ying Xiang",
+    "author_github": "https://github.com/geminixiang",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-dictation); checked 2026-12-24",
+    "notes": "v0.1.1. Verified community Pi Roam plugin."
   },
   {
     "id": "local.dictation",
@@ -2716,6 +4494,34 @@
     "notes": "v0.0.2. Verified community Pi Roam plugin."
   },
   {
+    "id": "vantuh.dictation",
+    "name": "Dictation",
+    "scope": "pi-roam",
+    "category": "Voice, Dictation & Media",
+    "description": "A mic beside Send: the browser records, and this machine transcribes with transcribe-cpp (a Handy whisper or parakeet GGUF on Metal). No audio leaves the machine.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/dictation",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/dictation",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/dictation); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "howaboua.imagegen",
+    "name": "Imagegen",
+    "scope": "pi-roam",
+    "category": "Voice, Dictation & Media",
+    "description": "Generate and edit images via Codex OAuth or the OpenAI Images API.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/codex-imagegen",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-codex-imagegen",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/codex-imagegen); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "rolandk.pictures",
     "name": "Inline images",
     "scope": "pi-roam",
@@ -2728,6 +4534,20 @@
     "author_github": "https://github.com/rolandkakonyi",
     "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-inline-image/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Shows local images below assistant replies and opens them in a full-screen viewer."
+  },
+  {
+    "id": "howaboua.live-voice",
+    "name": "Live Voice",
+    "scope": "pi-roam",
+    "category": "Voice, Dictation & Media",
+    "description": "Talk to Pi or dictate into the composer with OpenAI, Grok or Gemini.",
+    "repo_url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/live-voice",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@howaboua/pi-roam-live-voice",
+    "author_name": "Howaboua",
+    "author_github": "https://github.com/IgorWarzocha",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/live-voice); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "sawyer.voice",
@@ -2772,6 +4592,20 @@
     "notes": "v0.2.2. Requires T3 Code's speech runtime plus Qwen3 ASR 0.6B Q8_0 installed on the Pi server under the same OS account; tested with Pi Roam 1.10.0 on Linux; no speech API key required; browser needs microphone access over HTTPS or localhost."
   },
   {
+    "id": "crpier.voice",
+    "name": "Pi Voice",
+    "scope": "pi-roam",
+    "category": "Voice, Dictation & Media",
+    "description": "Talk to your Pi threads using OpenAI Live or Realtime.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/voice",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/voice\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/voice); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "syzygy.speak-to-window",
     "name": "Speak to Window",
     "scope": "pi-roam",
@@ -2814,6 +4648,20 @@
     "notes": "v0.2.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "raccoon.transcripts",
+    "name": "Video Transcripts",
+    "scope": "pi-roam",
+    "category": "Voice, Dictation & Media",
+    "description": "Cached public video transcripts with timestamped segments via Supadata auto mode.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/transcripts",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/transcripts\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/transcripts); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "vision",
     "name": "Vision Bridge",
     "scope": "pi-roam",
@@ -2853,6 +4701,20 @@
     "author_name": "Jan Bureš",
     "author_github": "https://github.com/jan-bures",
     "verified_source": "GitHub plugin.json manifest (https://github.com/jan-bures/pi-roam-plugins/tree/main/voice/plugin); checked 2026-12-23",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "m.dictation",
+    "name": "Voice dictation",
+    "scope": "pi-roam",
+    "category": "Voice, Dictation & Media",
+    "description": "For Pi owners: dictate into the message box. The recording goes to the Pi's own machine for transcription with Whisper.",
+    "repo_url": "https://github.com/maurimura/pi-roam-extras/tree/main/plugins/dictation",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/maurimura/pi-roam-extras",
+    "author_name": "maurimura",
+    "author_github": "https://github.com/maurimura",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/maurimura/pi-roam-extras/tree/main/plugins/dictation); checked 2026-12-24",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
@@ -2940,6 +4802,20 @@
     "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
   },
   {
+    "id": "ram4.automations",
+    "name": "Automations",
+    "scope": "pi-roam",
+    "category": "Automation & Scheduling",
+    "description": "Messages and sessions that start by themselves at a time, for a person or a captain, in a sidebar section of their own.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-automations",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-automations); checked 2026-12-24",
+    "notes": "v0.1.1. Verified community Pi Roam plugin."
+  },
+  {
     "id": "superdao.automations",
     "name": "Automations",
     "scope": "pi-roam",
@@ -3010,6 +4886,20 @@
     "notes": "v0.2.0. Pairs with forge.telegram for persistent scheduled reminders."
   },
   {
+    "id": "ram4.reminders",
+    "name": "Recordatorios",
+    "scope": "pi-roam",
+    "category": "Automation & Scheduling",
+    "description": "Le manda a una sesión un mensaje programado desde la terminal del servidor, para que su agente empiece a trabajar en esa fecha.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-recordatorios",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-recordatorios); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "vojtech.reminders",
     "name": "Reminders",
     "scope": "pi-roam",
@@ -3038,6 +4928,20 @@
     "notes": "v0.4.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "raftel.routines",
+    "name": "Routines",
+    "scope": "pi-roam",
+    "category": "Automation & Scheduling",
+    "description": "Manage scheduled routines (deterministic scripts and agentic workflows) with Markdown report directories, transcripts, and Pi Roam sessions.",
+    "repo_url": "https://github.com/monk3yd/pi-roam-routines",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/monk3yd/pi-roam-routines",
+    "author_name": "Juan Gajardo",
+    "author_github": "https://github.com/monk3yd",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/monk3yd/pi-roam-routines); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "atlas.schedule",
     "name": "Schedule",
     "scope": "pi-roam",
@@ -3052,6 +4956,20 @@
     "notes": "v0.1.0. Starts a new session at a set time in a chosen place with a prompt for unattended work."
   },
   {
+    "id": "beowulf.schedule",
+    "name": "Schedule",
+    "scope": "pi-roam",
+    "category": "Automation & Scheduling",
+    "description": "Reminders and repeating prompts: the agent gets a prompt back later, once or on a schedule, also after a restart.",
+    "repo_url": "https://github.com/minhtri2710/schedule-roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/minhtri2710/schedule-roam",
+    "author_name": "Trần Minh Trí",
+    "author_github": "https://github.com/minhtri2710",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/minhtri2710/schedule-roam); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "nothumanwork.scheduled",
     "name": "Scheduled tasks",
     "scope": "pi-roam",
@@ -3064,6 +4982,34 @@
     "author_github": "https://github.com/thehumanworks",
     "verified_source": "GitHub plugin.json manifest thehumanworks/pi-roam-plugins/scheduled-tasks/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.2.0. Scheduled prompts: each run starts a new session where the task lives or returns to the original chat; install the scheduled-tasks folder individually."
+  },
+  {
+    "id": "crpier.scheduler",
+    "name": "Scheduler",
+    "scope": "pi-roam",
+    "category": "Automation & Scheduling",
+    "description": "Schedule one-off and recurring prompts in existing or new sessions.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/scheduler",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/scheduler\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/scheduler); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "rcarmo.scheduler",
+    "name": "Scheduler",
+    "scope": "pi-roam",
+    "category": "Automation & Scheduling",
+    "description": "Cron and one-shot scheduled agent prompts and shell scripts with IANA timezones, quiet-hour gates, per-task model overrides, Preferences defaults, and a session Scheduler pane.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/scheduler",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/scheduler); checked 2026-12-24",
+    "notes": "v0.2.2. Verified community Pi Roam plugin."
   },
   {
     "id": "local.schedules",
@@ -3092,6 +5038,20 @@
     "author_github": "https://github.com/PosvdM",
     "verified_source": "GitHub plugin.json manifest PosvdM/pi-roam-wakeup/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Requires pi.harness and pi.sessions."
+  },
+  {
+    "id": "vzlentin.thermoloop",
+    "name": "Thermoloop",
+    "scope": "pi-roam",
+    "category": "Automation & Scheduling",
+    "description": "Workflows whose steps are agents, commands and questions. Runs in the left bar has them all, Board starts them from cards, and each one goes on after a restart.",
+    "repo_url": "https://github.com/Vzlentin/thermoloop/tree/main/extensions/roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/extensions/roam",
+    "author_name": "Valentin Dusserre",
+    "author_github": "https://github.com/Vzlentin",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/Vzlentin/thermoloop/tree/main/extensions/roam); checked 2026-12-24",
+    "notes": "v0.10.0. Verified community Pi Roam plugin."
   },
   {
     "id": "afterlight.answers",
@@ -3150,6 +5110,48 @@
     "notes": "v1.0.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "crpier.macchiato",
+    "name": "Catppuccin Macchiato",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Catppuccin Macchiato colors for Pi Roam's dark appearance. Leaves light mode alone.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/macchiato",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/macchiato\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/macchiato); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "vantuh.theme",
+    "name": "Catppuccin theme",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Restyles Pi Roam with pi-durable-agent's look: Catppuccin Mocha and Latte, system sans, square corners, framed run lines.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/theme",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/theme",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/theme); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "quangthai.theme",
+    "name": "Clean theme",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "A calm, neutral look for Pi Roam in light and dark: quiet surfaces, thin borders, the Inter font, one blue accent, and bots one press away in the sidebar.",
+    "repo_url": "https://github.com/QuangThai/pi-roam-theme",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/QuangThai/pi-roam-theme",
+    "author_name": "Nguyen Quang Thai",
+    "author_github": "https://github.com/QuangThai",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/QuangThai/pi-roam-theme); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "destiner.codex-ui",
     "name": "Codex UI",
     "scope": "pi-roam",
@@ -3161,6 +5163,62 @@
     "author_name": "Timur Badretdinov",
     "author_github": "https://github.com/Destiner",
     "verified_source": "GitHub plugin.json manifest (https://github.com/Destiner/pi-roam-codex); checked 2026-12-23",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "vantuh.footer",
+    "name": "Composer footer layout",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Lays out the row under the session composer: the model pickers and the branch at the start; tok/s, cache hit and context in the middle; where it works and the usage limits at the end. The cost (the dollars) is hidden.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/footer",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/footer",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/footer); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "continuo.answers",
+    "name": "continuo answers",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "An answer format per chat, auto, standard or digest, and answers with a TL;DR drawn as a digest: the TL;DR big, the details folded.",
+    "repo_url": "https://github.com/giuseppeg/pi-continuo/tree/main/plugins/answers",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/giuseppeg/pi-continuo",
+    "author_name": "Giuseppe",
+    "author_github": "https://github.com/giuseppeg",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/giuseppeg/pi-continuo/tree/main/plugins/answers); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "continuo.chime",
+    "name": "continuo chime",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Three short sounds: a chat needs you, a run failed, an answer is ready.",
+    "repo_url": "https://github.com/giuseppeg/pi-continuo/tree/main/plugins/chime",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/giuseppeg/pi-continuo",
+    "author_name": "Giuseppe",
+    "author_github": "https://github.com/giuseppeg",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/giuseppeg/pi-continuo/tree/main/plugins/chime); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "continuo.ui",
+    "name": "continuo UI",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "How Pi Roam's own page looks: a color per project, and the open chat's name on its tab.",
+    "repo_url": "https://github.com/giuseppeg/pi-continuo/tree/main/plugins/ui",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/giuseppeg/pi-continuo",
+    "author_name": "Giuseppe",
+    "author_github": "https://github.com/giuseppeg",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/giuseppeg/pi-continuo/tree/main/plugins/ui); checked 2026-12-24",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
@@ -3206,6 +5264,20 @@
     "notes": "v0.0.0. Requires pi.preferences, pi.chrome and pi.commands; saves font names to the account while each browser uses its locally installed fonts; listing installed fonts needs Local Font Access (desktop Chrome/Edge over HTTPS or localhost), though names can be typed manually; monorepo install after npm ci."
   },
   {
+    "id": "local.frame",
+    "name": "Framelift",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "One lighter frame around the sidebar and the title bar, a darker content card, and pill tabs.",
+    "repo_url": "https://github.com/Mayhopar/i-need-to-pi/tree/main/framelift",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/Mayhopar/i-need-to-pi",
+    "author_name": "Mayhopar",
+    "author_github": "https://github.com/Mayhopar",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/Mayhopar/i-need-to-pi/tree/main/framelift); checked 2026-12-24",
+    "notes": "v0.13.2. Verified community Pi Roam plugin."
+  },
+  {
     "id": "sagmans.fullwidth",
     "name": "Full Width",
     "scope": "pi-roam",
@@ -3231,6 +5303,20 @@
     "author_name": "T3 Labs",
     "author_github": "https://github.com/T3-Venture-Labs-Limited",
     "verified_source": "GitHub plugin.json manifest (https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/main/genui); checked 2026-12-23",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "vantuh.no-share",
+    "name": "Hide sharing",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Hides Share and Invite from the page: the session's Share chip, Share in the rail's menu, the Share section in Settings and the Share and invite link commands. Access itself stays as it is.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/no-share",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/no-share",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/no-share); checked 2026-12-24",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
@@ -3318,6 +5404,20 @@
     "notes": "v0.1.0. Lets agents compose interactive charts, comparisons, checklists and calculators inside Pi conversations; part of xingkaixin/pi-roam-plugins."
   },
   {
+    "id": "erkul.living-cappadocia",
+    "name": "Living Cappadocia",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "A Living Cappadocia badge at the right end of Pi Roam's title bar, on every page.",
+    "repo_url": "https://github.com/emircanerkul/living-cappadocia",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/emircanerkul/living-cappadocia",
+    "author_name": "Emircan ERKUL",
+    "author_github": "https://github.com/emircanerkul",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/emircanerkul/living-cappadocia); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "sagmans.lookie",
     "name": "Lookie",
     "scope": "pi-roam",
@@ -3329,6 +5429,34 @@
     "author_name": "sagmans",
     "author_github": "https://github.com/sagmans",
     "verified_source": "GitHub plugin.json manifest (https://github.com/sagmans/pi-roam-lookie); checked 2026-12-23",
+    "notes": "v0.1.1. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "mobrienv.megacook",
+    "name": "Megacook",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Optional Overcooked 2 visual layer for megacook: prompt sections, live 1-to-1 subagent kitchen, and Taste Test review.",
+    "repo_url": "https://github.com/mikeyobrien/megacook/tree/main/pi-roam-plugin",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/pi-roam-plugin",
+    "author_name": "Mikey O'Brien",
+    "author_github": "https://github.com/mikeyobrien",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/mikeyobrien/megacook/tree/main/pi-roam-plugin); checked 2026-12-24",
+    "notes": "v0.11.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "geminixiang.mochi",
+    "name": "Mochi",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "A theme for Pi Roam, soft and round: Rex's colours in light and dark, no dividing lines, panes as cards in a frame, and controls sized for a finger.",
+    "repo_url": "https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-mochi",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/geminixiang/pi-roam-plugins",
+    "author_name": "Ying Xiang",
+    "author_github": "https://github.com/geminixiang",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-mochi); checked 2026-12-24",
     "notes": "v0.1.1. Verified community Pi Roam plugin."
   },
   {
@@ -3388,6 +5516,48 @@
     "notes": "v1.0.1. From claudejaune/OmaRoam, which installs both OmaThemes and OmaPixel; includes 22 Omarchy light/dark themes plus custom themes, light/dark/Omarchy appearance modes, and optional desktop-theme following through the Omarchy Theme Sync browser extension; installs from GitHub without npm."
   },
   {
+    "id": "vantuh.panes-as-tabs",
+    "name": "Panes as tabs",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Opens Terminals, Steps and Changes as a tab beside the chat, using the session's whole width, instead of a split beside or under it. Escape on the Steps tab goes back to the chat.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/panes-as-tabs",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/panes-as-tabs",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/panes-as-tabs); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "local.facelift",
+    "name": "Paradev Facelift",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Paradev light and dark semantic tokens for Pi Roam.",
+    "repo_url": "https://github.com/Mayhopar/pi-roam-facelift",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/Mayhopar/pi-roam-facelift",
+    "author_name": "Mayhopar",
+    "author_github": "https://github.com/Mayhopar",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/Mayhopar/pi-roam-facelift); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "jl.resume-keyboard",
+    "name": "Phone keyboard",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "On a phone, the message box stands right above the on-screen keyboard, also in Radius, and coming back to Pi leaves the keyboard closed until you tap a field.",
+    "repo_url": "https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/resume-keyboard",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install https://github.com/LJimmy9/agent-extensions",
+    "author_name": "LJimmy9",
+    "author_github": "https://github.com/LJimmy9",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/resume-keyboard); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "rolandk.quote",
     "name": "Pi Roam Annotations",
     "scope": "pi-roam",
@@ -3414,6 +5584,34 @@
     "author_github": "https://github.com/jal-co",
     "verified_source": "GitHub plugin.json manifest jal-co/pi-radius-experiments/plugins/pierre-theme/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Pierre Dark theme for Pi Roam's dark scheme using the Rex terminal palette with Geist and Geist Mono; personal experiment repo."
+  },
+  {
+    "id": "pippi.host",
+    "name": "Pippi",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Install and open Pi Roam apps in independent windows through a shared Pippi Host.",
+    "repo_url": "https://github.com/anulman/pippi/tree/main/plugins/pippi",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/plugins/pippi",
+    "author_name": "Aidan Nulman",
+    "author_github": "https://github.com/anulman",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/anulman/pippi/tree/main/plugins/pippi); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "rcarmo.powertoys",
+    "name": "PowerToys",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Opt-in Pi Roam UX enhancements: active-model allowlist for the session model picker, sidebar CPU/RAM/storage/I/O/GPU meters, session Timing waterfall pane, desktop pane Zoom/Split/Move controls, terminal file/image drop-paste, resizable compose box, solo Invite-chip hiding, and live contextual browser titles.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/powertoys",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/powertoys); checked 2026-12-24",
+    "notes": "v0.6.0. Verified community Pi Roam plugin."
   },
   {
     "id": "cyber3x.project-colors",
@@ -3458,6 +5656,20 @@
     "notes": "v0.1.0. Quotes highlighted text from your messages or Pi's answers into the reply draft; author post"
   },
   {
+    "id": "ram4.look",
+    "name": "RAM4 look",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Dresses all of Pi in RAM4's identity: its two themes, its type, its motion and the mini collie saying what the agent is doing.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-ram4-look",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-ram4-look); checked 2026-12-24",
+    "notes": "v0.4.1. Verified community Pi Roam plugin."
+  },
+  {
     "id": "roam.artideck",
     "name": "Roam Artideck",
     "scope": "pi-roam",
@@ -3484,6 +5696,34 @@
     "author_github": "https://github.com/rowantran",
     "verified_source": "GitHub plugin.json manifest (https://github.com/rowantran/pi-extensions/tree/main/roam/personal); checked 2026-12-23",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "ram4.side-fullscreen",
+    "name": "Side full screen",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "A button on everything open beside a chat (files, widgets, terminals, any plugin's view) that gives it the whole screen and back.",
+    "repo_url": "https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-side-fullscreen",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins",
+    "author_name": "Ramiro Carnicer Souble",
+    "author_github": "https://github.com/ram4-dev",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-side-fullscreen); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "ferdinando.tern-look",
+    "name": "Tern look",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Dresses Pi Roam as Tern: Geist and Ioskeley Mono, Tern's 102 built-in themes, rounded islands on a black frame, glass popups, and Tern's hover, press and entrance motion.",
+    "repo_url": "https://github.com/AlucarDWeb/pi-tern-look",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/AlucarDWeb/pi-tern-look",
+    "author_name": "Ferdinando Furci",
+    "author_github": "https://github.com/AlucarDWeb",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/AlucarDWeb/pi-tern-look); checked 2026-12-24",
+    "notes": "v0.1.8. Verified community Pi Roam plugin."
   },
   {
     "id": "xingkaixin.appearance",
@@ -3514,6 +5754,20 @@
     "notes": "v0.2.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "rcarmo.themes",
+    "name": "Themes",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Fifty-six UI, syntax, and terminal colour palettes for Pi Roam with custom Default accent tinting.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/themes",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/themes); checked 2026-12-24",
+    "notes": "v0.1.5. Verified community Pi Roam plugin."
+  },
+  {
     "id": "roman.themes",
     "name": "Themes",
     "scope": "pi-roam",
@@ -3526,6 +5780,20 @@
     "author_github": "https://github.com/Narwhai",
     "verified_source": "GitHub plugin.json manifest (https://github.com/Narwhai/pi-roam-themes); checked 2026-12-23",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "sudoish.themes",
+    "name": "Themes",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Babi, Gruvbox Dark, Dracula and One Dark in Pi Roam's own Theme choices, in your settings and in the command menu.",
+    "repo_url": "https://github.com/sudoish/pi-themes",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/sudoish/pi-themes",
+    "author_name": "Thiago Pacheco",
+    "author_github": "https://github.com/sudoish",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/sudoish/pi-themes); checked 2026-12-24",
+    "notes": "v0.1.1. Verified community Pi Roam plugin."
   },
   {
     "id": "tavon.sidepanel",
@@ -3568,6 +5836,20 @@
     "author_github": "https://github.com/nufegia",
     "verified_source": "GitHub plugin.json manifest nufegia/pi-roam-ui-themes/plugin.json (branch main); checked 2026-12-22; X post",
     "notes": "v0.3.2. Three light and dark themes with refined typography, adjustable spacing and chat widths; formerly Roam Refined (same ID refined.appearance); install from stable branch; author post"
+  },
+  {
+    "id": "ferdinando.vim",
+    "name": "Vim",
+    "scope": "pi-roam",
+    "category": "UI, Themes & Accessibility",
+    "description": "Vim keys where you write messages: normal, insert and visual modes, motions, operators, text objects, dot and undo.",
+    "repo_url": "https://github.com/AlucarDWeb/pi-vim",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/AlucarDWeb/pi-vim",
+    "author_name": "Ferdinando Furci",
+    "author_github": "https://github.com/AlucarDWeb",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/AlucarDWeb/pi-vim); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "sudoish.vim",
@@ -3654,6 +5936,104 @@
     "notes": "v0.1.0. Prototype first-start walkthrough that explains Pi concepts by building the real Pi; README says to place the folder in a plugin folder and Apply. Open /?app=demo.build.app."
   },
   {
+    "id": "monk3yd.calendar",
+    "name": "Calendar",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Unified Pi Roam calendar hub with local events, recurrence, .ics import/export & subscriptions, agent tools, and extensible connector architecture.",
+    "repo_url": "https://github.com/monk3yd/pi-roam-calendar",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/monk3yd/pi-roam-calendar",
+    "author_name": "Juan Gajardo",
+    "author_github": "https://github.com/monk3yd",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/monk3yd/pi-roam-calendar); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "continuo.tour",
+    "name": "continuo tour",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "A one-minute practice round for newcomers: main, threads, model presets, what needs you, digests and comments.",
+    "repo_url": "https://github.com/giuseppeg/pi-continuo/tree/main/plugins/tour",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/giuseppeg/pi-continuo",
+    "author_name": "Giuseppe",
+    "author_github": "https://github.com/giuseppeg",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/giuseppeg/pi-continuo/tree/main/plugins/tour); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "rcarmo.drawio",
+    "name": "Draw.io",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Open and edit Draw.io diagrams in Files with a local sandboxed editor, and validate or inspect mxGraph XML from Code Mode.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/drawio",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/drawio); checked 2026-12-24",
+    "notes": "v0.1.2. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "rcarmo.dream",
+    "name": "Dream",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Nightly 4-phase memory consolidation with optional model synthesis, derived SQLite FTS5 Markdown chunk index, and fail-closed revision-cited note recall.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/dream",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/dream); checked 2026-12-24",
+    "notes": "v0.2.1. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "raftel.feed",
+    "name": "Feed",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Unified reading and triage stream merging Markdown watchlist digests, rankings, and external RSS/Atom feeds with persistent vote, save, and hide state.",
+    "repo_url": "https://github.com/monk3yd/pi-roam-feed",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/monk3yd/pi-roam-feed",
+    "author_name": "Juan Gajardo",
+    "author_github": "https://github.com/monk3yd",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/monk3yd/pi-roam-feed); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "raccoon.calendar",
+    "name": "Google Calendar",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Read Calendar and manage personal events.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/calendar",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/calendar\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/calendar); checked 2026-12-24",
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "raccoon.health",
+    "name": "Health Connect",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Owner-only Health Connect reads. Check effective sharing, not the Private flag.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/health-connect/plugin",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/health-connect/plugin\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/health-connect/plugin); checked 2026-12-24",
+    "notes": "v0.4.1. Verified community Pi Roam plugin."
+  },
+  {
     "id": "superdao.journal",
     "name": "Journal",
     "scope": "pi-roam",
@@ -3682,6 +6062,62 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "roman.marginalia",
+    "name": "Marginalia",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Personal writing library with Wordgard, Markdown folders on disk, on-demand editorial reviews and re-reviews, conversations and version history.",
+    "repo_url": "https://github.com/Narwhai/pi-roam-marginalia",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/Narwhai/pi-roam-marginalia",
+    "author_name": "Roman Soriano",
+    "author_github": "https://github.com/Narwhai",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/Narwhai/pi-roam-marginalia); checked 2026-12-24",
+    "notes": "v0.8.1. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "meal.plan",
+    "name": "Meal Plan",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Plan a week of dinners and shop together.",
+    "repo_url": "https://github.com/anulman/pippi/tree/main/examples/meal-plan",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/examples/meal-plan",
+    "author_name": "Aidan Nulman",
+    "author_github": "https://github.com/anulman",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/anulman/pippi/tree/main/examples/meal-plan); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "brettinternet.memory",
+    "name": "Memory",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Curated long-term core memory and searchable recall notes for Pi Roam agents.",
+    "repo_url": "https://github.com/brettinternet/pi-roam-plugins/tree/main/plugins/memory",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/brettinternet/pi-roam-plugins",
+    "author_name": "Brett",
+    "author_github": "https://github.com/brettinternet",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/brettinternet/pi-roam-plugins/tree/main/plugins/memory); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "tshuw.memory",
+    "name": "Memory",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Memory files shared with Pi: the MEMORY.md index in every conversation, a memory tool, and Dream, which reviews this session's conversations and updates memory.",
+    "repo_url": "https://github.com/tshu-w/pi-tape/tree/main/roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/roam",
+    "author_name": "Tianshu Wang",
+    "author_github": "https://github.com/tshu-w",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/tshu-w/pi-tape/tree/main/roam); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "superdao.vault-memory",
     "name": "Memory in your vault",
     "scope": "pi-roam",
@@ -3694,6 +6130,20 @@
     "author_github": "https://github.com/T3-Venture-Labs-Limited",
     "verified_source": "GitHub plugin.json manifest (https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/main/vault-memory); checked 2026-12-23",
     "notes": "v0.3.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "jl.model-viewer",
+    "name": "Model viewer",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Shows 3D models (GLB, glTF, STL, OBJ, PLY, USDZ) in the File pane: turn, zoom and move them, play their animations.",
+    "repo_url": "https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/model-viewer",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install https://github.com/LJimmy9/agent-extensions",
+    "author_name": "LJimmy9",
+    "author_github": "https://github.com/LJimmy9",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/model-viewer); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "local.notebook",
@@ -3724,6 +6174,20 @@
     "notes": "v0.2.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "rcarmo.office",
+    "name": "Office",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Client-side DOCX, XLSX, ODS, PPTX, and sortable CSV/TSV file viewers alongside structured Office read and generation tools.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/office",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/office); checked 2026-12-24",
+    "notes": "v0.1.3. Verified community Pi Roam plugin."
+  },
+  {
     "id": "forge.memory",
     "name": "Pi Memory",
     "scope": "pi-roam",
@@ -3750,6 +6214,20 @@
     "author_github": "https://github.com/nabajitb",
     "verified_source": "GitHub plugin.json manifest (https://github.com/nabajitb/pi-roam-mol-blender); checked 2026-12-23",
     "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "raccoon.knowledge",
+    "name": "Raccoon",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Personal knowledge, memory, dreaming and scheduled follow-ups for owner-only sessions.",
+    "repo_url": "https://github.com/crpier/pi-roam-raccoon",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/crpier/pi-roam-raccoon",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-raccoon); checked 2026-12-24",
+    "notes": "v0.6.0. Verified community Pi Roam plugin."
   },
   {
     "id": "roam.todos",
@@ -3794,6 +6272,20 @@
     "notes": "v0.0.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "monk3yd.tasks",
+    "name": "Tasks",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Simple task lists for tracking TODOs and delegating tasks to agents.",
+    "repo_url": "https://github.com/monk3yd/pi-roam-tasks",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/monk3yd/pi-roam-tasks",
+    "author_name": "Juan Gajardo",
+    "author_github": "https://github.com/monk3yd",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/monk3yd/pi-roam-tasks); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "roach.understanding-map",
     "name": "Understanding",
     "scope": "pi-roam",
@@ -3806,6 +6298,20 @@
     "author_github": "https://github.com/tmdgusya",
     "verified_source": "GitHub plugin.json manifest tmdgusya/Understanding/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Notebook for learning a topic with Pi: a concept is highlighted only after you explain it in your own words; 5 stars; install directly from the GitHub URL. Author handle tmdgusya."
+  },
+  {
+    "id": "rcarmo.viewer",
+    "name": "Viewer",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "3D STEP/IGES/STL and glTF CAD viewport, vector SVG stage, capability-confined Three.js HTML scenes, and live-reloading preview pane.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/viewer",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/viewer); checked 2026-12-24",
+    "notes": "v0.1.2. Verified community Pi Roam plugin."
   },
   {
     "id": "stdlib.workbench",
@@ -3850,6 +6356,34 @@
     "notes": "v0.2.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "crpier.cachemiss",
+    "name": "Cache miss warnings",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Show significant prompt-cache misses in the transcript, with estimated extra cost when available.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/cache-miss",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/cache-miss\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/cache-miss); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "pc.cachewarming",
+    "name": "Cache warming",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Keeps a chat's prompt cache warm by the same rule as the pi CLI: when it is likely to save at least one cent.",
+    "repo_url": "https://github.com/cad0p/pi-config/tree/main/packages/cache-warming-policy",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/packages/cache-warming-policy",
+    "author_name": "Pier Carlo Cadoppi",
+    "author_github": "https://github.com/cad0p",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/cad0p/pi-config/tree/main/packages/cache-warming-policy); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "local.codex-usage",
     "name": "Codex Usage",
     "scope": "pi-roam",
@@ -3892,6 +6426,20 @@
     "notes": "v0.1.0. Live CPU, memory, disk and GPU metrics for machines accessible in a session; from IliaFF personal plugin monorepo."
   },
   {
+    "id": "monk3yd.hq",
+    "name": "HQ",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Command center dashboard to visualize, control, configure, and loop across Pi Roam plugins (Tasks, Routines, Feed, Calendar, and pinned Things).",
+    "repo_url": "https://github.com/monk3yd/pi-roam-hq",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/monk3yd/pi-roam-hq",
+    "author_name": "Juan Gajardo",
+    "author_github": "https://github.com/monk3yd",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/monk3yd/pi-roam-hq); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "superdao.langfuse",
     "name": "Langfuse",
     "scope": "pi-roam",
@@ -3904,6 +6452,20 @@
     "author_github": "https://github.com/T3-Venture-Labs-Limited",
     "verified_source": "GitHub plugin.json manifest (https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/main/langfuse); checked 2026-12-23",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "local.limits",
+    "name": "Limits",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "How much of your Claude and Codex plans is used, as rings at the foot of the sidebar.",
+    "repo_url": "https://github.com/Mayhopar/i-need-to-pi/tree/main/limits",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/Mayhopar/i-need-to-pi",
+    "author_name": "Mayhopar",
+    "author_github": "https://github.com/Mayhopar",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/Mayhopar/i-need-to-pi/tree/main/limits); checked 2026-12-24",
+    "notes": "v0.1.3. Verified community Pi Roam plugin."
   },
   {
     "id": "luongnv89.mcc",
@@ -3920,6 +6482,20 @@
     "notes": "v0.2.2. Verified community Pi Roam plugin."
   },
   {
+    "id": "drewinglis.otel",
+    "name": "OpenTelemetry metrics",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Exports the agents' token usage, cost, tool calls and runs as OpenTelemetry metrics, to Prometheus or a collector.",
+    "repo_url": "https://github.com/drewinglis/pi-roam-otel",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/drewinglis/pi-roam-otel",
+    "author_name": "Drew Inglis",
+    "author_github": "https://github.com/drewinglis",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/drewinglis/pi-roam-otel); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "nicabar.otel",
     "name": "OpenTelemetry Traces",
     "scope": "pi-roam",
@@ -3932,6 +6508,20 @@
     "author_github": "https://github.com/nicabarnimble",
     "verified_source": "GitHub plugin.json manifest nicabarnimble/pi-roam-otel/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Exports lightweight OTLP/HTTP traces from Pi Roam sessions; payload capture is off by default; configured by env vars/JSON. README installs a local folder with --yes."
+  },
+  {
+    "id": "pi-roam-cost",
+    "name": "Pi Roam Cost",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Shows conversation costs in the currency you choose, at a model's own primary-currency prices, or in tokens.",
+    "repo_url": "https://github.com/itlantu/pi-roam-cost",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/itlantu/pi-roam-cost",
+    "author_name": "itlantu",
+    "author_github": "https://github.com/itlantu",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/itlantu/pi-roam-cost); checked 2026-12-24",
+    "notes": "v0.2.1. Verified community Pi Roam plugin."
   },
   {
     "id": "nstfn.quota",
@@ -3960,6 +6550,20 @@
     "author_github": "https://github.com/kapdon",
     "verified_source": "GitHub plugin.json manifest kapdon/pi-roam-stats/plugin.json (branch main); checked 2026-12-22; X post",
     "notes": "v0.1.0. Model usage, token, cache, timing and cost analytics across every session on this Pi; author post"
+  },
+  {
+    "id": "allen.roamtap",
+    "name": "Pi Roam Tap",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Opt-in local model request traces for cache and context debugging. No proxy or network exporter.",
+    "repo_url": "https://github.com/AllenReder/pi-roam-tap",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/AllenReder/pi-roam-tap",
+    "author_name": "Wenyou Yi",
+    "author_github": "https://github.com/AllenReder",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/AllenReder/pi-roam-tap); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "mikeyobrien.tokengauge",
@@ -4018,6 +6622,20 @@
     "notes": "v0.1.0. Shows OpenCode Go usage limits and DeepSeek API balance/pricing period; part of haytham818 chord workspace monorepo."
   },
   {
+    "id": "local.server-pulse",
+    "name": "Server Pulse",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Owner-only Linux host ticker and Pi Roam health in the composer footer, with 24 hours of local resource history.",
+    "repo_url": "https://github.com/moor84/pi-roam-server-pulse",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/moor84/pi-roam-server-pulse",
+    "author_name": "Mikhail Medvedev",
+    "author_github": "https://github.com/moor84",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/moor84/pi-roam-server-pulse); checked 2026-12-24",
+    "notes": "v1.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "sinplyx.session-usage",
     "name": "Session Usage",
     "scope": "pi-roam",
@@ -4072,6 +6690,34 @@
     "author_github": "https://github.com/luongnv89",
     "verified_source": "GitHub plugin.json manifest luongnv89/pi-roam-plugins/plugins/statusline/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. From luongnv89/pi-roam-plugins, which installs both Statusline and Own server; figures sit under the composer and can be toggled in Settings > Preferences > Statusline; plugin IDs use the montimage.* namespace."
+  },
+  {
+    "id": "rcarmo.subscriptions",
+    "name": "Subscriptions",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Provider subscription window, pacing, and prepaid credit meters for Pi Roam with a sidebar dock, footer gauge, and session split pane.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/subscriptions",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/subscriptions); checked 2026-12-24",
+    "notes": "v0.1.5. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "rcarmo.telemetry",
+    "name": "Telemetry",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Remote Carbon TCP and VictoriaMetrics/Graphite exporter and multi-instance query backend for rcarmo.usage.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/telemetry",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/telemetry); checked 2026-12-24",
+    "notes": "v0.3.1. Verified community Pi Roam plugin."
   },
   {
     "id": "soleone.token-cache-meter",
@@ -4144,6 +6790,20 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "vantuh.speed",
+    "name": "Tokens per second",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Shows the output speed of a conversation's last answer in the composer's footer: 42 tok/s.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/speed",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/speed",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/speed); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "nmilian.tps",
     "name": "TPS",
     "scope": "pi-roam",
@@ -4156,6 +6816,20 @@
     "author_github": "https://github.com/nelsonmilian",
     "verified_source": "GitHub plugin.json manifest nelsonmilian/pi-tps/plugin.json (branch main); checked 2026-12-22",
     "notes": "v0.1.0. Live tokens/s in the composer footer while streaming and when idle, with a popover of output, duration and TTFT details."
+  },
+  {
+    "id": "crpier.turnstats",
+    "name": "Turn stats",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Show elapsed time, generated tokens, model speed, and estimated cost at the end of each agent turn.",
+    "repo_url": "https://github.com/crpier/pi-roam-plugins/tree/main/turn-stats",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/turn-stats\"  # from clone",
+    "author_name": "Cristian Piersinaru",
+    "author_github": "https://github.com/crpier",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/crpier/pi-roam-plugins/tree/main/turn-stats); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "local.usage",
@@ -4186,6 +6860,20 @@
     "notes": "v0.0.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "rcarmo.usage",
+    "name": "Usage",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Local 30-day token and cost ledger, prompt-cache re-bill diagnostics, and Usage charts pane for Pi Roam.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/usage",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/usage); checked 2026-12-24",
+    "notes": "v0.1.2. Verified community Pi Roam plugin."
+  },
+  {
     "id": "sagmans.usage",
     "name": "Usage",
     "scope": "pi-roam",
@@ -4198,6 +6886,34 @@
     "author_github": "https://github.com/sagmans",
     "verified_source": "GitHub plugin.json manifest (https://github.com/sagmans/pi-roam-usage); checked 2026-12-23",
     "notes": "v0.3.1. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "m.usage",
+    "name": "Usage limits",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "An app showing how much of each connected subscription's limits is used and when each limit resets, for the owner of this Pi.",
+    "repo_url": "https://github.com/maurimura/pi-roam-extras/tree/main/plugins/usage",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/maurimura/pi-roam-extras",
+    "author_name": "maurimura",
+    "author_github": "https://github.com/maurimura",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/maurimura/pi-roam-extras/tree/main/plugins/usage); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "vantuh.limits",
+    "name": "Usage limits",
+    "scope": "pi-roam",
+    "category": "Observability & Usage",
+    "description": "Shows the providers' limits as rings at the foot of the sidebar, or as a meter in the composer's footer with every provider in a popover: Anthropic, OpenCode Go and Kiro, from this machine's pi and Kiro sign-ins.",
+    "repo_url": "https://github.com/vantuh/pi-roam-plugins/tree/main/limits",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/limits",
+    "author_name": "Ivan",
+    "author_github": "https://github.com/vantuh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/limits); checked 2026-12-24",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
     "id": "musey.monitor",
@@ -4240,6 +6956,20 @@
     "author_github": "https://github.com/henn1001",
     "verified_source": "GitHub plugin.json manifest henn1001/pi-roam-stuff/packages/app-launcher/plugin.json (branch master); checked 2026-12-22",
     "notes": "v0.1.0. Opens the session folder in a configured app on the Pi host; part of henn1001/pi-roam-stuff."
+  },
+  {
+    "id": "kthkuang.delegates",
+    "name": "Delegates",
+    "scope": "pi-roam",
+    "category": "Remote Access & Host Utilities",
+    "description": "Lets agents outside this Pi run its projects and sessions over MCP, each as a person of its own with the role you give it.",
+    "repo_url": "https://github.com/KthKuang/pi-roam-delegates",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/KthKuang/pi-roam-delegates",
+    "author_name": "Kth",
+    "author_github": "https://github.com/KthKuang",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/KthKuang/pi-roam-delegates); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
   },
   {
     "id": "executor",
@@ -4312,6 +7042,20 @@
     "notes": "v0.3.0. Server-side plugin for the Pi Roam iOS/Android client (ram4-dev/pi-roam-mobile): lets the mobile app read/write sessions and pushes a notification when an agent answers or fails; requires the companion mobile app from the same repo."
   },
   {
+    "id": "rcarmo.notify",
+    "name": "Notify",
+    "scope": "pi-roam",
+    "category": "Remote Access & Host Utilities",
+    "description": "Pushover and HTTPS Web Push / webhook operator alerts with pi.secrets vault sealing, optional model summarizer, session triggers, and quiet-hour suppression.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/notify",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/notify); checked 2026-12-24",
+    "notes": "v0.4.1. Verified community Pi Roam plugin."
+  },
+  {
     "id": "montimage.own-server",
     "name": "Own server",
     "scope": "pi-roam",
@@ -4326,6 +7070,20 @@
     "notes": "v0.3.0. From luongnv89/pi-roam-plugins, which installs both Own server and Statusline; disable either on the Plugins page; uses Tailscale or an SSH tunnel and needs no Radius; plugin IDs use the montimage.* namespace."
   },
   {
+    "id": "edikabe.pangolin",
+    "name": "Pangolin",
+    "scope": "pi-roam",
+    "category": "Remote Access & Host Utilities",
+    "description": "Inventaire, création privée, modification et suppression de ressources Pangolin.",
+    "repo_url": "https://github.com/edikabe/pi-roam-pangolin",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/edikabe/pi-roam-pangolin",
+    "author_name": "Edikabe",
+    "author_github": "https://github.com/edikabe",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/edikabe/pi-roam-pangolin); checked 2026-12-24",
+    "notes": "v0.2.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "rolandk.notifications",
     "name": "Pi Notifications",
     "scope": "pi-roam",
@@ -4338,6 +7096,34 @@
     "author_github": "https://github.com/rolandkakonyi",
     "verified_source": "GitHub plugin.json manifest rolandkakonyi/pi-roam-notifications/plugin/plugin.json (branch main); checked 2026-12-22; X handle linked from GitHub profile (",
     "notes": "v0.1.0. Native macOS notifications for new Pi Roam Inbox requests; clicking opens the exact request in the desktop app. Run ./macos/install.sh to build the helper app, then add the /plugin folder (not repo root)."
+  },
+  {
+    "id": "purplemyst.mcp",
+    "name": "Pi Roam MCP Server",
+    "scope": "pi-roam",
+    "category": "Remote Access & Host Utilities",
+    "description": "Connect MCP clients to Pi Roam as separate people. Manage workspaces and sessions, collaborate and follow updates.",
+    "repo_url": "https://github.com/PurpleMyst/pi-roam-mcp-server",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/PurpleMyst/pi-roam-mcp-server",
+    "author_name": "Nicolò Francesco Maria Spingola",
+    "author_github": "https://github.com/PurpleMyst",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/PurpleMyst/pi-roam-mcp-server); checked 2026-12-24",
+    "notes": "v0.3.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "aisroilov.switchboard",
+    "name": "Pi Switchboard",
+    "scope": "pi-roam",
+    "category": "Remote Access & Host Utilities",
+    "description": "Open remote Pis from the Pi switcher of the Mac app.",
+    "repo_url": "https://github.com/IsroilovA/pi-switchboard",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/IsroilovA/pi-switchboard",
+    "author_name": "Alisher Isroilov",
+    "author_github": "https://github.com/IsroilovA",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/IsroilovA/pi-switchboard); checked 2026-12-24",
+    "notes": "v0.1.1. Verified community Pi Roam plugin."
   },
   {
     "id": "pifi.sessions",
@@ -4436,6 +7222,20 @@
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/roam-api/plugin.json (branch main); checked 2026-12-23",
     "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+  },
+  {
+    "id": "enkelm.tailnet",
+    "name": "Tailnet",
+    "scope": "pi-roam",
+    "category": "Remote Access & Host Utilities",
+    "description": "Dedicated embedded Tailscale (tsnet) node, HTTPS proxy, Tailnet SSO, sibling Pi discovery, and port forwards for Pi Roam.",
+    "repo_url": "https://github.com/enkelm/pi-roam-tailnet",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/enkelm/pi-roam-tailnet",
+    "author_name": "Enkel Murati",
+    "author_github": "https://github.com/enkelm",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/enkelm/pi-roam-tailnet); checked 2026-12-24",
+    "notes": "v0.1.1. Verified community Pi Roam plugin."
   },
   {
     "id": "itsaxon.tailscale",
