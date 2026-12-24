@@ -4,7 +4,7 @@ A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Eare
 
 Last verified: **2026-12-23** (UTC).
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (321 community Pi Roam plugins across 193 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (322 community Pi Roam plugins across 194 public repositories and packages)
 
 ## Contents
 
@@ -52,7 +52,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-321 verified community plugins across 193 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+322 verified community plugins across 194 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 ### Approvals, Secrets & Sign-in
 
@@ -249,7 +249,7 @@ _24 plugins_
 
 ### Messaging & Collaboration
 
-_17 plugins_
+_18 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -263,6 +263,7 @@ _17 plugins_
 | **[phux mail](https://github.com/no-phux/phux/tree/main/integrations/pi-roam)** `phux.mail`<br>v0 | Gives the sessions you choose a phux address, so agents in phux and in Pi can message each other. Off everywhere until you add one. | [no-phux](https://github.com/no-phux) | `pi-roam plugin install ./integrations/pi-roam  # from phux checkout` | [GitHub](https://github.com/no-phux/phux/tree/main/integrations/pi-roam) · [Demo](https://phux.sh) |
 | **[Pi Telegram](https://github.com/forge-z/pi-roam-apps/tree/main/plugins/telegram)** `forge.telegram`<br>v0 | Continue an existing Pi Roam session from an allowlisted Telegram private chat. | [forge-z](https://github.com/forge-z) | `pi-roam plugin install ./plugins/telegram  # from checkout` | [GitHub](https://github.com/forge-z/pi-roam-apps/tree/main/plugins/telegram) |
 | **[pi-member-frame](https://github.com/cad0p/pi-member-frame)** `pc.memberframe`<br>v0 | Frames each member's message with its authenticated sender and names the shared space's members in the system prompt. | [Pier Carlo Cadoppi](https://github.com/cad0p) | `pi-roam plugin install git:github.com/cad0p/pi-member-frame` | [GitHub](https://github.com/cad0p/pi-member-frame) |
+| **[Questions](https://github.com/sudoish/pi-ask)** `sudoish.ask`<br>v0.1.0 | Agents ask their questions as a card in the chat: pick one, pick several, yes or no, or a written answer, one after another, with the agent's recommendation marked. | [Thiago Pacheco](https://github.com/sudoish) | `pi-roam plugin install git:github.com/sudoish/pi-ask` | [GitHub](https://github.com/sudoish/pi-ask) |
 | **[Roam Ask](https://github.com/haytham818/pi-roam-plugins/tree/master/packages/roam-ask)** `roam.ask`<br>v0.1.0 | Ask people in a session one or more questions at once: written answers, a single choice or several, each with an optional own answer. The tool waits for the answers and returns them to the agent. Requires pi.things, pi.transcript, pi.sessions. | [haytham](https://github.com/haytham818) | `pi-roam plugin install git:github.com/haytham818/pi-roam-plugins` | [GitHub](https://github.com/haytham818/pi-roam-plugins/tree/master/packages/roam-ask) |
 | **[Share conversation](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/share)** `narumiruna.share`<br>v0 | Preview selected messages and publish a conversation snapshot with Pi CLI's /share via Radius or a secret GitHub Gist. | [narumiruna](https://github.com/narumiruna) | `pi-roam plugin install ./packages/share  # from repo root after npm ci` | [GitHub](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/share) |
 | **[Slack and Gmail](https://github.com/PepijnSenders/pi-roam-plugins/tree/main/connectors)** `atlas.connectors`<br>v0 | Slack's and Google's own MCP servers for the agents, signed in with the owner's own Slack app and Google client: read only by default, and anything that sends or changes waits for a person's yes. | [Pepijn Senders](https://github.com/PepijnSenders) | `pi-roam plugin install git:github.com/PepijnSenders/pi-roam-plugins@v0.5.0 --yes` | [GitHub](https://github.com/PepijnSenders/pi-roam-plugins/tree/main/connectors) |
