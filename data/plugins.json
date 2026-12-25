@@ -60,14 +60,14 @@
     "name": "Guardrails",
     "scope": "pi-roam",
     "category": "Approvals, Secrets & Sign-in",
-    "description": "Allow, deny or ask before tool calls with per-thread rules and policies a parent can lock for workers.",
+    "description": "Opt into per-thread rules that allow, deny or ask before tool calls. A parent can lock policies for workers.",
     "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/guardrails",
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
-    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/guardrails/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/guardrails/plugin.json (branch main); checked 2026-12-25",
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. Plugin enabled by default; rules are inactive until enabled or imposed by a parent. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "jalco.guardrails",
@@ -522,13 +522,13 @@
     "name": "ACP Agents",
     "scope": "pi-roam",
     "category": "Models & Providers",
-    "description": "Run Antigravity or Mistral Vibe sessions through ACP. Install and sign in to the corresponding CLI on the host.",
+    "description": "Run Antigravity or Mistral Vibe sessions through ACP. Install and authenticate the host CLI. Antigravity access is restricted to the provider owner and their private sessions.",
     "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/acp",
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
-    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/acp/plugin.json (branch main); checked 2026-12-23",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/acp/plugin.json (branch main); checked 2026-12-25",
     "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
@@ -2040,8 +2040,8 @@
     "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
-    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/auto-continue/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/auto-continue/plugin.json (branch main); checked 2026-12-25",
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. Plugin enabled by default; retries and continuation require per-thread opt-in. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "jl.autocompact",
@@ -2916,14 +2916,14 @@
     "name": "Swarm",
     "scope": "pi-roam",
     "category": "Multi-Agent, Workflows & Skills",
-    "description": "Give a lead agent parallel workers with separate models, tool permissions and workspaces. Requires Ascend.",
+    "description": "Coordinate independent worker threads with a Pi or ACP lead in Swarm Spaces. Requires Ascend and model access. Optional InstaBox VMs can incur charges.",
     "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/swarm",
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
-    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/swarm/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/swarm/plugin.json (branch main); checked 2026-12-25",
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0. Spaces supports up to 15 concurrent managed workers per person across spaces. VM development requires owner authorization, InstaBox Fleet and a native Pi builder. Classic Swarm remains available."
   },
   {
     "id": "pc.systemprompt",
