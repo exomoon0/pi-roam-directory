@@ -67,7 +67,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/guardrails/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "jalco.guardrails",
@@ -403,7 +403,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/instabox-ui/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "fleet.instabox",
@@ -417,7 +417,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/fleet-instabox/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "maxdubrinsky.openshell",
@@ -529,7 +529,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/acp/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "geminixiang.acp",
@@ -963,7 +963,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/composer/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "local.model-order",
@@ -1229,7 +1229,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/checkpoints/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "chocopi.roam",
@@ -1482,6 +1482,20 @@
     "author_github": "https://github.com/ram4-dev",
     "verified_source": "GitHub plugin.json manifest (https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-github-prs); checked 2026-12-24",
     "notes": "v0.4.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "github",
+    "name": "GitHub repositories",
+    "scope": "pi-roam",
+    "category": "Git, Code & Developer Tools",
+    "description": "Find GitHub repositories and insert references through Context Hub. Owner only; requires opt-in and a signed-in gh CLI on the host.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/github",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/github/plugin.json (branch main); checked 2026-12-24",
+    "notes": "v0.1.0. Install the repository once and manage plugins individually."
   },
   {
     "id": "howaboua.github-watch",
@@ -2027,7 +2041,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/auto-continue/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "jl.autocompact",
@@ -2254,6 +2268,20 @@
     "notes": "v0.7.0. Folds old tool output out of model requests without changing the transcript; from IliaFF personal plugin monorepo."
   },
   {
+    "id": "context-hub",
+    "name": "Context Hub",
+    "scope": "pi-roam",
+    "category": "Context & Session Tools",
+    "description": "Search projects, sessions and other plugin sources with @ Context. Preview and insert references into Pi or ACP drafts without sending them.",
+    "repo_url": "https://github.com/thelaggingway/pi-roam-plugins/tree/main/context-hub",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins",
+    "author_name": "Yash Jain",
+    "author_github": "https://github.com/thelaggingway",
+    "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/context-hub/plugin.json (branch main); checked 2026-12-24",
+    "notes": "v0.1.0. Install the repository once and manage plugins individually."
+  },
+  {
     "id": "socaseinpoint.context-reminder",
     "name": "Context Reminder",
     "scope": "pi-roam",
@@ -2335,7 +2363,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/council/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. Off by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. Off by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "skeltavik.context",
@@ -2895,7 +2923,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/swarm/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "pc.systemprompt",
@@ -3007,7 +3035,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/ascend/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "david.auto-title",
@@ -3063,7 +3091,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/canvas/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. Off by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. Off by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "jalco.command",
@@ -3161,7 +3189,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/feed/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "vantuh.finished",
@@ -3651,7 +3679,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/amp/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. Off by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. Off by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "howaboua.ask",
@@ -3735,7 +3763,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/capy/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. Off by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. Off by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "howaboua.comms",
@@ -4701,7 +4729,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/vision/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "atlas.voice",
@@ -4827,7 +4855,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/automations/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "ram4.automations",
@@ -6689,7 +6717,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/stats/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "souliane.status",
@@ -7011,7 +7039,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/executor/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "hyp.fleet",
@@ -7249,7 +7277,7 @@
     "author_name": "Yash Jain",
     "author_github": "https://github.com/thelaggingway",
     "verified_source": "GitHub plugin.json manifest thelaggingway/pi-roam-plugins/roam-api/plugin.json (branch main); checked 2026-12-23",
-    "notes": "v0.1.0. Install the repository once for all 19 plugins. On by default. Tested with Pi Roam 1.10.0."
+    "notes": "v0.1.0. Install the repository once and manage plugins individually. On by default. Tested with Pi Roam 1.10.0."
   },
   {
     "id": "enkelm.tailnet",

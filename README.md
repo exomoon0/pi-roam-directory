@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (524 community Pi Roam plugins across 279 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (527 community Pi Roam plugins across 280 public repositories and packages)
 
 ## Contents
 
@@ -50,7 +50,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-524 verified community plugins across 279 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+527 verified community plugins across 280 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 ### Approvals, Secrets & Sign-in
 
@@ -158,7 +158,7 @@ _46 plugins_
 
 ### Git, Code & Developer Tools
 
-_57 plugins_
+_58 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -185,6 +185,7 @@ _57 plugins_
 | **[GitHub](https://github.com/luongnv89/pi-roam-plugins/tree/main/plugins/github)** `luongnv89.github`<br>v0.4.1 | The open pull requests and issues of a session's repository, from GitHub or GitLab, in a side view: resolve and review them with a new session, merge and close them. | [Luong NGUYEN](https://github.com/luongnv89) | `pi-roam plugin install git:github.com/luongnv89/pi-roam-plugins` | [GitHub](https://github.com/luongnv89/pi-roam-plugins/tree/main/plugins/github) |
 | **[GitHub](https://github.com/PriNova)** `prinova.github`<br>v1.1.1 | GitHub repository tools: read files, list directories, search code, glob files, list repositories and search commits. | PriNova \ | `[PriNova/pi-github-tools](https://github.com/PriNova/pi-github-tools)` | [GitHub](https://github.com/PriNova) |
 | **[GitHub PRs](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-github-prs)** `ram4.github-prs`<br>v0.4.0 | Open GitHub pull requests from Pi Roam conversations, inspect CI and diffs, review and merge them, and let agents review too. | [Ramiro Carnicer Souble](https://github.com/ram4-dev) | `pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins` | [GitHub](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-github-prs) |
+| **[GitHub repositories](https://github.com/thelaggingway/pi-roam-plugins/tree/main/github)** `github`<br>v0.1.0 | Find GitHub repositories and insert references through Context Hub. Owner only; requires opt-in and a signed-in gh CLI on the host. | [Yash Jain](https://github.com/thelaggingway) | `pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins` | [GitHub](https://github.com/thelaggingway/pi-roam-plugins/tree/main/github) |
 | **[GitHub Watch](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/github-watch)** `howaboua.github-watch`<br>v0.1.0 | Persistent GitHub watches on the conversation's machine. | [Howaboua](https://github.com/IgorWarzocha) | `pi-roam plugin install npm:@howaboua/pi-roam-github-watch` | [GitHub](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/github-watch) |
 | **[Heavy lane](https://github.com/minhtri2710/lane-roam)** `beowulf.lane`<br>v0.1.0 | One heavy command at a time per machine: agents run test suites and builds through it, the others wait in line, and people see who runs and who waits. | [Trần Minh Trí](https://github.com/minhtri2710) | `pi-roam plugin install git:github.com/minhtri2710/lane-roam` | [GitHub](https://github.com/minhtri2710/lane-roam) |
 | **[Herdr](https://github.com/mz2/pi-herdr)** `mz2.herdr`<br>v0.1.0 | Follow selected Herdr workspaces together, with opt-in terminal previews. | [Matias Piipari](https://github.com/mz2) | `pi-roam plugin install git:github.com/mz2/pi-herdr` | [GitHub](https://github.com/mz2/pi-herdr) |
@@ -222,7 +223,7 @@ _57 plugins_
 
 ### Context & Session Tools
 
-_74 plugins_
+_75 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -247,6 +248,7 @@ _74 plugins_
 | **[Context breakdown](https://github.com/vantuh/pi-roam-plugins/tree/main/context)** `vantuh.context`<br>v0.1.0 | Replaces the composer's context figure with one whose popover shows what the context holds: the model, how full the window is, and each system prompt section and tool with its size. | [Ivan](https://github.com/vantuh) | `pi-roam plugin install <checkout>/context` | [GitHub](https://github.com/vantuh/pi-roam-plugins/tree/main/context) |
 | **[Context control](https://github.com/e4779/pi-etc/tree/main/packages/pi-roam-context-control)** `e4779.context-control`<br>v0.1.0 | Shows the model its own context usage and lets it curate its requests. | [Nick Ermakov](https://github.com/e4779) | `pi-roam plugin install <checkout>/packages/pi-roam-context-control` | [GitHub](https://github.com/e4779/pi-etc/tree/main/packages/pi-roam-context-control) |
 | **[Context Fold](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/context-fold)** `local.contextfold`<br>v0.7.0 | Fold old tool output out of model requests without changing the transcript. | [IliaFF](https://github.com/IliaFF) | `pi-roam plugin install ./plugins/context-fold  # from checkout of IliaFF/my_pi_roam` | [GitHub](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/context-fold) |
+| **[Context Hub](https://github.com/thelaggingway/pi-roam-plugins/tree/main/context-hub)** `context-hub`<br>v0.1.0 | Search projects, sessions and other plugin sources with @ Context. Preview and insert references into Pi or ACP drafts without sending them. | [Yash Jain](https://github.com/thelaggingway) | `pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins` | [GitHub](https://github.com/thelaggingway/pi-roam-plugins/tree/main/context-hub) |
 | **[Context Reminder](https://github.com/socaseinpoint/pi-roam-context-reminder)** `socaseinpoint.context-reminder`<br>v0.3.0 | Asks agents, and subagents you forgot about, to wrap up instead of growing their context forever. You set when. | [Grigorii S.](https://github.com/socaseinpoint) | `pi-roam plugin install git:github.com/socaseinpoint/pi-roam-context-reminder` | [GitHub](https://github.com/socaseinpoint/pi-roam-context-reminder) |
 | **[continuo](https://github.com/giuseppeg/pi-continuo/tree/main/plugins/core)** `continuo.core`<br>v0.1.0 | One main chat that never ends, a main per project, and threads that do the long work and report back. | [Giuseppe](https://github.com/giuseppeg) | `pi-roam plugin install git:github.com/giuseppeg/pi-continuo` | [GitHub](https://github.com/giuseppeg/pi-continuo/tree/main/plugins/core) |
 | **[continuo comments](https://github.com/giuseppeg/pi-continuo/tree/main/plugins/comments)** `continuo.comments`<br>v0.1.0 | Select words in an answer and comment on them: the comment waits in the message field, under its quote. | [Giuseppe](https://github.com/giuseppeg) | `pi-roam plugin install git:github.com/giuseppeg/pi-continuo` | [GitHub](https://github.com/giuseppeg/pi-continuo/tree/main/plugins/comments) |
