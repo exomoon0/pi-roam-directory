@@ -3528,6 +3528,20 @@
     "notes": "v0.5.1. Sidebar grouping sessions into Inbox, Working, Snoozed, Settled and Archived, modeled after T3 Code; PR titles/states use gh.com/badlogicgames/status/2135295722731778533; 32 stars at check time."
   },
   {
+    "id": "nwyin.tiles",
+    "name": "Tiles",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Several chats side by side, with documents, widgets, diffs and terminals in tiles between them. Made for wide screens.",
+    "repo_url": "https://github.com/nwyin/pi-roam-tiles",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/nwyin/pi-roam-tiles",
+    "author_name": "nwyin",
+    "author_github": "https://github.com/nwyin",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/nwyin/pi-roam-tiles); submitted by its maintainer 2026-12-25",
+    "notes": "v0.1.0. Pi Roam 1.10 or newer. Layout engine ported from Tiled Sessions for Hermes Desktop (MIT)."
+  },
+  {
     "id": "crpier.turnbell",
     "name": "Turn bell",
     "scope": "pi-roam",

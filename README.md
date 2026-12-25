@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (523 community Pi Roam plugins across 278 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (524 community Pi Roam plugins across 279 public repositories and packages)
 
 ## Contents
 
@@ -50,7 +50,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-523 verified community plugins across 278 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+524 verified community plugins across 279 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 ### Approvals, Secrets & Sign-in
 
@@ -303,7 +303,7 @@ _74 plugins_
 
 ### Session Sidebar & Organization
 
-_44 plugins_
+_45 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -345,6 +345,7 @@ _44 plugins_
 | **[Tasks](https://github.com/Soleone/pi-roam-tasks)** `soleone.tasks`<br>v0.2.9 | Show the current project's Tasks category and bring a task into the session draft. | [Dennis Theisen](https://github.com/Soleone) | `pi-roam plugin install git:github.com/Soleone/pi-roam-tasks@v0.2.9` | [GitHub](https://github.com/Soleone/pi-roam-tasks) |
 | **[Threads](https://github.com/crpier/pi-roam-plugins/tree/main/threads)** `crpier.threads`<br>v0.5.1 | A sidebar that groups sessions into Inbox, Working, Snoozed and Settled. | [Cristian Piersinaru](https://github.com/crpier) | `pi-roam plugin install "$PWD/threads"  # from clone` | [GitHub](https://github.com/crpier/pi-roam-plugins/tree/main/threads) |
 | **[Threads](https://github.com/dbachelder/pi-roam-threads)** `dbachelder.threads`<br>v0.5.1 | A sidebar that groups sessions into Inbox, Working, Snoozed, Settled and Archived. | [Dan Bachelder](https://github.com/dbachelder) | `pi-roam plugin install npm:@dbachelder/pi-roam-threads` | [GitHub](https://github.com/dbachelder/pi-roam-threads) |
+| **[Tiles](https://github.com/nwyin/pi-roam-tiles)** `nwyin.tiles`<br>v0.1.0 | Several chats side by side, with documents, widgets, diffs and terminals in tiles between them. Made for wide screens. | [nwyin](https://github.com/nwyin) | `pi-roam plugin install git:github.com/nwyin/pi-roam-tiles` | [GitHub](https://github.com/nwyin/pi-roam-tiles) |
 | **[Turn bell](https://github.com/crpier/pi-roam-plugins/tree/main/turn-bell)** `crpier.turnbell`<br>v0.1.0 | Opt-in desktop notifications when recent sessions finish answering while Roam is in the background. | [Cristian Piersinaru](https://github.com/crpier) | `pi-roam plugin install "$PWD/turn-bell"  # from clone` | [GitHub](https://github.com/crpier/pi-roam-plugins/tree/main/turn-bell) |
 | **[Unread highlight](https://github.com/Cyber3x/pi-roam-unread-highlight)** `cyber3x.unread-highlight`<br>v1.1.0 | Highlights sessions with an answer you haven't read in the sidebar, and folded projects with one inside. Choose the background, pulse, text color, bold name and blue dot in Your settings, Preferences. Requires pi.coding, pi.preferences, pi.sessions. | [Neven Lukić](https://github.com/Cyber3x) | `pi-roam plugin install git:github.com/Cyber3x/pi-roam-unread-highlight@main` | [GitHub](https://github.com/Cyber3x/pi-roam-unread-highlight) |
 | **[Working sessions](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-working-sessions)** `r4code.working-sessions`<br>v0.1.1 | A collapsible, live list of working sessions in the Coding sidebar. | [Ramiro Carnicer Souble](https://github.com/ram4-dev) | `pi-roam plugin install git:github.com/ram4-dev/rstack-pi-roam-plugins` | [GitHub](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-working-sessions) |
