@@ -3539,7 +3539,7 @@
     "author_name": "nwyin",
     "author_github": "https://github.com/nwyin",
     "verified_source": "GitHub plugin.json manifest (https://github.com/nwyin/pi-roam-tiles); submitted by its maintainer 2026-12-25",
-    "notes": "v0.1.0. Pi Roam 1.10 or newer. Layout engine ported from Tiled Sessions for Hermes Desktop (MIT)."
+    "notes": "v0.2.0. Pi Roam 1.10 or newer. Layout engine ported from Tiled Sessions for Hermes Desktop (MIT)."
   },
   {
     "id": "crpier.turnbell",
