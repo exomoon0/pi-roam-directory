@@ -4274,14 +4274,14 @@
     "name": "Marketplace",
     "scope": "pi-roam",
     "category": "Search, Web & Browsing",
-    "description": "Browse, search, and one-click install community Pi Roam plugins from this directory, inside Pi Roam. Cards show version, category, author and installed state; catalog refreshes every 12 hours.",
+    "description": "Browse, search, and one-click install community Pi Roam plugins from this directory, inside Pi Roam. Preview-image cards show version, category, author and installed state, with author filtering, new-arrival and update badges, collections with install-all, a publish-your-plugin submission helper, and install-profile export/import; catalog refreshes every 12 hours.",
     "repo_url": "https://github.com/followdeKlerk/pi-roam-marketplace",
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/followdeKlerk/pi-roam-marketplace",
     "author_name": "Nathan de Klerk",
     "author_github": "https://github.com/followdeKlerk",
-    "verified_source": "GitHub plugin.json manifest followdeKlerk/pi-roam-marketplace/plugin.json (branch main); checked 2026-12-24",
-    "notes": "v0.3.0. Catalog is this directory's data/plugins.json; installing runs pi-roam plugin install on the host, monorepos cloned under ~/.local/share/pi/marketplace-clones. Requires Pi Roam 1.11.0+."
+    "verified_source": "GitHub plugin.json manifest followdeKlerk/pi-roam-marketplace/plugin.json (branch main); checked 2026-12-25",
+    "notes": "v0.6.0. Catalog is this directory's data/plugins.json; installing runs pi-roam plugin install on the host, monorepos cloned under ~/.local/share/pi/marketplace-clones. Publish helper generates the directory entry and a pre-filled issue, it does not open a PR directly. Requires Pi Roam 1.11.0+."
   },
   {
     "id": "toure.on0ma",
