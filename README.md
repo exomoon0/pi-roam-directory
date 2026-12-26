@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (527 community Pi Roam plugins across 280 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (528 community Pi Roam plugins across 281 public repositories and packages)
 
 ## Contents
 
@@ -52,7 +52,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-527 verified community plugins across 280 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+528 verified community plugins across 281 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 ### Approvals, Secrets & Sign-in
 
@@ -107,7 +107,7 @@ _19 plugins_
 
 ### Models & Providers
 
-_46 plugins_
+_47 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -156,6 +156,7 @@ _46 plugins_
 | **[QwenWork Connect](https://github.com/M12REDX/pi-qwenwork-connect)** `qwenwork.connect`<br>v0.1.0 | 千问办公（QwenWork）模型提供方：国内版与国际版，浏览器/PAT 登录、动态模型目录、多协议直连、账号额度与身份切换。 | [Jerry Kong](https://github.com/M12REDX) | `pi-roam plugin install git:github.com/M12REDX/pi-qwenwork-connect` | [GitHub](https://github.com/M12REDX/pi-qwenwork-connect) |
 | **[Requesty](https://github.com/narkaTee/pi-roam-requesty)** `narka.requesty`<br>v0.1.0 | A Requesty model provider for Pi Roam. | [Jan Ullrich](https://github.com/narkaTee) | `pi-roam plugin install git:github.com/narkaTee/pi-roam-requesty` | [GitHub](https://github.com/narkaTee/pi-roam-requesty) |
 | **[Retry when the server says](https://github.com/cad0p/pi-config/tree/main/packages/retry-hint)** `pc.retryhint`<br>v0.1.1 | A failed request is sent again when the wait the server asked for is over, as in the pi CLI. | [Pier Carlo Cadoppi](https://github.com/cad0p) | `pi-roam plugin install <checkout>/packages/retry-hint` | [GitHub](https://github.com/cad0p/pi-config/tree/main/packages/retry-hint) |
+| **[Venice AI](https://github.com/ar-jan/pi-venice/tree/main/roam)** `pi-venice`<br>v0.2.0 | Venice AI model provider with a live catalog of chat, image, and decision models, custom gateway support, and web search, page scraping, and image generation tools. | [Arjan Mossel](https://github.com/ar-jan) | `pi-roam plugin install git:github.com/ar-jan/pi-venice` | [GitHub](https://github.com/ar-jan/pi-venice/tree/main/roam) |
 | **[WorkBuddy AI](https://github.com/lutfi238/pi-workbuddy/tree/main/roam)** `lutfi238.workbuddy`<br>v0.2.8 | Experimental native WorkBuddy AI model provider with browser sign-in and live catalog discovery. | [lutfi238](https://github.com/lutfi238) | `pi-roam plugin install <checkout>/roam` | [GitHub](https://github.com/lutfi238/pi-workbuddy/tree/main/roam) |
 
 ### Git, PRs & Code Review

@@ -1148,6 +1148,20 @@
     "notes": "v0.1.1. Verified community Pi Roam plugin."
   },
   {
+    "id": "pi-venice",
+    "name": "Venice AI",
+    "scope": "pi-roam",
+    "category": "Models & Providers",
+    "description": "Venice AI model provider with a live catalog of chat, image, and decision models, custom gateway support, and web search, page scraping, and image generation tools.",
+    "repo_url": "https://github.com/ar-jan/pi-venice/tree/main/roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/ar-jan/pi-venice",
+    "author_name": "Arjan Mossel",
+    "author_github": "https://github.com/ar-jan",
+    "verified_source": "GitHub plugin.json manifest ar-jan/pi-venice/roam/plugin.json (branch main); checked 2026-12-26",
+    "notes": "v0.2.0. Tested with Pi Roam 1.12.0. Requires a Venice AI API key (optional: custom gateway URL)."
+  },
+  {
     "id": "lutfi238.workbuddy",
     "name": "WorkBuddy AI",
     "scope": "pi-roam",
