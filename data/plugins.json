@@ -14078,7 +14078,7 @@
     "repo_url": "https://github.com/a1121611810/pi-roam-skins",
     "demo_url": null,
     "install_cmd": "pi-roam plugin install npm:pi-roam-skins",
-    "author_name": "Lilianda",
+    "author_name": "Goooooooooooooooooooooooooooooooooooooooooooooooooooooooooda",
     "author_github": "https://github.com/a1121611810",
     "verified_source": "npm pi-roam-skins@0.13.0 tarball plugin.json plus @earendil-works/pi-roam/v1 import in plugin.ts, and GitHub plugin.json manifest (https://github.com/a1121611810/pi-roam-skins); checked 2026-12-29",
     "notes": "v0.13.0. Verified community Pi Roam plugin via npm tarball and an isolated Pi Roam 1.12.0 install (plugin loaded). Requires Pi Roam >=1.12.0; npm: sources need a Node distribution that bundles npm."
