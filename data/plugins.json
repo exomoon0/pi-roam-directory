@@ -6034,6 +6034,20 @@
     "notes": "v0.1.0. Requires pi.transcript."
   },
   {
+    "id": "session.outline",
+    "name": "Outline rail",
+    "scope": "pi-roam",
+    "category": "Chat Editing, Branching & Quotes",
+    "description": "One line per message of yours at the edge of the chat: hover or tap to read it, click or tap again to go to it. A dot marks the turns where the agent asked you something.",
+    "repo_url": "https://github.com/kanker2/pi-roam-session-outline",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/kanker2/pi-roam-session-outline",
+    "author_name": "Kevin Oscar Arce Vera",
+    "author_github": "https://github.com/kanker2",
+    "verified_source": "GitHub plugin.json manifest kanker2/pi-roam-session-outline/plugin.json (branch main); checked 2026-12-29",
+    "notes": "v0.3.1. Reduced from the Conversation Navigator of jerrywu001/pi-roam-plugins (MIT). Pi Roam 1.10+. No npm release."
+  },
+  {
     "id": "rolandk.quote",
     "name": "Pi Roam Annotations",
     "scope": "pi-roam",
@@ -6480,6 +6494,20 @@
     "author_github": "https://github.com/thehumanworks",
     "verified_source": "GitHub plugin.json manifest (https://github.com/thehumanworks/tny/tree/main/integrations/roam); checked 2026-12-27",
     "notes": "v0.1.0. Requires pi.harness, pi.transcript."
+  },
+  {
+    "id": "session.tree-side-chat",
+    "name": "Tree side chat",
+    "scope": "pi-roam",
+    "category": "Chat Editing, Branching & Quotes",
+    "description": "Connects Session tree and Side Chat: open a side chat about any entry of the tree, and turn a side chat into a branch.",
+    "repo_url": "https://github.com/kanker2/pi-roam-tree-side-chat",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/kanker2/pi-roam-tree-side-chat",
+    "author_name": "Kevin Oscar Arce Vera",
+    "author_github": "https://github.com/kanker2",
+    "verified_source": "GitHub plugin.json manifest kanker2/pi-roam-tree-side-chat/plugin.json (branch main); checked 2026-12-29",
+    "notes": "v0.3.0. Requires session.tree and session.side-chat. Pi Roam 1.12+. No npm release."
   },
   {
     "id": "tothemoon.ask-turn-away",
