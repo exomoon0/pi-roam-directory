@@ -2,7 +2,7 @@
 
 # Git, PRs & Code Review
 
-_70 plugins_
+_71 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -40,6 +40,7 @@ _70 plugins_
 | **[GitHub Watch](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/github-watch)** `howaboua.github-watch`<br>v0.1.0 | Persistent GitHub watches on the conversation's machine. | [Howaboua](https://github.com/IgorWarzocha) | `pi-roam plugin install npm:@howaboua/pi-roam-github-watch` | [GitHub](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/github-watch) |
 | **[GitLab](https://github.com/oddship/pi-roam-plugins/tree/main/plugins/oddship.gitlab)** `oddship.gitlab`<br>v0.2.0 | Share scoped GitLab operations with people and session agents. | [oddship](https://github.com/oddship) | `pi-roam plugin install "$PWD/plugins/oddship.gitlab"  # from clone` | [GitHub](https://github.com/oddship/pi-roam-plugins/tree/main/plugins/oddship.gitlab) |
 | **[Hunk](https://github.com/modem-dev/pi-roam-hunk)** `modem.hunk`<br>v0.2.0 | Diffs and files in Hunk, in a pane beside the conversation. Requires pi.environments, pi.files, pi.sessions, pi.transcript. | [Modem](https://github.com/modem-dev) | `pi-roam plugin install git:github.com/modem-dev/pi-roam-hunk` | [GitHub](https://github.com/modem-dev/pi-roam-hunk) |
+| **[Image diff](https://github.com/patricktree/pi-roam-imagediff)** `patricktree.imagediff`<br>v0.1.1 | Review changed images in a session's git repository, such as Playwright screenshots. Shows what changed, not what moved: adding something to a page doesn't mark everything below it. Side by side, swipe, onion skin, blink and diff views; accept, revert and commit images, or send a comment on a part of an image to the agent. | [Patrick Kerschbaum](https://github.com/patricktree) | `pi-roam plugin install git:github.com/patricktree/pi-roam-imagediff` | [GitHub](https://github.com/patricktree/pi-roam-imagediff) |
 | **[JJ](https://github.com/Narwhai/pi-roam-jj)** `roman.jj`<br>v0.1.0 | A session's Jujutsu repository beside Chat: the commit graph, diffs, and the everyday operations (describe, new, edit, move, squash, abandon, bookmarks, pull, push, undo). Requires pi.environments, pi.files, pi.harness, pi.sessions, pi.transcript. | [Roman Soriano](https://github.com/Narwhai) | `pi-roam plugin install "$PWD"  # from a clone` | [GitHub](https://github.com/Narwhai/pi-roam-jj) |
 | **[Jujutsu](https://github.com/hawkrives/pi-plugins/tree/main/jj)** `natsume.jj`<br>v0.1.0 | Jujutsu (jj) repositories in the Changes tab: the commits from trunk() to the working copy, and their diffs. | [hawkrives](https://github.com/hawkrives) | `pi-roam plugin install "$PWD/jj"  # from clone` | [GitHub](https://github.com/hawkrives/pi-plugins/tree/main/jj) |
 | **[Machine Sync](https://github.com/narkaTee/pi-roam-machine-sync)** `narkatee.pi-roam-machine-sync`<br>v0.1.0 | Move committed Git changes between Pi Roam machines without a Git hosting service. | [narkaTee](https://github.com/narkaTee) | `pi-roam plugin install git:github.com/narkaTee/pi-roam-machine-sync` | [GitHub](https://github.com/narkaTee/pi-roam-machine-sync) |

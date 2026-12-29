@@ -3248,6 +3248,20 @@
     "notes": "v0.2.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "patricktree.imagediff",
+    "name": "Image diff",
+    "scope": "pi-roam",
+    "category": "Git, PRs & Code Review",
+    "description": "Review changed images in a session's git repository, such as Playwright screenshots. Shows what changed, not what moved: adding something to a page doesn't mark everything below it. Side by side, swipe, onion skin, blink and diff views; accept, revert and commit images, or send a comment on a part of an image to the agent.",
+    "repo_url": "https://github.com/patricktree/pi-roam-imagediff",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/patricktree/pi-roam-imagediff",
+    "author_name": "Patrick Kerschbaum",
+    "author_github": "https://github.com/patricktree",
+    "verified_source": "GitHub plugin.json manifest patricktree/pi-roam-imagediff/plugin.json (branch main); checked 2026-12-29",
+    "notes": "v0.1.1. Pi Roam 1.12+. Needs git on the session's machine."
+  },
+  {
     "id": "roman.jj",
     "name": "JJ",
     "scope": "pi-roam",
