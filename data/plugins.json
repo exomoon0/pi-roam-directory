@@ -7168,6 +7168,20 @@
     "notes": "v0.1.0. Requires pi.sessions, pi.transcript, pi.harness."
   },
   {
+    "id": "benv.projects",
+    "name": "Projects",
+    "scope": "pi-roam",
+    "category": "Multi-Agent, Swarms & Orchestration",
+    "description": "You talk to one agent, and it splits the work into threads that run at the same time. Needs Pi Roam 1.12 or newer, git and npm; gh for pull requests.",
+    "repo_url": "https://github.com/benvinegar/pi-roam-projects",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/benvinegar/pi-roam-projects",
+    "author_name": "Ben Vinegar",
+    "author_github": "https://github.com/benvinegar",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/benvinegar/pi-roam-projects); checked 2026-12-29",
+    "notes": "v0.8.0. MIT. Requires Pi Roam 1.12 or newer, with git and npm on the machine it runs on; pull requests also need gh."
+  },
+  {
     "id": "pasky.quiet-work",
     "name": "Quiet work",
     "scope": "pi-roam",
