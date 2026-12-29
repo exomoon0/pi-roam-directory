@@ -13678,6 +13678,20 @@
     "notes": "v0.2.0. Requires pi.preferences."
   },
   {
+    "id": "gallery.themes",
+    "name": "Gallery Themes",
+    "scope": "pi-roam",
+    "category": "Themes & Appearance",
+    "description": "15 classic themes, public-domain museum art and your own images as backgrounds, VS Code color theme import, live try-on, a palette editor, and new themes that arrive without a plugin update.",
+    "repo_url": "https://github.com/heinz-evil-inc/pi-roam-gallery-themes",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/heinz-evil-inc/pi-roam-gallery-themes@stable",
+    "author_name": "buildinginators",
+    "author_github": "https://github.com/heinz-evil-inc",
+    "verified_source": "plugin.json at the repository root and @earendil-works/pi-roam/v1 imports (https://github.com/heinz-evil-inc/pi-roam-gallery-themes); checked 2026-12-29",
+    "notes": "v1.0.0. Also on npm as pi-roam-gallery-themes. Requires Pi Roam 1.12 or later, pi.chrome, pi.commands, pi.harness and pi.preferences. Reads a list of new themes from GitHub about once a day; a setting turns it off."
+  },
+  {
     "id": "gdezan.gd-ui",
     "name": "gd-ui",
     "scope": "pi-roam",
