@@ -6044,8 +6044,8 @@
     "install_cmd": "pi-roam plugin install git:github.com/kanker2/pi-roam-session-outline",
     "author_name": "Kevin Oscar Arce Vera",
     "author_github": "https://github.com/kanker2",
-    "verified_source": "GitHub plugin.json manifest kanker2/pi-roam-session-outline/plugin.json (branch main); checked 2026-12-29",
-    "notes": "v0.3.1. Reduced from the Conversation Navigator of jerrywu001/pi-roam-plugins (MIT). Pi Roam 1.10+. No npm release."
+    "verified_source": "GitHub plugin.json manifest kanker2/pi-roam-session-outline/plugin.json (branch main); checked 2026-12-30",
+    "notes": "v0.5.0. Reduced from the Conversation Navigator of jerrywu001/pi-roam-plugins (MIT). Pi Roam 1.10+. No npm release."
   },
   {
     "id": "rolandk.quote",
@@ -6506,7 +6506,7 @@
     "install_cmd": "pi-roam plugin install git:github.com/kanker2/pi-roam-tree-side-chat",
     "author_name": "Kevin Oscar Arce Vera",
     "author_github": "https://github.com/kanker2",
-    "verified_source": "GitHub plugin.json manifest kanker2/pi-roam-tree-side-chat/plugin.json (branch main); checked 2026-12-29",
+    "verified_source": "GitHub plugin.json manifest kanker2/pi-roam-tree-side-chat/plugin.json (branch main); checked 2026-12-30",
     "notes": "v0.3.0. Requires session.tree and session.side-chat. Pi Roam 1.12+. No npm release."
   },
   {
