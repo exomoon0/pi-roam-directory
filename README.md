@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (1375 community Pi Roam plugins across 583 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (1915 community Pi Roam plugins across 849 public repositories and packages)
 - Searchable web catalog: [exomoon0.github.io/pi-roam-directory](https://exomoon0.github.io/pi-roam-directory/)
 
 ## Contents
@@ -35,48 +35,42 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-1375 verified community plugins across 583 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+1915 verified community plugins across 849 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 Each category has its own page with the A–Z plugin table:
 
 | Category | Plugins | Browse |
 |---|---:|---|
-| Approvals, Secrets & Sign-in | 56 | [approvals-secrets-and-sign-in.md](categories/approvals-secrets-and-sign-in.md) |
-| Sandboxes & Machines | 38 | [sandboxes-and-machines.md](categories/sandboxes-and-machines.md) |
-| Cloud & Subscription Providers | 54 | [cloud-and-subscription-providers.md](categories/cloud-and-subscription-providers.md) |
-| Local Models, Routers & Model Pickers | 50 | [local-models-routers-and-model-pickers.md](categories/local-models-routers-and-model-pickers.md) |
-| Git, PRs & Code Review | 72 | [git-prs-and-code-review.md](categories/git-prs-and-code-review.md) |
-| Editors, Terminals & Dev Tools | 79 | [editors-terminals-and-dev-tools.md](categories/editors-terminals-and-dev-tools.md) |
-| Context, Compaction & Memory | 53 | [context-compaction-and-memory.md](categories/context-compaction-and-memory.md) |
-| Chat Editing, Branching & Quotes | 72 | [chat-editing-branching-and-quotes.md](categories/chat-editing-branching-and-quotes.md) |
-| Multi-Agent, Swarms & Orchestration | 68 | [multi-agent-swarms-and-orchestration.md](categories/multi-agent-swarms-and-orchestration.md) |
-| Plans, Tasks, Skills & MCP | 49 | [plans-tasks-skills-and-mcp.md](categories/plans-tasks-skills-and-mcp.md) |
-| Session Sidebar, Projects & Naming | 109 | [session-sidebar-projects-and-naming.md](categories/session-sidebar-projects-and-naming.md) |
-| Inbox, Boards & Notifications | 37 | [inbox-boards-and-notifications.md](categories/inbox-boards-and-notifications.md) |
-| Messaging & Collaboration | 64 | [messaging-and-collaboration.md](categories/messaging-and-collaboration.md) |
-| Search, Web & Browsing | 62 | [search-web-and-browsing.md](categories/search-web-and-browsing.md) |
-| Voice, Dictation & Media | 77 | [voice-dictation-and-media.md](categories/voice-dictation-and-media.md) |
-| Automation & Scheduling | 37 | [automation-and-scheduling.md](categories/automation-and-scheduling.md) |
-| Themes & Appearance | 82 | [themes-and-appearance.md](categories/themes-and-appearance.md) |
-| Inline Widgets, Visuals & Canvas | 33 | [inline-widgets-visuals-and-canvas.md](categories/inline-widgets-visuals-and-canvas.md) |
-| UI Layout, Input & Accessibility | 49 | [ui-layout-input-and-accessibility.md](categories/ui-layout-input-and-accessibility.md) |
-| Notes, Learning & Onboarding | 65 | [notes-learning-and-onboarding.md](categories/notes-learning-and-onboarding.md) |
-| Quotas, Limits & Cost | 62 | [quotas-limits-and-cost.md](categories/quotas-limits-and-cost.md) |
-| Telemetry, Speed & Host Monitors | 42 | [telemetry-speed-and-host-monitors.md](categories/telemetry-speed-and-host-monitors.md) |
-| Remote Access & Host Utilities | 58 | [remote-access-and-host-utilities.md](categories/remote-access-and-host-utilities.md) |
-| Fun & Games | 7 | [fun-and-games.md](categories/fun-and-games.md) |
+| Approvals, Secrets & Sign-in | 88 | [approvals-secrets-and-sign-in.md](categories/approvals-secrets-and-sign-in.md) |
+| Sandboxes & Machines | 51 | [sandboxes-and-machines.md](categories/sandboxes-and-machines.md) |
+| Cloud & Subscription Providers | 78 | [cloud-and-subscription-providers.md](categories/cloud-and-subscription-providers.md) |
+| Local Models, Routers & Model Pickers | 58 | [local-models-routers-and-model-pickers.md](categories/local-models-routers-and-model-pickers.md) |
+| Git, PRs & Code Review | 108 | [git-prs-and-code-review.md](categories/git-prs-and-code-review.md) |
+| Editors, Terminals & Dev Tools | 207 | [editors-terminals-and-dev-tools.md](categories/editors-terminals-and-dev-tools.md) |
+| Context, Compaction & Memory | 72 | [context-compaction-and-memory.md](categories/context-compaction-and-memory.md) |
+| Chat Editing, Branching & Quotes | 85 | [chat-editing-branching-and-quotes.md](categories/chat-editing-branching-and-quotes.md) |
+| Multi-Agent, Swarms & Orchestration | 95 | [multi-agent-swarms-and-orchestration.md](categories/multi-agent-swarms-and-orchestration.md) |
+| Plans, Tasks, Skills & MCP | 63 | [plans-tasks-skills-and-mcp.md](categories/plans-tasks-skills-and-mcp.md) |
+| Session Sidebar, Projects & Naming | 126 | [session-sidebar-projects-and-naming.md](categories/session-sidebar-projects-and-naming.md) |
+| Inbox, Boards & Notifications | 58 | [inbox-boards-and-notifications.md](categories/inbox-boards-and-notifications.md) |
+| Messaging & Collaboration | 81 | [messaging-and-collaboration.md](categories/messaging-and-collaboration.md) |
+| Search, Web & Browsing | 78 | [search-web-and-browsing.md](categories/search-web-and-browsing.md) |
+| Voice, Dictation & Media | 97 | [voice-dictation-and-media.md](categories/voice-dictation-and-media.md) |
+| Automation & Scheduling | 52 | [automation-and-scheduling.md](categories/automation-and-scheduling.md) |
+| Themes & Appearance | 106 | [themes-and-appearance.md](categories/themes-and-appearance.md) |
+| Inline Widgets, Visuals & Canvas | 51 | [inline-widgets-visuals-and-canvas.md](categories/inline-widgets-visuals-and-canvas.md) |
+| UI Layout, Input & Accessibility | 53 | [ui-layout-input-and-accessibility.md](categories/ui-layout-input-and-accessibility.md) |
+| Notes, Learning & Onboarding | 72 | [notes-learning-and-onboarding.md](categories/notes-learning-and-onboarding.md) |
+| Quotas, Limits & Cost | 78 | [quotas-limits-and-cost.md](categories/quotas-limits-and-cost.md) |
+| Telemetry, Speed & Host Monitors | 52 | [telemetry-speed-and-host-monitors.md](categories/telemetry-speed-and-host-monitors.md) |
+| Remote Access & Host Utilities | 95 | [remote-access-and-host-utilities.md](categories/remote-access-and-host-utilities.md) |
+| Fun & Games | 11 | [fun-and-games.md](categories/fun-and-games.md) |
 
 ## Requirement notes worth knowing
 
-- **Monorepos and folder installs:** `thelaggingway/pi-roam-plugins`, `PepijnSenders/pi-roam-plugins`, `haytham818/pi-roam-plugins`, `xingkaixin/pi-roam-plugins` and `henn1001/pi-roam-stuff` install as one source and expose several plugins (disable individually under Plugins). `luongnv89/pi-roam-plugins` installs both Own server and Statusline together; `claudejaune/OmaRoam` installs both OmaPixel and OmaThemes. `narumiruna/pi-roam-plugins` is an npm workspace: run `npm ci` at the repo root, then install each `packages/<name>` folder separately (Node.js 26.15.1+). `IliaFF/my_pi_roam`, `Sawyer-Powell/systems`, `forge-z/pi-roam-apps`, `jan-bures/pi-roam-plugins`, `jal-co/pi-radius-experiments`, `thehumanworks/pi-roam-plugins`, `nickolaj-jepsen/agents`, `thurstonsand/ansiblonomicon`, `no-phux/phux`, `justmytwospence/pifi`, `ram4-dev/pi-roam-mobile`, `rolandkakonyi/pi-roam-notifications`, `sotte/pi-roam-quote-selection`, `moor84/pi-roam-linear`, `rolandkakonyi/pi-roam-remote-sessions`, `rolandkakonyi/pi-roam-device-link` and `tavon-ai/pi-remote-session` require installing a specific subfolder or a local checkout path; commands with `<checkout>`, `"$PWD"` or `./` assume a clone on the Pi host. For `jbly-dev/pi-roam-plugins`, install only the `fast/` folder for Fast; Git workspaces must first be verified and staged with `workspaces/stage.mjs` and installed from that staged path, never the repository root.
-- **Personal configuration repositories:** `jalaxy33/pi-roam-dotfiles`, `thurstonsand/ansiblonomicon`, `Sawyer-Powell/systems`, `nickolaj-jepsen/agents`, `jal-co/pi-radius-experiments` and `jan-bures/pi-roam-plugins` are maintained for their authors' own setups. They contain real manifests and are listed for reference, but read the code before installing.
-- **Sign-in and external accounts:** `atlas.github` needs `gh` installed and signed in on every machine a session uses. `atlas.connectors` needs your own Slack/Google OAuth apps. `fireproof.oidc` needs an OIDC provider plus public HTTPS and `pi-roam config check`. `badlogic.discord` needs a Discord bot application; `forge.telegram` needs a Telegram bot; `phux.mail` needs phux 0.181+; `roberto.google.subscription` needs the Pi CLI on the same machine. `local.linear` needs a Pi owner account and a read-only Linear personal API key. `rolandk.devicelink` requires `pi.sign-in`. `nstfn.quota` reads quota data from local Codex, Claude Code and Antigravity CLIs on the Pi server rather than calling a billing API. `montimage.own-server` needs Tailscale or an SSH tunnel and no Radius account.
-- **Speech and voice services:** `badlogic.voice` and `demo.gamelab` need a running speech service (Earendil's `sts-server` is referenced by the READMEs). `sawyer.voice` uses `pi-codex-voice`. `andornaut.whisper-dictation` needs a Wyoming Faster Whisper server. `atlas.voice` uses browser speech recognition. `roamdictation.local` needs T3 Code's speech runtime plus the Qwen3 ASR 0.6B Q8_0 model on the Pi server under the same OS account, and microphone access over HTTPS or localhost.
-- **Sandboxes and cloud machines:** `cubicle.boxes` (Cubicle account), `codewire.environments` (Codewire `cw` CLI signed in/configured), `flydotio.sprites` (Fly.io Sprites credentials), `tuist.sandboxes` (Tuist sign-in, bills while running, needs Pi Roam 1.11+), `badlogic.gondolin` (local Gondolin micro-VM), `yorha.bunker` (SSH hosts via `pi.ssh`). `prinova.cua` is Windows-only desktop automation with per-app approvals. `roam.workspaces` needs local POSIX storage, Git worktrees, `/bin/sh`, Node 26.15.1+ and npm on the Pi server.
-- **Models and remote access requirements:** `roam.fast` only applies to built-in OpenAI and OpenAI Codex responses on selected GPT models; Fast and Ultra Fast are paid service tiers and eligibility is not guaranteed. `rolandkakonyi.remotes` needs Pi Roam 1.10 or 1.11 on both Pis, the same plugin revision on each, a trusted HTTPS origin reachable from the local Pi, and a one-time pairing code. `tavon.remote-session` is an early pilot: the local Pi CLI and bundled Roam worker plugin must be updated together, and you should not prompt from Roam while the CLI is actively writing. `railway.public-domain` comes inside an unofficial Railway/Docker template that is not made or endorsed by Earendil; it uses a one-time owner sign-in link that works for 10 minutes.
-- **OS-specific and companion apps:** `rolandk.notifications` is macOS-only and requires `./macos/install.sh` before adding the `plugin` folder. `ram4.mobile` is the server plugin for the companion iOS/Android client in the same repo. `clickpm.odin` bridges to the separate native Pi Roam Remastered shell and needs a build with submodules. `rolandkakonyi.browser` needs Chromium installed via Playwright.
-- **Install string caveats from source READMEs:** `rolandkakonyi/pi-roam-browser` still tells users to add `git:github.com/rolandkakonyi/pi-browser@main` although the repository is `pi-roam-browser`; the catalog uses the repository name and flags the discrepancy. `badlogic/pi-build-your-pi` is marked a prototype and is installed by placing the folder in a Pi plugin folder. `badlogic/pi-gamelab` originated in Mario Zechner's personal plugin root. `nicabarnimble/pi-roam-datastar` is a developer example loaded manually and opened under `/x/nicabar.datastar/...`. `posvdm.web-search` is published on npm as `pi-roam-web-search` and returns an error when the current model provider has no built-in search tool. `narumiruna.*` manifests are still versioned `0.0.0`. `moor84/pi-roam-linear` is installed in place with `pi-roam plugin install "$PWD"` from inside the clone.
-- **Prototypes and samples:** `demo.build`, `nicabar.datastar`, `nicabar.otel`, `jalco.ask`, `jalco.pierre`, `cliproxyapi` (from personal dotfiles) and the early pilots `tavon.remote-session`, `local.linear` and `narumiruna.*` are early, experimental or example-grade plugins rather than polished products.
+- **Monorepo and subfolder installs:** Some repositories bundle multiple plugins or require installing a specific subfolder or local checkout path rather than the repo root; follow the exact install command listed for each plugin.
+- **External accounts, keys, and local runtimes:** Many plugins require third-party accounts, API keys, OAuth apps, local CLIs, cloud credentials, or specific OS/hardware support on the Pi host.
+- **Plugin-specific details:** Check each plugin's `notes` on its category page or the web catalog for version pins, required companion plugins, build steps, and caveats before installing.
 
 ## Verification and freshness
 
