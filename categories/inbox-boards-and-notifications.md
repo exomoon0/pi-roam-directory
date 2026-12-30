@@ -2,11 +2,12 @@
 
 # Inbox, Boards & Notifications
 
-_35 plugins_
+_36 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
 | **[3-Step Quick Onboarding](https://github.com/MUJU/pi-roam-quick-onboarding)** `zj.workflow`<br>v0.1.0 | Pi Roam 3-step quick onboarding workflow plugin | [MUJU](https://github.com/MUJU) | `pi-roam plugin install git:github.com/MUJU/pi-roam-quick-onboarding` | [GitHub](https://github.com/MUJU/pi-roam-quick-onboarding) |
+| **[Alerts](https://github.com/kanker2/pi-roam-alerts/tree/main/plugin)** `session.alerts`<br>v0.1.0 | Web Push alerts on your phone and desktop when an agent needs you, fails or finishes, also with the page closed. | [kanker2](https://github.com/kanker2) | `pi-roam plugin install "$PWD/plugin"  # from clone` | [GitHub](https://github.com/kanker2/pi-roam-alerts/tree/main/plugin) |
 | **[Artifactr](https://github.com/ryg40/tenant-pi-roam-core/tree/portable-core/plugins-local/artifacts)** `tenant.artifacts`<br>v0.1.0 | The stored pages of artifactr and the Walkr sessions that wait, for owners | [ryg40](https://github.com/ryg40) | `pi-roam plugin install "$PWD/plugins-local/artifacts"  # from clone` | [GitHub](https://github.com/ryg40/tenant-pi-roam-core/tree/portable-core/plugins-local/artifacts) |
 | **[Ascend](https://github.com/thelaggingway/pi-roam-plugins/tree/main/ascend)** `ascend`<br>v0.1.0 | Group Pi and ACP sessions, snooze a thread or check a linked pull request from the sidebar. Live PR status needs an authenticated gh CLI. | [Yash Jain](https://github.com/thelaggingway) | `pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins` | [GitHub](https://github.com/thelaggingway/pi-roam-plugins/tree/main/ascend) |
 | **[At a glance](https://github.com/EstebanForge/pi-roam-plugins/tree/main/plugins/at-a-glance)** `estebanforge.ataglance`<br>v0.1.3 | At a glance app showing pending Inbox requests, active, unread, and recent sessions across projects, plus the quick-chat composer. | [EstebanForge](https://github.com/EstebanForge) | `pi-roam plugin install "$PWD/plugins/at-a-glance"  # from clone` | [GitHub](https://github.com/EstebanForge/pi-roam-plugins/tree/main/plugins/at-a-glance) |

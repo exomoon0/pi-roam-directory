@@ -2,11 +2,10 @@
 
 # Git, PRs & Code Review
 
-_71 plugins_
+_70 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
-| **[Alerts](https://github.com/kanker2/pi-roam-alerts/tree/main/plugin)** `session.alerts`<br>v0.1.0 | Web Push alerts on your phone and desktop when an agent needs you, fails or finishes, also with the page closed. | [kanker2](https://github.com/kanker2) | `pi-roam plugin install "$PWD/plugin"  # from clone` | [GitHub](https://github.com/kanker2/pi-roam-alerts/tree/main/plugin) |
 | **[Auto-commit](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/auto-commit)** `david.auto-commit`<br>v0.1.0 | Ask a Pi subagent to review, commit and push this Coding session changes. | [David Gasquez](https://github.com/davidgasquez) | `pi-roam plugin install <checkout>/modules/agents/pi-roam/plugins/auto-commit` | [GitHub](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/auto-commit) |
 | **[Autocommit](https://github.com/335g/pi-roam-plugins/tree/main/plugins/autocommit)** `g335g.autocommit`<br>v0.1.0 | Commits the agent's changes automatically as checkpoints, then reorganises them into logical Conventional Commits when the run ends. | [Yoshiki Kudo](https://github.com/335g) | `pi-roam plugin install "$PWD/plugins/autocommit"  # from clone` | [GitHub](https://github.com/335g/pi-roam-plugins/tree/main/plugins/autocommit) |
 | **[Beads](https://github.com/ahanin/pi-roam-beads)** `ahanin.beads`<br>v0.5.0 | A session's beads (bd) issues beside the conversation: what is in progress, and every issue as a tree with its details. Sets up issues in a project and shares them through its git repository. | [Alexey Hanin](https://github.com/ahanin) | `pi-roam plugin install https://github.com/ahanin/pi-roam-beads` | [GitHub](https://github.com/ahanin/pi-roam-beads) |
