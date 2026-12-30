@@ -19178,5 +19178,19 @@
     "author_github": "https://github.com/apoapostolov",
     "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/session-highlight) plus npm @apoapostolov/pi-roam-session-highlight@1.1.0 tarball; checked 2026-12-29",
     "notes": "v1.1.0. Requires pi.coding, pi.preferences, pi.sessions. Verified via npm tarball."
+  },
+  {
+    "id": "agentmailbox",
+    "name": "AgentMailbox",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Gives your agent its own email address. It reads what comes in, answers, and asks you before anything goes out.",
+    "repo_url": "https://github.com/compostableai/agentmailbox-pi-roam",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/compostableai/agentmailbox-pi-roam",
+    "author_name": "AgentMailbox",
+    "author_github": "https://github.com/compostableai",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/compostableai/agentmailbox-pi-roam/blob/main/plugin.json) plus @earendil-works/pi-roam/v1 imports; checked 2026-12-29",
+    "notes": "v0.1.0. Requires pi.harness, pi.secrets, pi.sessions, pi.transcript. Needs an AgentMailbox account (free plan works)."
   }
 ]

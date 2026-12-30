@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (1370 community Pi Roam plugins across 578 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (1371 community Pi Roam plugins across 579 public repositories and packages)
 - Searchable web catalog: [exomoon0.github.io/pi-roam-directory](https://exomoon0.github.io/pi-roam-directory/)
 
 ## Contents
@@ -35,7 +35,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-1370 verified community plugins across 578 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+1371 verified community plugins across 579 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 Each category has its own page with the A–Z plugin table:
 
@@ -53,7 +53,7 @@ Each category has its own page with the A–Z plugin table:
 | Plans, Tasks, Skills & MCP | 49 | [plans-tasks-skills-and-mcp.md](categories/plans-tasks-skills-and-mcp.md) |
 | Session Sidebar, Projects & Naming | 108 | [session-sidebar-projects-and-naming.md](categories/session-sidebar-projects-and-naming.md) |
 | Inbox, Boards & Notifications | 36 | [inbox-boards-and-notifications.md](categories/inbox-boards-and-notifications.md) |
-| Messaging & Collaboration | 63 | [messaging-and-collaboration.md](categories/messaging-and-collaboration.md) |
+| Messaging & Collaboration | 64 | [messaging-and-collaboration.md](categories/messaging-and-collaboration.md) |
 | Search, Web & Browsing | 62 | [search-web-and-browsing.md](categories/search-web-and-browsing.md) |
 | Voice, Dictation & Media | 77 | [voice-dictation-and-media.md](categories/voice-dictation-and-media.md) |
 | Automation & Scheduling | 37 | [automation-and-scheduling.md](categories/automation-and-scheduling.md) |
