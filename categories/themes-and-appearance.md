@@ -2,7 +2,7 @@
 
 # Themes & Appearance
 
-_79 plugins_
+_80 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ _79 plugins_
 | **[Fonts](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/fonts)** `narumiruna.fonts`<br>v0.1.0 | Choose personal fonts for the interface, chat and prose, and code and terminals, with a searchable picker of locally installed fonts. | [narumiruna](https://github.com/narumiruna) | `pi-roam plugin install ./packages/fonts  # from repo root after npm ci` | [GitHub](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/fonts) |
 | **[Framelift](https://github.com/Mayhopar/i-need-to-pi/tree/main/framelift)** `local.frame`<br>v0.18.0 | One lighter frame around the sidebar and the title bar, a darker content card, and pill tabs. | [Mayhopar](https://github.com/Mayhopar) | `pi-roam plugin install git:github.com/Mayhopar/i-need-to-pi` | [GitHub](https://github.com/Mayhopar/i-need-to-pi/tree/main/framelift) |
 | **[Frost](https://github.com/rolandkakonyi/pi-roam-themes/tree/main/themes/frost)** `rolandk.frost`<br>v0.2.0 | Five light and dark palettes with rounded messages, a floating composer and amber annotations. | [Roland Kákonyi](https://github.com/rolandkakonyi) | `pi-roam plugin install "$PWD/themes/frost"  # from clone` | [GitHub](https://github.com/rolandkakonyi/pi-roam-themes/tree/main/themes/frost) |
+| **[Gallery Themes](https://github.com/heinz-evil-inc/pi-roam-gallery-themes)** `gallery.themes`<br>v1.0.0 | 15 classic themes, public-domain museum art and your own images as backgrounds, VS Code color theme import, live try-on, a palette editor, and new themes that arrive without a plugin update. | [buildinginators](https://github.com/heinz-evil-inc) | `pi-roam plugin install git:github.com/heinz-evil-inc/pi-roam-gallery-themes@stable` | [GitHub](https://github.com/heinz-evil-inc/pi-roam-gallery-themes) |
 | **[gd-ui](https://github.com/gdezan/pi-gd/tree/main/roam/plugins/gd-ui)** `gdezan.gd-ui`<br>v0.1.0 | A calmer look for Coding, piece by piece: sheets on a ground, a sidebar that reads as a list and one message box, with favorite models and comments on answers. Each piece has its own switch. | [Gabriel Dezan](https://github.com/gdezan) | `pi-roam plugin install "$PWD/roam/plugins/gd-ui"  # from clone` | [GitHub](https://github.com/gdezan/pi-gd/tree/main/roam/plugins/gd-ui) |
 | **[Glass](https://github.com/dontpanicv/pi-plugins/tree/main/glass)** `vojtech.glass`<br>v0.1.0 | Another look for the whole page: a quiet sidebar, the work on one inset panel, pill tabs and floating glass, in light and dark. | [Vojtěch "V" Kurka](https://github.com/dontpanicv) | `pi-roam plugin install "$PWD/glass"  # from clone` | [GitHub](https://github.com/dontpanicv/pi-plugins/tree/main/glass) |
 | **[Glass look](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-glass-look)** `ram4.glass`<br>v0.1.1 | Dresses all of Pi in glass: what floats lets through what is behind it, what is read stays firm. One setting says how much. | [Ramiro Carnicer Souble](https://github.com/ram4-dev) | `pi-roam plugin install "$PWD/plugins/pi-glass-look"  # from clone` | [GitHub](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-glass-look) |
