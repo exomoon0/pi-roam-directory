@@ -2,7 +2,7 @@
 
 # Multi-Agent, Swarms & Orchestration
 
-_64 plugins_
+_65 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@ _64 plugins_
 | **[Pipeline](https://github.com/Mayhopar/i-need-to-pi/tree/main/pipeline)** `local.pipeline`<br>v0.1.2 | What a pipeline run is doing, right of the chat: its agents, its tasks, its worktrees and what is unmerged. | [Mayhopar](https://github.com/Mayhopar) | `pi-roam plugin install "$PWD/pipeline"  # from clone` | [GitHub](https://github.com/Mayhopar/i-need-to-pi/tree/main/pipeline) |
 | **[Project coordinator](https://github.com/ronsanzone/pi-roam-plugins/tree/main/plugins/projects)** `ronsanzone.projects`<br>v0.3.1 | A long-lived coordinator session for a project: it starts worker sessions, and the server wakes it when one finishes, fails or is stopped. | [Ron Sanzone](https://github.com/ronsanzone) | `pi-roam plugin install "$PWD/plugins/projects"  # from clone` | [GitHub](https://github.com/ronsanzone/pi-roam-plugins/tree/main/plugins/projects) |
 | **[Projects](https://github.com/AfzalivE/pi-roam-plugins/tree/main/plugins/projects)** `afzal.projects`<br>v0.1.0 | One conversation that coordinates a stream of work: it starts threads, tracks them, and keeps their shared goal, instructions, memory and files. Modelled on Claude's Projects. | [Afzal Najam](https://github.com/AfzalivE) | `pi-roam plugin install "$PWD/plugins/projects"  # from clone` | [GitHub](https://github.com/AfzalivE/pi-roam-plugins/tree/main/plugins/projects) |
+| **[Projects](https://github.com/benvinegar/pi-roam-projects)** `benv.projects`<br>v0.8.0 | You talk to one agent, and it splits the work into threads that run at the same time. Needs Pi Roam 1.12 or newer, git and npm; gh for pull requests. | [Ben Vinegar](https://github.com/benvinegar) | `pi-roam plugin install git:github.com/benvinegar/pi-roam-projects` | [GitHub](https://github.com/benvinegar/pi-roam-projects) |
 | **[Quiet work](https://github.com/pasky/pi-roam-plugins/tree/main/plugins/quiet-work)** `pasky.quiet-work`<br>v0.1.0 | Visually separates assistant responses from intermediate work: frames inline tool previews, indents thoughts, gently recesses tool and thought rows while keeping all assistant answers crisp, and adds a clickable scrollbar edge tick for the latest final response. | [pasky](https://github.com/pasky) | `pi-roam plugin install "$PWD/plugins/quiet-work"  # from clone` | [GitHub](https://github.com/pasky/pi-roam-plugins/tree/main/plugins/quiet-work) |
 | **[Rocket](https://github.com/AshikNesin/pi-roam-rocket)** `rocket`<br>v2.30.1 | Rocket: a minimal software factory. Say what to build; an agent builds it, a second one reviews it, you merge the pull request. | [Ashik Nesin](https://github.com/AshikNesin) | `pi-roam plugin install https://github.com/AshikNesin/pi-roam-rocket` | [GitHub](https://github.com/AshikNesin/pi-roam-rocket) |
 | **[Role models](https://github.com/ryg40/tenant-pi-roam-core/tree/portable-core/plugins-local/hc-roles)** `tenant.hc-roles`<br>v0.1.0 | The models of the coordinator, researcher, worker and reviewers of each hc space, and their start, for owners | [ryg40](https://github.com/ryg40) | `pi-roam plugin install "$PWD/plugins-local/hc-roles"  # from clone` | [GitHub](https://github.com/ryg40/tenant-pi-roam-core/tree/portable-core/plugins-local/hc-roles) |
