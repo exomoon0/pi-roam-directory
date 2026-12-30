@@ -2,7 +2,7 @@
 
 # Inbox, Boards & Notifications
 
-_36 plugins_
+_37 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -41,4 +41,5 @@ _36 plugins_
 | **[Turn bell](https://github.com/crpier/pi-roam-plugins/tree/main/turn-bell)** `crpier.turnbell`<br>v0.1.0 | Opt-in desktop notifications when recent sessions finish answering while Roam is in the background. | [Cristian Piersinaru](https://github.com/crpier) | `pi-roam plugin install "$PWD/turn-bell"  # from clone` | [GitHub](https://github.com/crpier/pi-roam-plugins/tree/main/turn-bell) |
 | **[Unread](https://github.com/HazAT/ultimate/tree/main/plugins/unread)** `ultimate.unread`<br>v0.1.0 | An agent marks an answer as meant for you and says why: a blue dot until you have seen it. A line in each chat shows where what is new for you begins. | [Daniel Griesser](https://github.com/HazAT) | `pi-roam plugin install npm:ultimate` | [GitHub](https://github.com/HazAT/ultimate/tree/main/plugins/unread) |
 | **[Unread highlight](https://github.com/Cyber3x/pi-roam-unread-highlight)** `cyber3x.unread-highlight`<br>v1.1.1 | Highlights sessions with an answer you haven't read in the sidebar, and folded projects with one inside. Choose the background, pulse, text color, bold name and blue dot in Your settings, Preferences. Requires pi.coding, pi.preferences, pi.sessions. | [Neven Lukić](https://github.com/Cyber3x) | `pi-roam plugin install git:github.com/Cyber3x/pi-roam-unread-highlight@main` | [GitHub](https://github.com/Cyber3x/pi-roam-unread-highlight) |
+| **[UX-reframe · Overview](https://github.com/smeidu/pi-roam-ux-reframe-overview)** `smeidu.reframe.overview`<br>v0.5.3 | A project board for people and agents: pin a decision, assign a ticket to an existing Pi session and review its draft without marking the task done. No Git worktree required. | [Markus Schmeiduch](https://github.com/smeidu) | `pi-roam plugin install git:github.com/smeidu/pi-roam-ux-reframe-overview@main` | [GitHub](https://github.com/smeidu/pi-roam-ux-reframe-overview) · [Demo](https://roam-reframed.smeidu.com/#overview) |
 | **[任务看板](https://github.com/M12REDX/pi-task-board)** `kagi.task-board`<br>v0.2.2 | Task board across sessions: what each session's agent is working on, what needs a person's action, and what is done. | [Jerry Kong](https://github.com/M12REDX) | `pi-roam plugin install git:github.com/M12REDX/pi-task-board` | [GitHub](https://github.com/M12REDX/pi-task-board) |

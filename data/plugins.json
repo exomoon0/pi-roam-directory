@@ -10094,6 +10094,20 @@
     "notes": "v1.1.1. Verified community Pi Roam plugin."
   },
   {
+    "id": "smeidu.reframe.overview",
+    "name": "UX-reframe · Overview",
+    "scope": "pi-roam",
+    "category": "Inbox, Boards & Notifications",
+    "description": "A project board for people and agents: pin a decision, assign a ticket to an existing Pi session and review its draft without marking the task done. No Git worktree required.",
+    "repo_url": "https://github.com/smeidu/pi-roam-ux-reframe-overview",
+    "demo_url": "https://roam-reframed.smeidu.com/#overview",
+    "install_cmd": "pi-roam plugin install git:github.com/smeidu/pi-roam-ux-reframe-overview@main",
+    "author_name": "Markus Schmeiduch",
+    "author_github": "https://github.com/smeidu",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/smeidu/pi-roam-ux-reframe-overview/blob/aaacc2a5dac1f6787990caf1921aa29522f13935/plugin.json); checked 2026-12-30",
+    "notes": "v0.5.3. Pi Roam 1.12.0. Replaces the default Coding project view. Sending to a session uses its usual tools, permissions and model costs. Alternative to the same plugin in UX-reframe Stack; do not install both sources."
+  },
+  {
     "id": "kagi.task-board",
     "name": "任务看板",
     "scope": "pi-roam",
