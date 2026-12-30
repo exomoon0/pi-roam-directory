@@ -60,19 +60,12 @@ A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Eare
 
 ## Contents
 
-- [Pi Roam plugins vs Pi CLI extensions](#pi-roam-plugins-vs-pi-cli-extensions)
 - [Installing a plugin](#installing-a-plugin)
 - [Community Pi Roam plugins and apps](#community-pi-roam-plugins-and-apps)
 - [Requirement notes worth knowing](#requirement-notes-worth-knowing)
 - [Verification and freshness](#verification-and-freshness)
 - [Submit a plugin](#submit-a-plugin)
 - [Credits](#credits)
-
-## Pi Roam plugins vs Pi CLI extensions
-
-A **Pi Roam plugin** is a folder with a `plugin.json` manifest (schema `https://pi.dev/schemas/pi-roam-plugin.schema.json`; fields `name`, `version`, `title`, `description`, optional `icon` and `requires`) plus `plugin.ts` and optional `server.ts`, `worker.ts` and `web.tsx` facets. It imports only from `@earendil-works/pi-roam/v1*`. Plugin names are dot-separated; `pi.` and `earendil.` prefixes are reserved for built-ins and Earendil.
-
-A **Pi CLI extension** (`pi.extensions`, `ExtensionAPI`, `@earendil-works/pi-coding-agent`) is a different system and does **not** load in Pi Roam. A Pi CLI extension can be wrapped by a Pi Roam plugin, as `fu5ha.web-access` does for `pi-web-access`.
 
 ## Installing a plugin
 
