@@ -18842,5 +18842,19 @@
     "author_github": "https://github.com/jpj73ak",
     "verified_source": "GitHub plugin.json manifest (https://github.com/jpj73ak/tailscale-roam); checked 2026-12-28",
     "notes": "v0.2.5. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "lilianda.kimilook",
+    "name": "RoamSkin - Pi Theme Skins",
+    "scope": "pi-roam",
+    "category": "Themes & Appearance",
+    "description": "Six design-system themes for Pi Roam (Kimi Code, DeepSeek Harness, Arco Design, Apple HIG, Material 3, and TDesign) plus stock Pi, switched from one dropdown under Preferences and following light/dark mode.",
+    "repo_url": "https://github.com/a1121611810/pi-roam-skins",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:pi-roam-skins",
+    "author_name": "Goooooooooooooooooooooooooooooooooooooooooooooooooooooooooda",
+    "author_github": "https://github.com/a1121611810",
+    "verified_source": "npm pi-roam-skins@0.13.0 tarball plugin.json plus @earendil-works/pi-roam/v1 import in plugin.ts, and GitHub plugin.json manifest (https://github.com/a1121611810/pi-roam-skins); checked 2026-12-29",
+    "notes": "v0.13.0. Verified community Pi Roam plugin via npm tarball and an isolated Pi Roam 1.12.0 install (plugin loaded). Requires Pi Roam >=1.12.0; npm: sources need a Node distribution that bundles npm."
   }
 ]
