@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (1346 community Pi Roam plugins across 569 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (1347 community Pi Roam plugins across 570 public repositories and packages)
 - Searchable web catalog: [exomoon0.github.io/pi-roam-directory](https://exomoon0.github.io/pi-roam-directory/)
 
 ## Contents
@@ -35,7 +35,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-1346 verified community plugins across 569 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+1347 verified community plugins across 570 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 Each category has its own page with the A–Z plugin table:
 
@@ -61,7 +61,7 @@ Each category has its own page with the A–Z plugin table:
 | Inline Widgets, Visuals & Canvas | 33 | [inline-widgets-visuals-and-canvas.md](categories/inline-widgets-visuals-and-canvas.md) |
 | UI Layout, Input & Accessibility | 49 | [ui-layout-input-and-accessibility.md](categories/ui-layout-input-and-accessibility.md) |
 | Notes, Learning & Onboarding | 65 | [notes-learning-and-onboarding.md](categories/notes-learning-and-onboarding.md) |
-| Quotas, Limits & Cost | 61 | [quotas-limits-and-cost.md](categories/quotas-limits-and-cost.md) |
+| Quotas, Limits & Cost | 62 | [quotas-limits-and-cost.md](categories/quotas-limits-and-cost.md) |
 | Telemetry, Speed & Host Monitors | 40 | [telemetry-speed-and-host-monitors.md](categories/telemetry-speed-and-host-monitors.md) |
 | Remote Access & Host Utilities | 58 | [remote-access-and-host-utilities.md](categories/remote-access-and-host-utilities.md) |
 | Fun & Games | 7 | [fun-and-games.md](categories/fun-and-games.md) |

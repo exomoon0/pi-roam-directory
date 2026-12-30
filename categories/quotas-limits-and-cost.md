@@ -2,7 +2,7 @@
 
 # Quotas, Limits & Cost
 
-_61 plugins_
+_62 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -66,4 +66,5 @@ _61 plugins_
 | **[Usage limits](https://github.com/maurimura/pi-roam-extras/tree/main/plugins/usage)** `m.usage`<br>v0.1.0 | An app showing how much of each connected subscription's limits is used and when each limit resets, for the owner of this Pi. | [maurimura](https://github.com/maurimura) | `pi-roam plugin install git:github.com/maurimura/pi-roam-extras` | [GitHub](https://github.com/maurimura/pi-roam-extras/tree/main/plugins/usage) |
 | **[Usage limits](https://github.com/FasalZein/pi-roam-arc/tree/main/usage)** `tothemoon.usage`<br>v0.1.0 | Shows your AI subscription limits (CLIProxyAPI accounts and this Mac's Claude login) and spends a reset on request. | [FasalZein](https://github.com/FasalZein) | `pi-roam plugin install "$PWD/usage"  # from clone` | [GitHub](https://github.com/FasalZein/pi-roam-arc/tree/main/usage) |
 | **[Usage limits](https://github.com/vantuh/pi-roam-plugins/tree/main/limits)** `vantuh.limits`<br>v0.1.0 | Shows the providers' limits as rings at the foot of the sidebar, or as a meter in the composer's footer with every provider in a popover: Anthropic, OpenCode Go and Kiro, from this machine's pi and Kiro sign-ins. | [Ivan](https://github.com/vantuh) | `pi-roam plugin install <checkout>/limits` | [GitHub](https://github.com/vantuh/pi-roam-plugins/tree/main/limits) |
+| **[UX-reframe · Usage](https://github.com/smeidu/pi-roam-ux-reframe-usage)** `smeidu.reframe.usage`<br>v0.3.0 | See subscription limits and reset times in your thread for Claude, Codex or Grok, check OpenRouter spending or see your Radius allowance. Owner only. | [Markus Schmeiduch](https://github.com/smeidu) | `pi-roam plugin install git:github.com/smeidu/pi-roam-ux-reframe-usage@main` | [GitHub](https://github.com/smeidu/pi-roam-ux-reframe-usage) · [Demo](https://roam-reframed.smeidu.com/#usage) |
 | **[Weekly Usage](https://github.com/CtrlVGustavo/pi-weekly-usage)** `gdcv.weekly-usage`<br>v0.1.0 | Shows the weekly allowance remaining for the local ChatGPT-signed-in Codex account in the Pi Roam composer, visible to owners only. | [Gustavo Carvalho](https://github.com/CtrlVGustavo) | `pi-roam plugin install https://github.com/CtrlVGustavo/pi-weekly-usage` | [GitHub](https://github.com/CtrlVGustavo/pi-weekly-usage) |

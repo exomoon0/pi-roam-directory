@@ -17360,6 +17360,20 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "smeidu.reframe.usage",
+    "name": "UX-reframe · Usage",
+    "scope": "pi-roam",
+    "category": "Quotas, Limits & Cost",
+    "description": "See subscription limits and reset times in your thread for Claude, Codex or Grok, check OpenRouter spending or see your Radius allowance. Owner only.",
+    "repo_url": "https://github.com/smeidu/pi-roam-ux-reframe-usage",
+    "demo_url": "https://roam-reframed.smeidu.com/#usage",
+    "install_cmd": "pi-roam plugin install git:github.com/smeidu/pi-roam-ux-reframe-usage@main",
+    "author_name": "Markus Schmeiduch",
+    "author_github": "https://github.com/smeidu",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/smeidu/pi-roam-ux-reframe-usage/blob/fb716b8b8197877b4e31a88189bed1a78f58db81/plugin.json); checked 2026-12-30",
+    "notes": "v0.3.0. Pi Roam 1.12.0. Off by default. Requires a supported account. Uses unofficial provider endpoints for Claude, Codex and Grok. See the privacy section before enabling. Alternative to the same plugin in UX-reframe Stack; do not install both sources."
+  },
+  {
     "id": "gdcv.weekly-usage",
     "name": "Weekly Usage",
     "scope": "pi-roam",
