@@ -18898,5 +18898,19 @@
     "author_github": "https://github.com/patricktree",
     "verified_source": "GitHub plugin.json manifest patricktree/pi-roam-imagediff/plugin.json (branch main); checked 2026-12-29",
     "notes": "v0.1.1. Pi Roam 1.12+. Needs git on the session's machine."
+  },
+  {
+    "id": "dean.executive-hub",
+    "name": "Executive Hub",
+    "scope": "pi-roam",
+    "category": "Multi-Agent, Swarms & Orchestration",
+    "description": "An org chart, work board and decision register for a company of Pi agents: named departments with coordination patterns, a kanban of work with assignees, a decision queue for the human CEO, an inbox and an Ask pane. Starts with a fictional demo; an Admin can publish a whole hub document generated anywhere.",
+    "repo_url": "https://github.com/dean-yates/pi-roam-executive-hub",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/dean-yates/pi-roam-executive-hub",
+    "author_name": "Dean Yates",
+    "author_github": "https://github.com/dean-yates",
+    "verified_source": "GitHub plugin.json manifest plus plugin.ts import of @earendil-works/pi-roam/v1 (https://github.com/dean-yates/pi-roam-executive-hub); checked 2026-12-29",
+    "notes": "v0.2.0. Pure Pi Roam plugin; no companion app required. Demo data is fictional; Admins can publish their own hub document from Things."
   }
 ]
