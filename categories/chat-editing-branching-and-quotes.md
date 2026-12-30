@@ -2,7 +2,7 @@
 
 # Chat Editing, Branching & Quotes
 
-_71 plugins_
+_72 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ _71 plugins_
 | **[Calm stream](https://github.com/TreptowerPark/calm-stream)** `brian.calm-stream`<br>v0.3.0 | Answers written in at a calm pace, set by a small fader beside the composer. | [TreptowerPark](https://github.com/TreptowerPark) | `pi-roam plugin install git:github.com/TreptowerPark/calm-stream` | [GitHub](https://github.com/TreptowerPark/calm-stream) |
 | **[Chat annotations](https://github.com/sinaptia/pi-roam-chat-annotations)** `sinaptia.chat-annotations`<br>v0.1.0 | Select part of an answer and quote it in your draft to comment on it. | [SINAPTIA](https://github.com/sinaptia) | `pi-roam plugin install git:github.com/sinaptia/pi-roam-chat-annotations` | [GitHub](https://github.com/sinaptia/pi-roam-chat-annotations) |
 | **[continuo comments](https://github.com/giuseppeg/pi-continuo/tree/main/plugins/comments)** `continuo.comments`<br>v0.1.0 | Select words in an answer and comment on them: the comment waits in the message field, under its quote. | [Giuseppe](https://github.com/giuseppeg) | `pi-roam plugin install git:github.com/giuseppeg/pi-continuo` | [GitHub](https://github.com/giuseppeg/pi-continuo/tree/main/plugins/comments) |
+| **[Conversation Navigation](https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/conversation-navigation)** `apo.conversation-navigation`<br>v1.0.0 | Timeline navigation, conversation search, synced bookmarks and search history, and composer shortcuts with a synced prompt stash. | [apoapostolov](https://github.com/apoapostolov) | `pi-roam plugin install npm:@apoapostolov/pi-roam-conversation-navigation` | [GitHub](https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/conversation-navigation) |
 | **[Conversation Navigation](https://github.com/ruter/pi-roam-plugins/tree/main/packages/conversation-nav)** `ruter.conversation-nav`<br>v0.1.0 | Timeline navigation, conversation search, synced bookmarks and search history, and composer shortcuts with a synced prompt stash. | [Ruter](https://github.com/ruter) | `pi-roam plugin install <checkout>/packages/conversation-nav` | [GitHub](https://github.com/ruter/pi-roam-plugins/tree/main/packages/conversation-nav) |
 | **[Conversation Toolkit](https://github.com/jerrywu001/pi-roam-plugins/tree/main/packages/conversation-nav)** `wuchao.conversation-nav`<br>v0.1.1 | Search and bookmark messages in the current conversation, preview turns on a timeline, and stash a draft while asking a quick question. | [jerrywu001](https://github.com/jerrywu001) | `pi-roam plugin install npm:@wc57242263/pi-roam-conversation-toolkit` | [GitHub](https://github.com/jerrywu001/pi-roam-plugins/tree/main/packages/conversation-nav) |
 | **[Duplicate Session](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/duplicate-session)** `david.duplicate`<br>v0.1.0 | Duplicate a conversation as a private session from the Coding sidebar. | [David Gasquez](https://github.com/davidgasquez) | `pi-roam plugin install <checkout>/modules/agents/pi-roam/plugins/duplicate-session` | [GitHub](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/duplicate-session) |
