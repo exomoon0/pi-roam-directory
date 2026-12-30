@@ -2,7 +2,7 @@
 
 # Session Sidebar, Projects & Naming
 
-_108 plugins_
+_109 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -103,6 +103,7 @@ _108 plugins_
 | **[Tiles](https://github.com/nwyin/pi-roam-tiles)** `nwyin.tiles`<br>v0.4.0 | Several chats side by side, with documents, widgets, diffs and terminals in tiles between them. Made for wide screens. | [nwyin](https://github.com/nwyin) | `pi-roam plugin install git:github.com/nwyin/pi-roam-tiles` | [GitHub](https://github.com/nwyin/pi-roam-tiles) |
 | **[Titles](https://github.com/PedroKlein/pi-roam-plugins/tree/main/plugins/titles)** `pedroklein.titles`<br>v0.1.0 | Gives each session a short written title and keeps it in sight above the chat. | [pKlein](https://github.com/PedroKlein) | `pi-roam plugin install "$PWD/plugins/titles"  # from clone` | [GitHub](https://github.com/PedroKlein/pi-roam-plugins/tree/main/plugins/titles) |
 | **[Usage gauge](https://github.com/mirkobozzetto/pi-roam-setup/tree/main/usage-gauge)** `mirko.usage-gauge`<br>v0.2.0 | How much of the session's Claude plan is used, beside the cost: the five-hour limit, and every Claude account's limits on hover. | [mirkobozzetto](https://github.com/mirkobozzetto) | `pi-roam plugin install "$PWD/usage-gauge"  # from clone` | [GitHub](https://github.com/mirkobozzetto/pi-roam-setup/tree/main/usage-gauge) |
+| **[UX-reframe · IA + Sidebar Usability](https://github.com/smeidu/pi-roam-ux-reframe-sidebar)** `smeidu.reframe.sidebar`<br>v0.1.11 | Keep New, Search and Inbox within reach as you scroll. Fold sidebar sections separately or collapse to a strip on desktop. Works on phones too. | [Markus Schmeiduch](https://github.com/smeidu) | `pi-roam plugin install git:github.com/smeidu/pi-roam-ux-reframe-sidebar@main` | [GitHub](https://github.com/smeidu/pi-roam-ux-reframe-sidebar) · [Demo](https://roam-reframed.smeidu.com/#sidebar) |
 | **[Viewers](https://github.com/uesyn/dotfiles/tree/main/home-manager/pi-roam/plugins/studio/plugins/viewers)** `uesyn.viewers`<br>v0.1.0 | Open files and revision comparisons in independent session tabs. | [uesyn](https://github.com/uesyn) | `pi-roam plugin install "$PWD/home-manager/pi-roam/plugins/studio/plugins/viewers"  # from clone` | [GitHub](https://github.com/uesyn/dotfiles/tree/main/home-manager/pi-roam/plugins/studio/plugins/viewers) |
 | **[Window of hc](https://github.com/ryg40/tenant-pi-roam-core/tree/portable-core/plugins-local/hc-window)** `tenant.hc-window`<br>v0.1.0 | The spaces, tabs and splits of Herdr with their live terminals and chats, in one page | [ryg40](https://github.com/ryg40) | `pi-roam plugin install "$PWD/plugins-local/hc-window"  # from clone` | [GitHub](https://github.com/ryg40/tenant-pi-roam-core/tree/portable-core/plugins-local/hc-window) |
 | **[Worker](https://github.com/dejanr/dotfiles/tree/main/modules/home/cli/pi-roam/plugins/worker)** `dejan.worker`<br>v0.1.0 | Schedules work from a project's Todos board: new issues and issues moved to todo are told to the project's worker session, which starts a worktree, tmux session and pi coding agent, and is told back when the agent reports. | [dejanr](https://github.com/dejanr) | `pi-roam plugin install "$PWD/modules/home/cli/pi-roam/plugins/worker"  # from clone` | [GitHub](https://github.com/dejanr/dotfiles/tree/main/modules/home/cli/pi-roam/plugins/worker) |

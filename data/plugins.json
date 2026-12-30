@@ -19206,5 +19206,19 @@
     "author_github": "https://github.com/smeidu",
     "verified_source": "GitHub plugin.json manifest (https://github.com/smeidu/pi-roam-ux-reframe-overview/blob/aaacc2a5dac1f6787990caf1921aa29522f13935/plugin.json); checked 2026-12-30",
     "notes": "v0.5.3. Pi Roam 1.12.0. Replaces the default Coding project view. Sending to a session uses its usual tools, permissions and model costs. Alternative to the same plugin in UX-reframe Stack; do not install both sources."
+  },
+  {
+    "id": "smeidu.reframe.sidebar",
+    "name": "UX-reframe · IA + Sidebar Usability",
+    "scope": "pi-roam",
+    "category": "Session Sidebar, Projects & Naming",
+    "description": "Keep New, Search and Inbox within reach as you scroll. Fold sidebar sections separately or collapse to a strip on desktop. Works on phones too.",
+    "repo_url": "https://github.com/smeidu/pi-roam-ux-reframe-sidebar",
+    "demo_url": "https://roam-reframed.smeidu.com/#sidebar",
+    "install_cmd": "pi-roam plugin install git:github.com/smeidu/pi-roam-ux-reframe-sidebar@main",
+    "author_name": "Markus Schmeiduch",
+    "author_github": "https://github.com/smeidu",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/smeidu/pi-roam-ux-reframe-sidebar/blob/4fd1ba8e44c559de9daa7f0d82c49cd9f3386e6b/plugin.json); checked 2026-12-30",
+    "notes": "v0.1.11. Pi Roam 1.12.0. Replaces the Coding sidebar footer. Other footer replacements may conflict. Alternative to the same plugin in UX-reframe Stack; do not install both sources."
   }
 ]
