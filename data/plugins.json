@@ -18870,5 +18870,19 @@
     "author_github": "https://github.com/heinz-evil-inc",
     "verified_source": "plugin.json at the repository root and @earendil-works/pi-roam/v1 imports (https://github.com/heinz-evil-inc/pi-roam-gallery-themes); checked 2026-12-29",
     "notes": "v1.0.0. Also on npm as pi-roam-gallery-themes. Requires Pi Roam 1.12 or later, pi.chrome, pi.commands, pi.harness and pi.preferences. Reads a list of new themes from GitHub about once a day; a setting turns it off."
+  },
+  {
+    "id": "sudoish.review",
+    "name": "Proof review",
+    "scope": "pi-roam",
+    "category": "Git, PRs & Code Review",
+    "description": "Reviews GitHub pull requests by running them first: an agent proves what the change claims, before and after, and one page shows the stakes, evidence, approach, a diagram and comments to approve, comment or request changes from. Add your own instructions per repository.",
+    "repo_url": "https://github.com/sudoish/pi-review",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/sudoish/pi-review",
+    "author_name": "Thiago Pacheco",
+    "author_github": "https://github.com/sudoish",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/sudoish/pi-review); submitted by its maintainer 2026-12-29",
+    "notes": "v0.1.0. Needs git and a signed-in gh. Runs the pull request's code on your machine, not in a sandbox. An optional review queue can approve low-stakes pull requests by itself; off by default."
   }
 ]
