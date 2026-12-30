@@ -14448,6 +14448,20 @@
     "notes": "v0.8.0. Part of HazAT/ultimate plugin suite (published on npm as ultimate@2.202612.5)."
   },
   {
+    "id": "smeidu.reframe",
+    "name": "UX-reframe · UI Themes",
+    "scope": "pi-roam",
+    "category": "Themes & Appearance",
+    "description": "Choose a personal Pi Roam theme without changing the view for teammates: Elanor, E-ink style, smeidu’s choice or Pineapple.",
+    "repo_url": "https://github.com/smeidu/pi-roam-ux-reframe-themes",
+    "demo_url": "https://roam-reframed.smeidu.com/#themes",
+    "install_cmd": "pi-roam plugin install git:github.com/smeidu/pi-roam-ux-reframe-themes@main",
+    "author_name": "Markus Schmeiduch",
+    "author_github": "https://github.com/smeidu",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/smeidu/pi-roam-ux-reframe-themes/blob/cfde3a5f834771633a6070fcbb22752d66685361/plugin.json); checked 2026-12-30",
+    "notes": "v0.1.14. Pi Roam 1.12.0. Off by default. Enable in Preferences → Appearance. Alternative to the same plugin in UX-reframe Stack; do not install both sources."
+  },
+  {
     "id": "roamkit.workbench",
     "name": "Workbench",
     "scope": "pi-roam",

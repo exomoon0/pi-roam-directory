@@ -2,7 +2,7 @@
 
 # Themes & Appearance
 
-_78 plugins_
+_79 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -83,4 +83,5 @@ _78 plugins_
 | **[UI Pass](https://github.com/Sawyer-Powell/systems/tree/main/pi-roam/plugins/ui-pass)** `sawyer.ui-pass`<br>v0.1.0 | A calmer Pi Roam chat: denser transcript type, measured lines, quieter bubbles and code, and a footer that fits. | [Sawyer Powell](https://github.com/Sawyer-Powell) | `pi-roam plugin install <checkout>/pi-roam/plugins/ui-pass` | [GitHub](https://github.com/Sawyer-Powell/systems/tree/main/pi-roam/plugins/ui-pass) |
 | **[UI Themes for Pi Roam](https://github.com/nufegia/pi-roam-ui-themes)** `refined.appearance`<br>v0.4.1 | Choose from three light and dark themes for Pi Roam, with refined typography, adjustable spacing, and flexible chat widths. | [Daotuan Wang](https://github.com/nufegia) | `pi-roam plugin install git:github.com/nufegia/pi-roam-ui-themes@stable` | [GitHub](https://github.com/nufegia/pi-roam-ui-themes) |
 | **[Ultimate look](https://github.com/HazAT/ultimate/tree/main/plugins/shell)** `ultimate.shell`<br>v0.8.0 | Ultimate's sidebar, colours and type in Pi Roam's own page: @ultimate, everybody working for it and their helpers as one tree, then the other sessions. | [Daniel Griesser](https://github.com/HazAT) | `pi-roam plugin install npm:ultimate` | [GitHub](https://github.com/HazAT/ultimate/tree/main/plugins/shell) |
+| **[UX-reframe · UI Themes](https://github.com/smeidu/pi-roam-ux-reframe-themes)** `smeidu.reframe`<br>v0.1.14 | Choose a personal Pi Roam theme without changing the view for teammates: Elanor, E-ink style, smeidu’s choice or Pineapple. | [Markus Schmeiduch](https://github.com/smeidu) | `pi-roam plugin install git:github.com/smeidu/pi-roam-ux-reframe-themes@main` | [GitHub](https://github.com/smeidu/pi-roam-ux-reframe-themes) · [Demo](https://roam-reframed.smeidu.com/#themes) |
 | **[Workbench](https://github.com/nesyeklaf/pi-roam-plugins/tree/main/packages/workbench)** `roamkit.workbench`<br>v0.1.0 | A calm graphite look for all of Pi Roam: rounded panes, IBM Plex type and colour kept for state. | [Falk](https://github.com/nesyeklaf) | `pi-roam plugin install "$PWD/packages/workbench"  # from clone` | [GitHub](https://github.com/nesyeklaf/pi-roam-plugins/tree/main/packages/workbench) |
