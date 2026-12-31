@@ -45,7 +45,7 @@ Each category has its own page with the A–Z plugin table:
 | Multi-Agent, Swarms & Orchestration | 95 | [multi-agent-swarms-and-orchestration.md](categories/multi-agent-swarms-and-orchestration.md) |
 | Plans, Tasks, Skills & MCP | 63 | [plans-tasks-skills-and-mcp.md](categories/plans-tasks-skills-and-mcp.md) |
 | Session Sidebar, Projects & Naming | 126 | [session-sidebar-projects-and-naming.md](categories/session-sidebar-projects-and-naming.md) |
-| Inbox, Boards & Notifications | 58 | [inbox-boards-and-notifications.md](categories/inbox-boards-and-notifications.md) |
+| Inbox, Boards & Notifications | 59 | [inbox-boards-and-notifications.md](categories/inbox-boards-and-notifications.md) |
 | Messaging & Collaboration | 81 | [messaging-and-collaboration.md](categories/messaging-and-collaboration.md) |
 | Search, Web & Browsing | 78 | [search-web-and-browsing.md](categories/search-web-and-browsing.md) |
 | Voice, Dictation & Media | 97 | [voice-dictation-and-media.md](categories/voice-dictation-and-media.md) |
@@ -56,7 +56,7 @@ Each category has its own page with the A–Z plugin table:
 | Notes, Learning & Onboarding | 72 | [notes-learning-and-onboarding.md](categories/notes-learning-and-onboarding.md) |
 | Quotas, Limits & Cost | 78 | [quotas-limits-and-cost.md](categories/quotas-limits-and-cost.md) |
 | Telemetry, Speed & Host Monitors | 52 | [telemetry-speed-and-host-monitors.md](categories/telemetry-speed-and-host-monitors.md) |
-| Remote Access & Host Utilities | 95 | [remote-access-and-host-utilities.md](categories/remote-access-and-host-utilities.md) |
+| Remote Access & Host Utilities | 94 | [remote-access-and-host-utilities.md](categories/remote-access-and-host-utilities.md) |
 | Fun & Games | 11 | [fun-and-games.md](categories/fun-and-games.md) |
 
 ## Requirement notes worth knowing

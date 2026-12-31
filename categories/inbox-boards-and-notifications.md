@@ -2,7 +2,7 @@
 
 # Inbox, Boards & Notifications
 
-_58 plugins_
+_59 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@ _58 plugins_
 | **[Kanban](https://github.com/VikashLoomba/roam-kanban)** `vikash.kanban`<br>v0.3.0 | Kanban boards for agents and owners to track, coordinate, and delegate work across Roam sessions. | [VikashLoomba](https://github.com/VikashLoomba) | `pi-roam plugin install git:github.com/VikashLoomba/roam-kanban` | [GitHub](https://github.com/VikashLoomba/roam-kanban) |
 | **[Needs Me](https://github.com/btcjon/pi-roam-pack/tree/main/plugins/ruddir-inbox)** `ruddir.inbox`<br>v0.1.0 | The Inbox as one feed: every request waiting for you shows as a full card you can answer in place, with a History tab of what was settled. | [btcjon](https://github.com/btcjon) | `pi-roam plugin install "$PWD/plugins/ruddir-inbox"  # from clone` | [GitHub](https://github.com/btcjon/pi-roam-pack/tree/main/plugins/ruddir-inbox) |
 | **[Notifications](https://github.com/pzyyll/pi-myagent/tree/main/roam/notifications)** `myroam.notifications`<br>v0.1.0 | Desktop alerts when a session run ends and when a new actionable inbox request arrives. | [pzyyll](https://github.com/pzyyll) | `pi-roam plugin install "$PWD/roam/notifications"  # from clone` | [GitHub](https://github.com/pzyyll/pi-myagent/tree/main/roam/notifications) |
+| **[Notify](https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/notify)** `notify`<br>v0.2.1 | Notifies you when an agent finishes and waits for you, on your computer or your phone. | [Diego Petrucci](https://github.com/diegopetrucci) | `pi-roam plugin install npm:pi-roam-notify` | [GitHub](https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/notify) |
 | **[Notify](https://github.com/unreallucas/pi-roam-plugins/tree/main/packages/notify)** `tung.notify`<br>v0.1.0 | Tells your phone when something needs you or is done. | [unreallucas](https://github.com/unreallucas) | `pi-roam plugin install "$PWD/packages/notify"  # from clone` | [GitHub](https://github.com/unreallucas/pi-roam-plugins/tree/main/packages/notify) |
 | **[Obo Knowledge](https://github.com/mpuig/pi-roam-obo-knowledge)** `obo.knowledge`<br>v0.1.0 | Local feed collections with searchable revision history. | [mpuig](https://github.com/mpuig) | `pi-roam plugin install git:github.com/mpuig/pi-roam-obo-knowledge` | [GitHub](https://github.com/mpuig/pi-roam-obo-knowledge) |
 | **[PMX Canvas](https://github.com/pskoett/pmx-canvas/tree/main/plugins/pi-roam)** `pskoett.pmx`<br>v0.1.0 | Open local PMX Canvas boards in Pi Roam, one board per session, with agent tools scoped to it. | [pskoett](https://github.com/pskoett) | `pi-roam plugin install "$PWD/plugins/pi-roam"  # from clone` | [GitHub](https://github.com/pskoett/pmx-canvas/tree/main/plugins/pi-roam) |

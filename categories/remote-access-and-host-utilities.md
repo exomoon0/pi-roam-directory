@@ -2,7 +2,7 @@
 
 # Remote Access & Host Utilities
 
-_95 plugins_
+_94 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -41,7 +41,6 @@ _95 plugins_
 | **[Network device](https://github.com/DrOlu/hyp-netdev)** `hyp.netdev`<br>v0.1.2 | A Pi Roam card for a network device reached through a jump machine — inspect a Cisco IOS-XE device and run read-only show queries through an SSH wrapper, with every action in the shared audit trail. | [Dr Olu](https://github.com/DrOlu) | `pi-roam plugin install npm:hyp-netdev` | [GitHub](https://github.com/DrOlu/hyp-netdev) |
 | **[NixOS](https://github.com/onemorerebuild/freeroam/tree/dev/plugins/nixos)** `nixos`<br>v0.1.0 | Makes projects and their settings from a file. | [onemorerebuild](https://github.com/onemorerebuild) | `pi-roam plugin install "$PWD/plugins/nixos"  # from clone` | [GitHub](https://github.com/onemorerebuild/freeroam/tree/dev/plugins/nixos) |
 | **[Notifications](https://github.com/uesyn/dotfiles/tree/main/home-manager/pi-roam/plugins/notifications)** `uesyn.notifications`<br>v0.1.0 | Opt-in Web Push for main conversation replies and failures. | [uesyn](https://github.com/uesyn) | `pi-roam plugin install "$PWD/home-manager/pi-roam/plugins/notifications"  # from clone` | [GitHub](https://github.com/uesyn/dotfiles/tree/main/home-manager/pi-roam/plugins/notifications) |
-| **[Notify](https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/notify)** `notify`<br>v0.2.1 | Notifies you when an agent finishes and waits for you, on your computer or your phone. | [Diego Petrucci](https://github.com/diegopetrucci) | `pi-roam plugin install "$PWD/plugins/notify"  # from clone` | [GitHub](https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/notify) |
 | **[Notify](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/notify)** `rcarmo.notify`<br>v0.4.12 | Pushover and HTTPS Web Push / webhook operator alerts with pi.secrets vault sealing, optional model summarizer, session triggers, and quiet-hour suppression. | [Rui Carmo](https://github.com/rcarmo) | `pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes` | [GitHub](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/notify) |
 | **[Oppi](https://github.com/duh17/oppi/tree/main/pi-extensions/oppi-roam)** `oppi.mobile`<br>v0.61.0 | Use Pi Roam from your iPhone or iPad with the Oppi app: follow your agents' chats, read files and answer requests. Once installed, open Settings, Oppi in Pi Roam, or ask an agent: set up Oppi on my phone. | [duh17](https://github.com/duh17) | `pi-roam plugin install "$PWD/pi-extensions/oppi-roam"  # from clone` | [GitHub](https://github.com/duh17/oppi/tree/main/pi-extensions/oppi-roam) |
 | **[Own server](https://github.com/luongnv89/pi-roam-plugins/tree/main/plugins/own-server)** `montimage.own-server`<br>v0.4.0 | Lets other people join this Pi without Radius: one button shares it inside your Tailscale network, or an SSH tunnel leads to a server elsewhere. | [Luong NGUYEN](https://github.com/luongnv89) | `pi-roam plugin install git:github.com/luongnv89/pi-roam-plugins` | [GitHub](https://github.com/luongnv89/pi-roam-plugins/tree/main/plugins/own-server) |
