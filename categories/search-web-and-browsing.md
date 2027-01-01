@@ -2,11 +2,10 @@
 
 # Search, Web & Browsing
 
-_78 plugins_
+_77 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
-| **[Agent switcher](https://github.com/jluzny/pi-roam-plugins/tree/main/switcher/plugin)** `local.switcher`<br>v0.1.0 | Ctrl+Tab through sessions and subagents, last used first, then those that need you and those working. | [jluzny](https://github.com/jluzny) | `pi-roam plugin install "$PWD/switcher/plugin"  # from clone` | [GitHub](https://github.com/jluzny/pi-roam-plugins/tree/main/switcher/plugin) |
 | **[Ardia](https://github.com/dbachelder/pi-roam-ardia)** `dbachelder.ardia`<br>v0.2.1 | Your live Ardia tabs beside a chat, shared between you and the agent. Requires pi.harness, pi.sessions, pi.transcript, pi.sign-in. | [dan bachelder](https://github.com/dbachelder) | `pi-roam plugin install npm:@dbachelder/pi-roam-ardia` | [GitHub](https://github.com/dbachelder/pi-roam-ardia) |
 | **[Brave Search](https://github.com/kensonjohnson/roam-tools/tree/main/plugins/brave-search)** `kenson.brave`<br>v0.1.0 | Search the web with Brave and read public articles as Markdown. | [kensonjohnson](https://github.com/kensonjohnson) | `pi-roam plugin install "$PWD/plugins/brave-search"  # from clone` | [GitHub](https://github.com/kensonjohnson/roam-tools/tree/main/plugins/brave-search) |
 | **[Browser](https://github.com/bscott/pi-roam-browser-plugin)** `bscott.browser`<br>v0.2.0 | A real Chromium on one of your machines, shown beside the Pi Roam conversation and shared by you and the agents. Requires pi.harness, pi.environments, pi.sessions, pi.transcript, pi.files. | [Brian Scott](https://github.com/bscott) | `pi-roam plugin install git:github.com/bscott/pi-roam-browser-plugin@v0.2.0` | [GitHub](https://github.com/bscott/pi-roam-browser-plugin) |

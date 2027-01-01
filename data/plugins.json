@@ -16142,6 +16142,20 @@
     "notes": "v1.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "local.plan-openspec",
+    "name": "Plan & OpenSpec",
+    "scope": "pi-roam",
+    "category": "Plans, Tasks, Skills & MCP",
+    "description": "See a project's PLAN.md roadmap and OpenSpec changes, who is working on what, and start the next step from there. Needs the `openspec` command.",
+    "repo_url": "https://github.com/jluzny/pi-roam-plugins/tree/main/plan-openspec/plugin",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/plan-openspec/plugin\"  # from clone",
+    "author_name": "jluzny",
+    "author_github": "https://github.com/jluzny",
+    "verified_source": "GitHub plugin.json manifest jluzny/pi-roam-plugins/plan-openspec/plugin/plugin.json (branch main); checked 2027-01-01",
+    "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
     "id": "w1.plan-table",
     "name": "Plan Table",
     "scope": "pi-roam",
@@ -16566,7 +16580,7 @@
     "name": "Auto-resume",
     "scope": "pi-roam",
     "category": "Quotas, Limits & Cost",
-    "description": "Resumes a session's main agent after a usage limit, once the limit's window is open again.",
+    "description": "A session stopped by a usage limit, an overload, a server error or a dropped connection goes on by itself: after the reset for Claude, Codex and OpenCode Go, else after growing waits. Can keep the last part of the 5-hour window for chosen projects.",
     "repo_url": "https://github.com/jluzny/pi-roam-plugins/tree/main/auto-resume/plugin",
     "demo_url": null,
     "install_cmd": "pi-roam plugin install \"$PWD/auto-resume/plugin\"  # from clone",
@@ -19642,20 +19656,6 @@
     "notes": "v0.2.1. Requires pi.environments, pi.ports."
   },
   {
-    "id": "local.switcher",
-    "name": "Agent switcher",
-    "scope": "pi-roam",
-    "category": "Search, Web & Browsing",
-    "description": "Ctrl+Tab through sessions and subagents, last used first, then those that need you and those working.",
-    "repo_url": "https://github.com/jluzny/pi-roam-plugins/tree/main/switcher/plugin",
-    "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/switcher/plugin\"  # from clone",
-    "author_name": "jluzny",
-    "author_github": "https://github.com/jluzny",
-    "verified_source": "GitHub plugin.json manifest jluzny/pi-roam-plugins/switcher/plugin/plugin.json (branch main); checked 2026-12-30",
-    "notes": "v0.1.0. Requires pi.coding, pi.sessions, pi.subagents, pi.transcript."
-  },
-  {
     "id": "dbachelder.ardia",
     "name": "Ardia",
     "scope": "pi-roam",
@@ -20746,6 +20746,20 @@
     "author_github": "https://github.com/scraymondjr",
     "verified_source": "GitHub plugin.json manifest scraymondjr/rrstack/tooling/ade/roam-trial/plugins/pictures/plugin.json (branch main) plus @earendil-works/pi-roam/v1 import in tooling/ade/roam-trial/plugins/pictures/web.tsx; checked 2026-12-28",
     "notes": "v0.1.0."
+  },
+  {
+    "id": "local.switcher",
+    "name": "Agent switcher",
+    "scope": "pi-roam",
+    "category": "Session Sidebar, Projects & Naming",
+    "description": "Ctrl+Tab through sessions and subagents, last used first, then those that need you and those working.",
+    "repo_url": "https://github.com/jluzny/pi-roam-plugins/tree/main/switcher/plugin",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/switcher/plugin\"  # from clone",
+    "author_name": "jluzny",
+    "author_github": "https://github.com/jluzny",
+    "verified_source": "GitHub plugin.json manifest jluzny/pi-roam-plugins/switcher/plugin/plugin.json (branch main); checked 2026-12-30",
+    "notes": "v0.1.0. Requires pi.coding, pi.sessions, pi.subagents, pi.transcript."
   },
   {
     "id": "mtgr.hover-archive",

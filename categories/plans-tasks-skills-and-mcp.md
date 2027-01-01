@@ -2,7 +2,7 @@
 
 # Plans, Tasks, Skills & MCP
 
-_63 plugins_
+_64 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -43,6 +43,7 @@ _63 plugins_
 | **[pi-goal-x](https://github.com/tmonk/pi-goal-x/tree/main/roam)** `pi-goal-x`<br>v0.1.0 | Goals for a session agent: it saves them, keeps them in view and keeps working on them. | [Thomas Monk](https://github.com/tmonk) | `pi-roam plugin install git:github.com/tmonk/pi-goal-x` | [GitHub](https://github.com/tmonk/pi-goal-x/tree/main/roam) |
 | **[Plan](https://github.com/PedroKlein/pi-roam-plugins/tree/main/plugins/plan)** `pedroklein.plan`<br>v0.1.0 | A plan the agent keeps while it works: steps, what each waits for and what came out. Steps only you can do wait in your Inbox. A plan in a workstream is shared by its sessions. | [pKlein](https://github.com/PedroKlein) | `pi-roam plugin install "$PWD/plugins/plan"  # from clone` | [GitHub](https://github.com/PedroKlein/pi-roam-plugins/tree/main/plugins/plan) |
 | **[Plan](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/plan)** `rcarmo.plan`<br>v1.1.0 | Session Plan checklist side-pane, 3-state read/write/edit/patch/update agent tools, and prefix-preserving context snapshots. | [Rui Carmo](https://github.com/rcarmo) | `pi-roam plugin install git:github.com/rcarmo/pi-roam-plugins --yes` | [GitHub](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/plan) |
+| **[Plan & OpenSpec](https://github.com/jluzny/pi-roam-plugins/tree/main/plan-openspec/plugin)** `local.plan-openspec`<br>v0.1.0 | See a project's PLAN.md roadmap and OpenSpec changes, who is working on what, and start the next step from there. Needs the `openspec` command. | [jluzny](https://github.com/jluzny) | `pi-roam plugin install "$PWD/plan-openspec/plugin"  # from clone` | [GitHub](https://github.com/jluzny/pi-roam-plugins/tree/main/plan-openspec/plugin) |
 | **[Plan Table](https://github.com/jeamy/pi-roam-plan-table)** `w1.plan-table`<br>v0.7.5 | A table where several agents develop one plan in turns: the first proposes version 1, each next one checks it, corrects it and works the corrections in, round after round, until a person accepts it or the rounds are used up. | [jeamy](https://github.com/jeamy) | `pi-roam plugin install git:github.com/jeamy/pi-roam-plan-table` | [GitHub](https://github.com/jeamy/pi-roam-plan-table) |
 | **[pstack 路由](https://github.com/musey168/pi-roam-plugins/tree/main/pi-roam-pstack)** `musey.pstack`<br>v0.1.0 | 给每个会话的提示词加一条常驻路由：非平凡的编程任务先读并遵循 pstack 的 poteto-mode 技能（替代 Cursor 的 Custom Mode）。 | [Musey](https://github.com/musey168) | `pi-roam plugin install "$PWD/pi-roam-pstack"  # from clone` | [GitHub](https://github.com/musey168/pi-roam-plugins/tree/main/pi-roam-pstack) |
 | **[Recipes](https://github.com/introspection-org/recipes/tree/main/src/roam/plugin)** `introspection.recipes`<br>v0.81.1 | Run a Recipe: its skills, tools, subagents, questions, file reviews and phases. | [Introspection](https://github.com/introspection-org) | `pi-roam plugin install npm:@introspection-ai/recipes` | [GitHub](https://github.com/introspection-org/recipes/tree/main/src/roam/plugin) |
