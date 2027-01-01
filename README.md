@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (1916 community Pi Roam plugins across 849 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (1917 community Pi Roam plugins across 849 public repositories and packages)
 - Searchable web catalog: [exomoon0.github.io/pi-roam-directory](https://exomoon0.github.io/pi-roam-directory/)
 
 ## Contents
@@ -28,7 +28,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-1916 verified community plugins across 849 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+1917 verified community plugins across 849 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 Each category has its own page with the A–Z plugin table:
 
@@ -40,7 +40,7 @@ Each category has its own page with the A–Z plugin table:
 | Local Models, Routers & Model Pickers | 58 | [local-models-routers-and-model-pickers.md](categories/local-models-routers-and-model-pickers.md) |
 | Git, PRs & Code Review | 108 | [git-prs-and-code-review.md](categories/git-prs-and-code-review.md) |
 | Editors, Terminals & Dev Tools | 207 | [editors-terminals-and-dev-tools.md](categories/editors-terminals-and-dev-tools.md) |
-| Context, Compaction & Memory | 72 | [context-compaction-and-memory.md](categories/context-compaction-and-memory.md) |
+| Context, Compaction & Memory | 73 | [context-compaction-and-memory.md](categories/context-compaction-and-memory.md) |
 | Chat Editing, Branching & Quotes | 86 | [chat-editing-branching-and-quotes.md](categories/chat-editing-branching-and-quotes.md) |
 | Multi-Agent, Swarms & Orchestration | 95 | [multi-agent-swarms-and-orchestration.md](categories/multi-agent-swarms-and-orchestration.md) |
 | Plans, Tasks, Skills & MCP | 63 | [plans-tasks-skills-and-mcp.md](categories/plans-tasks-skills-and-mcp.md) |

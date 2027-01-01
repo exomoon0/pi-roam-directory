@@ -2,7 +2,7 @@
 
 # Context, Compaction & Memory
 
-_72 plugins_
+_73 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ _72 plugins_
 | **[Condensed Milk + VCC](https://github.com/kmlaborat/condensed-milk-pi-vcc)** `condensed-milk-pi.vcc`<br>v0.1.0 | Deterministic compaction, token compression and raw-history recall for Pi Roam's agents. | [kmlaborat.](https://github.com/kmlaborat) | `pi-roam plugin install https://github.com/kmlaborat/condensed-milk-pi-vcc` | [GitHub](https://github.com/kmlaborat/condensed-milk-pi-vcc) |
 | **[Context autocompact](https://github.com/andornaut/pi-roam-context-autocompact)** `andornaut.context-autocompact`<br>v0.2.0 | Pi Roam plugin that compacts long conversations in the background, with limits scaled to each model's context window. | [andornaut](https://github.com/andornaut) | `pi-roam plugin install git:github.com/andornaut/pi-roam-context-autocompact` | [GitHub](https://github.com/andornaut/pi-roam-context-autocompact) |
 | **[Context breakdown](https://github.com/vantuh/pi-roam-plugins/tree/main/context)** `vantuh.context`<br>v0.1.0 | Replaces the composer's context figure with one whose popover shows what the context holds: the model, how full the window is, and each system prompt section and tool with its size. | [Ivan](https://github.com/vantuh) | `pi-roam plugin install <checkout>/context` | [GitHub](https://github.com/vantuh/pi-roam-plugins/tree/main/context) |
+| **[Context cap](https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/context-cap)** `context-cap`<br>v0.1.0 | Compacts conversations at about 400,000 tokens on models with a larger context window. | [Diego Petrucci](https://github.com/diegopetrucci) | `pi-roam plugin install npm:pi-roam-context-cap` | [GitHub](https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/context-cap) |
 | **[Context control](https://github.com/e4779/pi-etc/tree/main/packages/pi-roam-context-control)** `e4779.context-control`<br>v0.1.0 | Shows the model its own context usage and lets it curate its requests. | [Nick Ermakov](https://github.com/e4779) | `pi-roam plugin install <checkout>/packages/pi-roam-context-control` | [GitHub](https://github.com/e4779/pi-etc/tree/main/packages/pi-roam-context-control) |
 | **[Context Editor](https://github.com/jacobhausler/pi-roam-context-editor)** `local.context`<br>v0.3.0 | Let Pi Roam agents prune, summarize and restore their working context without rewriting the saved chat. | [Jacob Hausler](https://github.com/jacobhausler) | `pi-roam plugin install npm:pi-roam-context-editor` | [GitHub](https://github.com/jacobhausler/pi-roam-context-editor) |
 | **[Context extras](https://github.com/huaxel/dotfiles/tree/main/config/pi/plugins/context-extras)** `local.context-extras`<br>v0.1.0 | Session-scoped pinned constraints injected into the agent prompt. | [Juan Benjumea](https://github.com/huaxel) | `pi-roam plugin install "$PWD/config/pi/plugins/context-extras"  # from clone` | [GitHub](https://github.com/huaxel/dotfiles/tree/main/config/pi/plugins/context-extras) |
