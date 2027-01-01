@@ -16576,18 +16576,18 @@
     "notes": "v3.16.0. Requires pi.providers, pi.sessions."
   },
   {
-    "id": "local.auto-resume",
+    "id": "jluzny.auto-resume",
     "name": "Auto-resume",
     "scope": "pi-roam",
     "category": "Quotas, Limits & Cost",
     "description": "A session stopped by a usage limit, an overload, a server error or a dropped connection goes on by itself: after the reset for Claude, Codex and OpenCode Go, else after growing waits. Can keep the last part of the 5-hour window for chosen projects.",
-    "repo_url": "https://github.com/jluzny/pi-roam-plugins/tree/main/auto-resume/plugin",
+    "repo_url": "https://github.com/jluzny/pi-roam-auto-resume",
     "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/auto-resume/plugin\"  # from clone",
+    "install_cmd": "pi-roam plugin install https://github.com/jluzny/pi-roam-auto-resume",
     "author_name": "jluzny",
     "author_github": "https://github.com/jluzny",
-    "verified_source": "GitHub plugin.json manifest jluzny/pi-roam-plugins/auto-resume/plugin/plugin.json (branch main); checked 2026-12-30",
-    "notes": "v0.1.0. Requires pi.harness, pi.providers, pi.sessions, pi.transcript."
+    "verified_source": "GitHub plugin.json manifest jluzny/pi-roam-auto-resume/plugin.json (branch main); checked 2027-01-01",
+    "notes": "v0.2.0. Requires pi.harness, pi.providers, pi.sessions, pi.transcript; Pi Roam 1.11+ and git."
   },
   {
     "id": "background.jobs",
