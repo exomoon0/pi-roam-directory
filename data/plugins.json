@@ -26906,5 +26906,19 @@
     "author_github": "https://github.com/stijoh",
     "verified_source": "GitHub plugin.json manifest (https://github.com/stijoh/pi-snapmaker-u1/blob/9c16fb5d83c3f961839ced4199a8282df49f5151/plugin.json); checked 2027-01-02",
     "notes": "v0.2.0. Pi Roam >=1.12.0 on Linux (macOS paths untested). OpenSCAD WASM is bundled; slicing requires Snapmaker Orca installed as snapmaker-orca (tested with 2.4.1 and 2.4.3). Never starts, pauses, stops, heats, or moves a print (chamber light toggle only)."
+  },
+  {
+    "id": "stijoh.arduino",
+    "name": "Arduino Studio",
+    "scope": "pi-roam",
+    "category": "Inline Widgets, Visuals & Canvas",
+    "description": "Design, wire, simulate, and program Arduino Uno and Nano circuits on a live solderless breadboard together with agents. Includes starter components (LEDs, resistors, buttons, potentiometers, servo, piezo buzzer, HC-SR04, NeoPixel strips/rings, 128x64 SSD1306 OLED, 16x2 I2C LCD), instant simulation, real ATmega328P avr8js emulation, and optional arduino-cli compile and USB upload.",
+    "repo_url": "https://github.com/stijoh/pi-arduino",
+    "demo_url": "",
+    "install_cmd": "pi-roam plugin install git:github.com/stijoh/pi-arduino",
+    "author_name": "Stian Johansen",
+    "author_github": "https://github.com/stijoh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/stijoh/pi-arduino/blob/5fae5307da07c560750310ec14960c7cec735eee/plugin.json); checked 2027-01-02",
+    "notes": "v0.1.0. MIT. Requires Pi Roam >=1.12.0. Instant Sim works out of the box with no external toolchain; AVR8 (avr8js) compilation and USB upload require arduino-cli with the arduino:avr core installed on the Pi server machine."
   }
 ]
