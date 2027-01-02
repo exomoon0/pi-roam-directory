@@ -12372,8 +12372,8 @@
     "install_cmd": "pi-roam plugin install npm:@apoapostolov/pi-roam-ask-next",
     "author_name": "apoapostolov",
     "author_github": "https://github.com/apoapostolov",
-    "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/ask-next) plus npm @apoapostolov/pi-roam-ask-next@1.2.2 tarball; checked 2026-12-29",
-    "notes": "v1.2.2. Verified community Pi Roam plugin via npm tarball."
+    "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/ask-next) plus npm @apoapostolov/pi-roam-ask-next@1.2.3 tarball; checked 2027-01-02",
+    "notes": "v1.2.3. Verified community Pi Roam plugin via npm tarball."
   },
   {
     "id": "estebanforge.askuserquestion",
@@ -14248,8 +14248,8 @@
     "install_cmd": "pi-roam plugin install npm:@apoapostolov/pi-roam-project-orchestrator",
     "author_name": "apoapostolov",
     "author_github": "https://github.com/apoapostolov",
-    "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/project-orchestrator) plus npm @apoapostolov/pi-roam-project-orchestrator@1.0.5 tarball; checked 2026-12-29",
-    "notes": "v1.1.0. Verified community Pi Roam plugin via npm tarball."
+    "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/project-orchestrator) plus npm @apoapostolov/pi-roam-project-orchestrator@1.2.0 tarball; checked 2027-01-02",
+    "notes": "v1.2.0. Verified community Pi Roam plugin via npm tarball."
   },
   {
     "id": "afzal.projects",
@@ -26864,5 +26864,33 @@
     "author_github": "https://github.com/tomdavenport",
     "verified_source": "GitHub plugin.json manifest tomdavenport/pi-roam-skill-tree/plugin.json (tag v0.2.0) plus @earendil-works/pi-roam/v1 import in plugin.ts; checked 2027-01-02",
     "notes": "v0.2.0. Tested on Pi Roam 1.12.0 with Node 26.15.1. Requires an owner account and active Home, Transcript and Coding plugins. The Cited brief example also uses Docs and Markdown documents. Reads skill metadata on the server. Drafting does not call a model or send a message."
+  },
+  {
+    "id": "apo.humanizer",
+    "name": "Humanizer",
+    "scope": "pi-roam",
+    "category": "Multi-Agent, Swarms & Orchestration",
+    "description": "Checks prose the agent writes for people (READMEs, CHANGELOGs, docs) for stock phrases, inflated claims and leftover template text, and rewrites a passage through the Hemmingway writing model when you allow it. Tools the agent calls, not a gate on replies.",
+    "repo_url": "https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/humanizer",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@apoapostolov/pi-roam-humanizer",
+    "author_name": "apoapostolov",
+    "author_github": "https://github.com/apoapostolov",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/humanizer) plus npm @apoapostolov/pi-roam-humanizer@0.3.0 tarball; checked 2027-01-02",
+    "notes": "v0.3.0. Requires pi.harness. Verified via npm tarball."
+  },
+  {
+    "id": "apo.inline-images",
+    "name": "Inline images",
+    "scope": "pi-roam",
+    "category": "Messaging & Collaboration",
+    "description": "Shows images right in the chat: the ones an answer names, the ones the agent worked with, and the ones you attach.",
+    "repo_url": "https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/inline-images",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@apoapostolov/pi-roam-inline-images",
+    "author_name": "apoapostolov",
+    "author_github": "https://github.com/apoapostolov",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/inline-images) plus npm @apoapostolov/pi-roam-inline-images@1.0.0 tarball; checked 2027-01-02",
+    "notes": "v1.0.0. Verified community Pi Roam plugin via npm tarball."
   }
 ]
