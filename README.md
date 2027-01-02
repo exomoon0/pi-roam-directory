@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (1921 community Pi Roam plugins across 854 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (1922 community Pi Roam plugins across 855 public repositories and packages)
 - Searchable web catalog: [exomoon0.github.io/pi-roam-directory](https://exomoon0.github.io/pi-roam-directory/)
 
 ## Contents
@@ -28,7 +28,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-1921 verified community plugins across 854 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+1922 verified community plugins across 855 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 Each category has its own page with the A–Z plugin table:
 
@@ -51,7 +51,7 @@ Each category has its own page with the A–Z plugin table:
 | Voice, Dictation & Media | 97 | [voice-dictation-and-media.md](categories/voice-dictation-and-media.md) |
 | Automation & Scheduling | 52 | [automation-and-scheduling.md](categories/automation-and-scheduling.md) |
 | Themes & Appearance | 106 | [themes-and-appearance.md](categories/themes-and-appearance.md) |
-| Inline Widgets, Visuals & Canvas | 51 | [inline-widgets-visuals-and-canvas.md](categories/inline-widgets-visuals-and-canvas.md) |
+| Inline Widgets, Visuals & Canvas | 52 | [inline-widgets-visuals-and-canvas.md](categories/inline-widgets-visuals-and-canvas.md) |
 | UI Layout, Input & Accessibility | 53 | [ui-layout-input-and-accessibility.md](categories/ui-layout-input-and-accessibility.md) |
 | Notes, Learning & Onboarding | 72 | [notes-learning-and-onboarding.md](categories/notes-learning-and-onboarding.md) |
 | Quotas, Limits & Cost | 78 | [quotas-limits-and-cost.md](categories/quotas-limits-and-cost.md) |

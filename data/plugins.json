@@ -26892,5 +26892,19 @@
     "author_github": "https://github.com/apoapostolov",
     "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/inline-images) plus npm @apoapostolov/pi-roam-inline-images@1.0.0 tarball; checked 2027-01-02",
     "notes": "v1.0.0. Verified community Pi Roam plugin via npm tarball."
+  },
+  {
+    "id": "stijoh.snapmaker-u1",
+    "name": "Snapmaker U1",
+    "scope": "pi-roam",
+    "category": "Inline Widgets, Visuals & Canvas",
+    "description": "Design multi-color OpenSCAD parts together (people and agents) with Customizer sliders, live 3D CAD preview, spot remarks, Snapmaker Orca slicing with automatic filament matching, and local U1 status/camera/light.",
+    "repo_url": "https://github.com/stijoh/pi-snapmaker-u1",
+    "demo_url": "",
+    "install_cmd": "pi-roam plugin install git:github.com/stijoh/pi-snapmaker-u1",
+    "author_name": "Stian Johansen",
+    "author_github": "https://github.com/stijoh",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/stijoh/pi-snapmaker-u1/blob/9c16fb5d83c3f961839ced4199a8282df49f5151/plugin.json); checked 2027-01-02",
+    "notes": "v0.2.0. Pi Roam >=1.12.0 on Linux (macOS paths untested). OpenSCAD WASM is bundled; slicing requires Snapmaker Orca installed as snapmaker-orca (tested with 2.4.1 and 2.4.3). Never starts, pauses, stops, heats, or moves a print (chamber light toggle only)."
   }
 ]
