@@ -2,7 +2,7 @@
 
 # Plans, Tasks, Skills & MCP
 
-_64 plugins_
+_65 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@ _64 plugins_
 | **[Skill Picker](https://github.com/Mt1Gr/agents-native-slopware/tree/main/pi-roam/plugins/skill-picker)** `mtgr.skill-picker`<br>v0.1.0 | Type $ to pick skills and prompt templates, most used first. | [Mt1Gr](https://github.com/Mt1Gr) | `pi-roam plugin install "$PWD/pi-roam/plugins/skill-picker"  # from clone` | [GitHub](https://github.com/Mt1Gr/agents-native-slopware/tree/main/pi-roam/plugins/skill-picker) |
 | **[Skill search](https://github.com/minhtri2710/config-roam)** `beowulf.config`<br>v0.1.0 | Keeps the skills list out of the prompt: agents search for skills, a clearly matching one loads by itself, and single skills can be switched off. | [Trần Minh Trí](https://github.com/minhtri2710) | `pi-roam plugin install git:github.com/minhtri2710/config-roam` | [GitHub](https://github.com/minhtri2710/config-roam) |
 | **[Skill switches](https://github.com/kht6163/pi-roam-plugins/tree/main/plugins/skills)** `kht6163.skills`<br>v0.2.0 | A switch on every skill in Pi Roam's own list of skills. | [kht6163](https://github.com/kht6163) | `pi-roam plugin install "$PWD/plugins/skills"  # from clone` | [GitHub](https://github.com/kht6163/pi-roam-plugins/tree/main/plugins/skills) |
+| **[Skill Tree for Pi Roam](https://github.com/tomdavenport/pi-roam-skill-tree)** `roamkit.skilltree`<br>v0.2.0 | Browse agent skills on an RPG-style tree and combine instructions into an editable chat draft. Requires a Pi Roam owner account. | [Tom Davenport](https://github.com/tomdavenport) | `pi-roam plugin install git:github.com/tomdavenport/pi-roam-skill-tree@v0.2.0` | [GitHub](https://github.com/tomdavenport/pi-roam-skill-tree) · [Demo](https://github.com/tomdavenport/pi-roam-skill-tree/blob/v0.2.0/README.md#keep-a-favourite-under-buff) |
 | **[Skills](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/better-skills-tool)** `howaboua.skills`<br>v0.1.0 | Progressive, hierarchical skill discovery via an on-demand tool to keep prompt context lean and cache-friendly. | [Howaboua](https://github.com/IgorWarzocha) | `pi-roam plugin install npm:@howaboua/pi-roam-better-skills-tool` | [GitHub](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/better-skills-tool) |
 | **[Skills drift](https://github.com/huaxel/dotfiles/tree/main/config/pi/plugins/skills-drift)** `local.skills-drift`<br>v0.1.0 | Reports entries installed directly into ~/.agents/skills instead of linked to the skill catalog. | [Juan Benjumea](https://github.com/huaxel) | `pi-roam plugin install "$PWD/config/pi/plugins/skills-drift"  # from clone` | [GitHub](https://github.com/huaxel/dotfiles/tree/main/config/pi/plugins/skills-drift) |
 | **[Task list](https://github.com/shariqriazz/pi-roam-power-pack/tree/main/plugins/tasks)** `powerpack.tasks`<br>v0.2.1 | Live collaborative task checklists with a session side pane, race-free updates, and compaction-resilient context. | [Shariq Riaz](https://github.com/shariqriazz) | `pi-roam plugin install git:github.com/shariqriazz/pi-roam-power-pack` | [GitHub](https://github.com/shariqriazz/pi-roam-power-pack/tree/main/plugins/tasks) |
