@@ -4863,13 +4863,13 @@
     "scope": "pi-roam",
     "category": "Context, Compaction & Memory",
     "description": "Maki's project-scoped memory tool and /memory picker for Pi Roam, on the same files maki uses.",
-    "repo_url": "https://github.com/jluzny/pi-roam-plugins/tree/main/maki-memory/plugin",
+    "repo_url": "https://github.com/jluzny/pi-roam-maki-memory",
     "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/maki-memory/plugin\"  # from clone",
+    "install_cmd": "pi-roam plugin install https://github.com/jluzny/pi-roam-maki-memory",
     "author_name": "jluzny",
     "author_github": "https://github.com/jluzny",
-    "verified_source": "GitHub plugin.json manifest (https://github.com/jluzny/pi-roam-plugins/tree/main/maki-memory/plugin); checked 2026-12-28",
-    "notes": "v0.1.0. Verified community Pi Roam plugin."
+    "verified_source": "GitHub plugin.json manifest jluzny/pi-roam-maki-memory/plugin.json (branch main); checked 2027-01-02",
+    "notes": "v0.1.0. Requires Pi Roam 1.11+."
   },
   {
     "id": "gefersonhess.marginalia",
@@ -16604,20 +16604,6 @@
     "notes": "v3.16.0. Requires pi.providers, pi.sessions."
   },
   {
-    "id": "local.auto-resume",
-    "name": "Auto-resume",
-    "scope": "pi-roam",
-    "category": "Quotas, Limits & Cost",
-    "description": "Resumes a session's main agent after a usage limit, once the limit's window is open again.",
-    "repo_url": "https://github.com/jluzny/pi-roam-plugins/tree/main/auto-resume/plugin",
-    "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/auto-resume/plugin\"  # from clone",
-    "author_name": "jluzny",
-    "author_github": "https://github.com/jluzny",
-    "verified_source": "GitHub plugin.json manifest jluzny/pi-roam-plugins/auto-resume/plugin/plugin.json (branch main); checked 2026-12-30",
-    "notes": "v0.1.0. Requires pi.harness, pi.providers, pi.sessions, pi.transcript."
-  },
-  {
     "id": "background.jobs",
     "name": "Background jobs",
     "scope": "pi-roam",
@@ -19673,15 +19659,15 @@
     "id": "local.switcher",
     "name": "Agent switcher",
     "scope": "pi-roam",
-    "category": "Search, Web & Browsing",
+    "category": "Session Sidebar, Projects & Naming",
     "description": "Ctrl+Tab through sessions and subagents, last used first, then those that need you and those working.",
-    "repo_url": "https://github.com/jluzny/pi-roam-plugins/tree/main/switcher/plugin",
+    "repo_url": "https://github.com/jluzny/pi-roam-agent-switcher",
     "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/switcher/plugin\"  # from clone",
+    "install_cmd": "pi-roam plugin install https://github.com/jluzny/pi-roam-agent-switcher",
     "author_name": "jluzny",
     "author_github": "https://github.com/jluzny",
-    "verified_source": "GitHub plugin.json manifest jluzny/pi-roam-plugins/switcher/plugin/plugin.json (branch main); checked 2026-12-30",
-    "notes": "v0.1.0. Requires pi.coding, pi.sessions, pi.subagents, pi.transcript."
+    "verified_source": "GitHub plugin.json manifest jluzny/pi-roam-agent-switcher/plugin.json (branch main); checked 2027-01-02",
+    "notes": "v0.2.0. Requires pi.coding, pi.sessions, pi.subagents, pi.transcript; Pi Roam 1.11+."
   },
   {
     "id": "dbachelder.ardia",
@@ -26836,5 +26822,33 @@
     "author_github": "https://github.com/btcjon",
     "verified_source": "GitHub plugin.json manifest btcjon/pi-roam-pack/plugins/ruddir-screenshot/plugin.json (branch main) plus @earendil-works/pi-roam/v1 import in plugins/ruddir-screenshot/web.tsx; checked 2026-12-28",
     "notes": "v0.1.0. Requires pi.sessions, pi.transcript."
+  },
+  {
+    "id": "local.plan-openspec",
+    "name": "Plan & OpenSpec",
+    "scope": "pi-roam",
+    "category": "Plans, Tasks, Skills & MCP",
+    "description": "See a project's PLAN.md roadmap and OpenSpec changes, who is working on what, and start the next step from there. Needs the `openspec` command.",
+    "repo_url": "https://github.com/jluzny/pi-roam-plan-openspec",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install https://github.com/jluzny/pi-roam-plan-openspec",
+    "author_name": "jluzny",
+    "author_github": "https://github.com/jluzny",
+    "verified_source": "GitHub plugin.json manifest jluzny/pi-roam-plan-openspec/plugin.json (branch main); checked 2027-01-02",
+    "notes": "v0.2.0. Requires Pi Roam 1.10+; needs the `openspec` command."
+  },
+  {
+    "id": "jluzny.auto-resume",
+    "name": "Auto-resume",
+    "scope": "pi-roam",
+    "category": "Quotas, Limits & Cost",
+    "description": "A session stopped by a usage limit, an overload, a server error or a dropped connection goes on by itself: after the reset for Claude, Codex and OpenCode Go, else after growing waits. Can keep the last part of the 5-hour window for chosen projects.",
+    "repo_url": "https://github.com/jluzny/pi-roam-auto-resume",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install https://github.com/jluzny/pi-roam-auto-resume",
+    "author_name": "jluzny",
+    "author_github": "https://github.com/jluzny",
+    "verified_source": "GitHub plugin.json manifest jluzny/pi-roam-auto-resume/plugin.json (branch main); checked 2027-01-02",
+    "notes": "v0.2.2. Requires pi.harness, pi.providers, pi.sessions, pi.transcript; Pi Roam 1.11+ and git."
   }
 ]
