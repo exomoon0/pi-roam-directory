@@ -1799,11 +1799,11 @@
     "description": "Sends a prompt to a session's agent at a set time, on the days you choose.",
     "repo_url": "https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/scheduler",
     "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/plugins/scheduler\"  # from clone",
+    "install_cmd": "pi-roam plugin install npm:pi-roam-scheduler",
     "author_name": "Diego Petrucci",
     "author_github": "https://github.com/diegopetrucci",
-    "verified_source": "GitHub plugin.json manifest (https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/scheduler); checked 2026-12-27",
-    "notes": "v0.1.2. Requires pi.harness, pi.sessions."
+    "verified_source": "GitHub plugin.json manifest (https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/scheduler) plus npm pi-roam-scheduler@0.1.4; checked 2027-01-01",
+    "notes": "v0.1.4. Requires pi.harness, pi.sessions. MIT. npm:pi-roam-plugins installs all eight plugins of the repository. The Mac app can't install from npm yet; there, use git:github.com/diegopetrucci/pi-roam-plugins@release, which also installs all eight. Install a plugin from one source only."
   },
   {
     "id": "local.schedules",
@@ -2658,6 +2658,20 @@
     "author_github": "https://github.com/henn1001",
     "verified_source": "GitHub plugin.json manifest plus plugin.ts import of @earendil-works/pi-roam/v1 (https://github.com/henn1001/pi-roam-stuff/tree/master/packages/quote-reply); checked 2026-12-27",
     "notes": "v0.1.0. Requires pi.transcript."
+  },
+  {
+    "id": "quote-reply",
+    "name": "Quote reply",
+    "scope": "pi-roam",
+    "category": "Chat Editing, Branching & Quotes",
+    "description": "Select text in an answer and press Reply to quote it in your message.",
+    "repo_url": "https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/quote-reply",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:pi-roam-quote-reply",
+    "author_name": "Diego Petrucci",
+    "author_github": "https://github.com/diegopetrucci",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/quote-reply) plus npm pi-roam-quote-reply@0.1.1; checked 2027-01-01",
+    "notes": "v0.1.1. Requires pi.transcript. MIT. Reply may stop showing after a Pi Roam update until the plugin is updated. npm:pi-roam-plugins installs all eight plugins of the repository. The Mac app can't install from npm yet; there, use git:github.com/diegopetrucci/pi-roam-plugins@release, which also installs all eight. Install a plugin from one source only."
   },
   {
     "id": "geronimo.quote-selection",
@@ -4548,6 +4562,20 @@
     "author_github": "https://github.com/vantuh",
     "verified_source": "GitHub plugin.json manifest (https://github.com/vantuh/pi-roam-plugins/tree/main/context); checked 2026-12-24",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "context-cap",
+    "name": "Context cap",
+    "scope": "pi-roam",
+    "category": "Context, Compaction & Memory",
+    "description": "Compacts conversations at about 400,000 tokens on models with a larger context window.",
+    "repo_url": "https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/context-cap",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:pi-roam-context-cap",
+    "author_name": "Diego Petrucci",
+    "author_github": "https://github.com/diegopetrucci",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/context-cap) plus npm pi-roam-context-cap@0.1.0; checked 2027-01-01",
+    "notes": "v0.1.0. Requires pi.harness, pi.providers. MIT. On after the install, for every session and its subagents, also existing ones. A compaction can't be undone. Change the limit or turn it off in Settings → Things → Context cap. npm:pi-roam-plugins installs all eight plugins of the repository. The Mac app can't install from npm yet; there, use git:github.com/diegopetrucci/pi-roam-plugins@release, which also installs all eight. Install a plugin from one source only."
   },
   {
     "id": "e4779.context-control",
@@ -8407,11 +8435,11 @@
     "description": "Asks a strong model of another family to review a change against its task, without changing anything.",
     "repo_url": "https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/code-reviewer",
     "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/plugins/code-reviewer\"  # from clone",
+    "install_cmd": "pi-roam plugin install npm:pi-roam-code-reviewer",
     "author_name": "Diego Petrucci",
     "author_github": "https://github.com/diegopetrucci",
-    "verified_source": "GitHub plugin.json manifest (https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/code-reviewer); checked 2026-12-27",
-    "notes": "v0.1.2. Requires pi.harness, pi.providers, pi.subagents."
+    "verified_source": "GitHub plugin.json manifest (https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/code-reviewer) plus npm pi-roam-code-reviewer@0.1.4; checked 2027-01-01",
+    "notes": "v0.1.4. Requires pi.harness, pi.providers, pi.subagents. MIT. Needs Pi Roam's subagents and code mode to be on. npm:pi-roam-plugins installs all eight plugins of the repository. The Mac app can't install from npm yet; there, use git:github.com/diegopetrucci/pi-roam-plugins@release, which also installs all eight. Install a plugin from one source only."
   },
   {
     "id": "matt.colophon",
@@ -10190,6 +10218,20 @@
     "author_github": "https://github.com/pzyyll",
     "verified_source": "GitHub plugin.json manifest pzyyll/pi-myagent/roam/notifications/plugin.json (branch main) plus @earendil-works/pi-roam/v1 import in roam/notifications/web.tsx; checked 2026-12-28",
     "notes": "v0.1.0."
+  },
+  {
+    "id": "notify",
+    "name": "Notify",
+    "scope": "pi-roam",
+    "category": "Inbox, Boards & Notifications",
+    "description": "Notifies you when an agent finishes and waits for you, on your computer or your phone.",
+    "repo_url": "https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/notify",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:pi-roam-notify",
+    "author_name": "Diego Petrucci",
+    "author_github": "https://github.com/diegopetrucci",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/notify) plus npm pi-roam-notify@0.3.1; checked 2027-01-01",
+    "notes": "v0.3.1. Requires pi.sessions. MIT. Phone notifications need the ntfy app. The start of each answer goes to your ntfy topic's server, except in Private sessions, unless you turn off Show the answer. A click on the Mac that Pi runs on opens the session in the Pi Roam app. A tap on a phone opens it in the browser if your Pi has a public address or remote access through Radius; the link, with your Pi's host name, then goes to the topic's server too. npm:pi-roam-plugins installs all eight plugins of the repository. The Mac app can't install from npm yet; there, use git:github.com/diegopetrucci/pi-roam-plugins@release, which also installs all eight. Install a plugin from one source only."
   },
   {
     "id": "tung.notify",
@@ -13671,11 +13713,11 @@
     "description": "Asks a strong model of another family to argue against a plan, a design or a conclusion.",
     "repo_url": "https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/contrarian",
     "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/plugins/contrarian\"  # from clone",
+    "install_cmd": "pi-roam plugin install npm:pi-roam-contrarian",
     "author_name": "Diego Petrucci",
     "author_github": "https://github.com/diegopetrucci",
-    "verified_source": "npm pi-roam-contrarian@0.1.0 tarball package/plugin.json plus @earendil-works/pi-roam/v1 import in package/contract.ts; checked 2026-12-28",
-    "notes": "v0.1.2. Requires pi.harness, pi.providers, pi.subagents."
+    "verified_source": "GitHub plugin.json manifest (https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/contrarian) plus npm pi-roam-contrarian@0.1.4; checked 2027-01-01",
+    "notes": "v0.1.4. Requires pi.harness, pi.providers, pi.subagents. MIT. Needs Pi Roam's subagents and code mode to be on. npm:pi-roam-plugins installs all eight plugins of the repository. The Mac app can't install from npm yet; there, use git:github.com/diegopetrucci/pi-roam-plugins@release, which also installs all eight. Install a plugin from one source only."
   },
   {
     "id": "anw.coordinators",
@@ -13797,11 +13839,11 @@
     "description": "Hands one task to a subagent that implements and checks it in your folder.",
     "repo_url": "https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/developer",
     "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/plugins/developer\"  # from clone",
+    "install_cmd": "pi-roam plugin install npm:pi-roam-developer",
     "author_name": "Diego Petrucci",
     "author_github": "https://github.com/diegopetrucci",
-    "verified_source": "npm pi-roam-developer@0.1.0 tarball package/plugin.json plus @earendil-works/pi-roam/v1 import in package/contract.ts; checked 2026-12-28",
-    "notes": "v0.1.2. Requires pi.harness, pi.providers, pi.subagents."
+    "verified_source": "GitHub plugin.json manifest (https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/developer) plus npm pi-roam-developer@0.1.4; checked 2027-01-01",
+    "notes": "v0.1.4. Requires pi.harness, pi.providers, pi.subagents. MIT. Needs Pi Roam's subagents and code mode to be on. The subagent runs commands without asking you. npm:pi-roam-plugins installs all eight plugins of the repository. The Mac app can't install from npm yet; there, use git:github.com/diegopetrucci/pi-roam-plugins@release, which also installs all eight. Install a plugin from one source only."
   },
   {
     "id": "dean.executive-hub",
@@ -14035,11 +14077,11 @@
     "description": "Asks a strong model of another family for a second opinion.",
     "repo_url": "https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/oracle",
     "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/plugins/oracle\"  # from clone",
+    "install_cmd": "pi-roam plugin install npm:pi-roam-oracle",
     "author_name": "Diego Petrucci",
     "author_github": "https://github.com/diegopetrucci",
-    "verified_source": "npm pi-roam-oracle@0.1.0 tarball package/plugin.json plus @earendil-works/pi-roam/v1 import in package/contract.ts; checked 2026-12-28",
-    "notes": "v0.1.2. Requires pi.harness, pi.providers, pi.subagents."
+    "verified_source": "GitHub plugin.json manifest (https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/oracle) plus npm pi-roam-oracle@0.1.4; checked 2027-01-01",
+    "notes": "v0.1.4. Requires pi.harness, pi.providers, pi.subagents. MIT. Needs Pi Roam's subagents and code mode to be on. npm:pi-roam-plugins installs all eight plugins of the repository. The Mac app can't install from npm yet; there, use git:github.com/diegopetrucci/pi-roam-plugins@release, which also installs all eight. Install a plugin from one source only."
   },
   {
     "id": "gdezan.orchestrate",
@@ -18086,20 +18128,6 @@
     "author_github": "https://github.com/uesyn",
     "verified_source": "GitHub plugin.json manifest uesyn/dotfiles/home-manager/pi-roam/plugins/notifications/plugin.json (branch main) plus @earendil-works/pi-roam/v1 import in home-manager/pi-roam/plugins/notifications/contract.ts; checked 2026-12-30",
     "notes": "v0.1.0. Requires pi.coding, pi.sessions, pi.harness, pi.sign-in, pi.secrets, pi.preferences."
-  },
-  {
-    "id": "notify",
-    "name": "Notify",
-    "scope": "pi-roam",
-    "category": "Remote Access & Host Utilities",
-    "description": "Notifies you when an agent finishes and waits for you, on your computer or your phone.",
-    "repo_url": "https://github.com/diegopetrucci/pi-roam-plugins/tree/main/plugins/notify",
-    "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/plugins/notify\"  # from clone",
-    "author_name": "Diego Petrucci",
-    "author_github": "https://github.com/diegopetrucci",
-    "verified_source": "npm pi-roam-notify@0.1.0 tarball package/plugin.json plus @earendil-works/pi-roam/v1 import in package/contract.ts; checked 2026-12-28",
-    "notes": "v0.2.1. Requires pi.sessions."
   },
   {
     "id": "rcarmo.notify",
