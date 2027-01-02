@@ -16268,6 +16268,20 @@
     "notes": "v0.2.0. Requires pi.prompt."
   },
   {
+    "id": "roamkit.skilltree",
+    "name": "Skill Tree for Pi Roam",
+    "scope": "pi-roam",
+    "category": "Plans, Tasks, Skills & MCP",
+    "description": "Browse agent skills on an RPG-style tree and combine instructions into an editable chat draft. Requires a Pi Roam owner account.",
+    "repo_url": "https://github.com/tomdavenport/pi-roam-skill-tree",
+    "demo_url": "https://github.com/tomdavenport/pi-roam-skill-tree/blob/v0.2.0/README.md#keep-a-favourite-under-buff",
+    "install_cmd": "pi-roam plugin install git:github.com/tomdavenport/pi-roam-skill-tree@v0.2.0",
+    "author_name": "Tom Davenport",
+    "author_github": "https://github.com/tomdavenport",
+    "verified_source": "GitHub plugin.json manifest tomdavenport/pi-roam-skill-tree/plugin.json (tag v0.2.0) plus @earendil-works/pi-roam/v1 import in plugin.ts; checked 2027-01-02",
+    "notes": "v0.2.0. Tested on Pi Roam 1.12.0 with Node 26.15.1. Requires an owner account and active Home, Transcript and Coding plugins. The Cited brief example also uses Docs and Markdown documents. Reads skill metadata on the server. Drafting does not call a model or send a message."
+  },
+  {
     "id": "howaboua.skills",
     "name": "Skills",
     "scope": "pi-roam",

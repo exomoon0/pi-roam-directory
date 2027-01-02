@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (1915 community Pi Roam plugins across 849 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (1916 community Pi Roam plugins across 850 public repositories and packages)
 - Searchable web catalog: [exomoon0.github.io/pi-roam-directory](https://exomoon0.github.io/pi-roam-directory/)
 
 ## Contents
@@ -28,7 +28,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-1915 verified community plugins across 849 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+1916 verified community plugins across 850 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 Each category has its own page with the A–Z plugin table:
 
@@ -43,7 +43,7 @@ Each category has its own page with the A–Z plugin table:
 | Context, Compaction & Memory | 72 | [context-compaction-and-memory.md](categories/context-compaction-and-memory.md) |
 | Chat Editing, Branching & Quotes | 85 | [chat-editing-branching-and-quotes.md](categories/chat-editing-branching-and-quotes.md) |
 | Multi-Agent, Swarms & Orchestration | 95 | [multi-agent-swarms-and-orchestration.md](categories/multi-agent-swarms-and-orchestration.md) |
-| Plans, Tasks, Skills & MCP | 63 | [plans-tasks-skills-and-mcp.md](categories/plans-tasks-skills-and-mcp.md) |
+| Plans, Tasks, Skills & MCP | 64 | [plans-tasks-skills-and-mcp.md](categories/plans-tasks-skills-and-mcp.md) |
 | Session Sidebar, Projects & Naming | 126 | [session-sidebar-projects-and-naming.md](categories/session-sidebar-projects-and-naming.md) |
 | Inbox, Boards & Notifications | 58 | [inbox-boards-and-notifications.md](categories/inbox-boards-and-notifications.md) |
 | Messaging & Collaboration | 81 | [messaging-and-collaboration.md](categories/messaging-and-collaboration.md) |
